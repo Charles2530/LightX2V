@@ -21,15 +21,21 @@ def _fsdp_worker(rank, port):
     dist.init_process_group("nccl", init_method=f"tcp://127.0.0.1:{port}", rank=rank, world_size=2)
     try:
         torch.manual_seed(42)
-        linear = nn.Linear(16, 32, device=f"cuda:{rank}")
-        qat = QATLinear(linear, normalize_quant_config({"weight": NVFP4, "act": NVFP4, "grad_output": NVFP4}))
-        fully_shard(qat, mesh=init_device_mesh("cuda", (2,)), mp_policy=MixedPrecisionPolicy(param_dtype=torch.bfloat16, reduce_dtype=torch.float32))
-        x = torch.randn(2, 3, 16, device=f"cuda:{rank}", dtype=torch.bfloat16, requires_grad=True)
-        qat(x).square().mean().backward()
-        grad_weight = qat.weight.grad
-        if hasattr(grad_weight, "to_local"):
-            grad_weight = grad_weight.to_local()
-        assert torch.isfinite(x.grad).all() and torch.isfinite(grad_weight).all()
+        configs = [
+            {"weight": NVFP4, "act": NVFP4, "grad_output": NVFP4, "backward_requant_from": "quantized"},
+            {"format": "mxfp4", "dgrad": {"rounding": "stochastic", "transform": "rht32"},
+             "wgrad": {"rounding": "stochastic", "transform": "rht32", "center": True}},
+        ]
+        for config in configs:
+            linear = nn.Linear(16, 32, device=f"cuda:{rank}")
+            qat = QATLinear(linear, normalize_quant_config(config), layer_id="fsdp.block.linear")
+            fully_shard(qat, mesh=init_device_mesh("cuda", (2,)), mp_policy=MixedPrecisionPolicy(param_dtype=torch.bfloat16, reduce_dtype=torch.float32))
+            x = torch.randn(2, 3, 16, device=f"cuda:{rank}", dtype=torch.bfloat16, requires_grad=True)
+            qat(x).square().mean().backward()
+            grad_weight = qat.weight.grad
+            if hasattr(grad_weight, "to_local"):
+                grad_weight = grad_weight.to_local()
+            assert torch.isfinite(x.grad).all() and torch.isfinite(grad_weight).all()
     finally:
         dist.destroy_process_group()
 
@@ -43,7 +49,7 @@ class TestQATLinearBackward(unittest.TestCase):
                 for checkpointed in (False, True):
                     with self.subTest(device=device, quantize_grad=quantize_grad, checkpointed=checkpointed):
                         torch.manual_seed(42)
-                        config = {"weight": NVFP4, "act": NVFP4}
+                        config = {"weight": NVFP4, "act": NVFP4, "backward_requant_from": "quantized"}
                         if quantize_grad:
                             config["grad_output"] = NVFP4
                         linear = nn.Linear(16, 32, device=device, dtype=dtype)
@@ -84,21 +90,22 @@ class TestQATLinearBackward(unittest.TestCase):
         from fake_quant_ops.quant.ops.mxfp import _quantize_mx
 
         torch.manual_seed(42)
-        probe = torch.randn(4, 16) * 0.5
-        probe[:, 0] = 3.8
+        # A fixed B32 case where the legacy floor-1 candidate wins.
+        probe = torch.full((4, 32), 0.125)
+        probe[:, 0] = 2.01
 
         def quantize(value, minus_exp):
             return _quantize_mx(value.float(), scale_bits=8, elem_format="fp4_e2m1",
-                                axes=-1, block_size=16, minus_exp=minus_exp)
+                                axes=-1, block_size=32, minus_exp=minus_exp)
 
         self.assertFalse(torch.equal(quantize(probe, None), quantize(probe, "auto")))
         for bit, minus_exp in (("mxfp4", None), ("mxfp4_auto", "auto")):
             with self.subTest(bit=bit):
-                spec = {**NVFP4, "bit": bit}
-                config = normalize_quant_config({"weight": spec, "act": spec, "grad_output": spec})
-                linear = nn.Linear(16, 32)
+                spec = {**NVFP4, "bit": bit, "group_size": 32}
+                config = normalize_quant_config({"weight": spec, "act": spec, "grad_output": spec, "backward_requant_from": "quantized"})
+                linear = nn.Linear(32, 32)
                 qat = QATLinear(linear, config)
-                x = torch.randn(2, 3, 16, requires_grad=True)
+                x = torch.randn(2, 3, 32, requires_grad=True)
                 xq = quantize(x.detach(), minus_exp)
                 wq = quantize(linear.weight.detach(), minus_exp)
                 output = qat(x)
@@ -108,22 +115,22 @@ class TestQATLinearBackward(unittest.TestCase):
                 output.backward(dy)
                 grad = dy.reshape(-1, 32)
                 expected_dx = (quantize(grad, minus_exp) @ quantize(wq.T, minus_exp).T).reshape_as(x)
-                expected_dw = quantize(F.pad(grad.T, (0, 10)), minus_exp) @ quantize(F.pad(xq.reshape(-1, 16).T, (0, 10)), minus_exp).T
+                expected_dw = quantize(F.pad(grad.T, (0, 26)), minus_exp) @ quantize(F.pad(xq.reshape(-1, 32).T, (0, 26)), minus_exp).T
                 torch.testing.assert_close(x.grad, expected_dx)
                 torch.testing.assert_close(linear.weight.grad, expected_dw)
                 torch.testing.assert_close(linear.bias.grad, grad.sum(dim=0))
 
-        with self.assertRaisesRegex(ValueError, "group_size=16"):
-            normalize_quant_config({"weight": {**NVFP4, "bit": "mxfp4", "group_size": 32}})
+        with self.assertRaisesRegex(ValueError, "group_size=32"):
+            normalize_quant_config({"weight": {**NVFP4, "bit": "mxfp4"}})
         with self.assertRaisesRegex(ValueError, "same format"):
-            normalize_quant_config({"weight": {**NVFP4, "bit": "mxfp4"}, "act": {**NVFP4, "bit": "mxfp4"}, "grad_output": {**NVFP4, "bit": "mxfp4_auto"}})
+            normalize_quant_config({"weight": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "act": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "grad_output": {**NVFP4, "bit": "mxfp4_auto", "group_size": 32}})
 
     @unittest.skipUnless(torch.cuda.is_available(), "CUDA is required for autocast")
     def test_cuda_autocast_backward(self):
         torch.manual_seed(7)
         quantizer = NVFP4FakeQuantizer(NVFP4)
         linear = nn.Linear(16, 32, device="cuda")
-        qat = QATLinear(linear, normalize_quant_config({"weight": NVFP4, "act": NVFP4, "grad_output": NVFP4}))
+        qat = QATLinear(linear, normalize_quant_config({"weight": NVFP4, "act": NVFP4, "grad_output": NVFP4, "backward_requant_from": "quantized"}))
         x = torch.randn(2, 16, device="cuda", requires_grad=True)
         with torch.autocast("cuda", dtype=torch.bfloat16):
             output = qat(x)
