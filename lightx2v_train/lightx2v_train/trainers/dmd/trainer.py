@@ -19,6 +19,7 @@ from lightx2v_train.model_capabilities import (
 from lightx2v_train.model_zoo import build_loaded_model
 from lightx2v_train.runtime.distributed import (
     barrier,
+    get_rank,
     get_world_size,
     is_main_process,
     reduce_mean,
@@ -35,6 +36,7 @@ from lightx2v_train.tricks import (
     RealDataFakeTrick,
 )
 from lightx2v_train.utils.registry import TRAINER_REGISTER
+from lightx2v_train.utils.quantization import quantization_call
 
 from .config import DmdScheduleConfig
 from .rollout import full_rollout_with_ste
@@ -322,6 +324,9 @@ class DmdTrainer(_DmdRuntime):
 
         samples = self._iter_train_samples()
         while current_iter < max_train_iters:
+            if self.quant_config is not None:
+                self._qat_global_iter = current_iter + 1
+                self._qat_call_index = 0
             self._bf16_capture_step = current_iter + 1 if current_iter + 1 in capture_steps else None
             student_result = self._train_one_stage(
                 samples,
@@ -374,6 +379,8 @@ class DmdTrainer(_DmdRuntime):
                 }
                 if display_dmd is not None:
                     metrics["train/dmd"] = display_dmd
+                if self.quant_config is not None:
+                    metrics.update({"qat/global_iter": self._qat_global_iter, "qat/call_index": self._qat_call_index})
                 self.log_metrics(metrics, step=current_iter)
 
             if save_every_iters and current_iter % save_every_iters == 0:
@@ -510,6 +517,15 @@ class DmdTrainer(_DmdRuntime):
             self.latent_dtype,
             broadcast_sequence_parallel_value,
         )
+
+    def _predict_velocity(self, capability, latents, sigma, condition):
+        if self.quant_config is None or capability is not self.student or not torch.is_grad_enabled():
+            return super()._predict_velocity(capability, latents, sigma, condition)
+        if not any(param.requires_grad for param in self.student.denoiser().parameters()):
+            return super()._predict_velocity(capability, latents, sigma, condition)
+        self._qat_call_index += 1
+        with quantization_call(self._qat_global_iter, self._qat_call_index, get_rank()):
+            return super()._predict_velocity(capability, latents, sigma, condition)
 
     def _predict_real_student_velocity(
         self,

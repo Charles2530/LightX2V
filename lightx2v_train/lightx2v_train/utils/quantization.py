@@ -3,7 +3,7 @@ from fake_quant_ops.quant.qat import (
     QUANTIZER_REGISTER, INT4FakeQuantizer, NVFP4FakeQuantizer,
     MXFP4FakeQuantizer, MXFP4AutoFakeQuantizer, QATLinear,
     _BackwardQuantizedLinear, _quantize_k, normalize_quant_config,
-    replace_blocks_linear, set_quantization_step,
+    replace_blocks_linear, set_quantization_step, quantization_call,
 )
 
 

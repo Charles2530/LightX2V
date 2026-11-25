@@ -6,7 +6,7 @@ from torch import nn
 from torch.nn import functional as F
 from torch.utils.checkpoint import checkpoint
 
-from lightx2v_train.utils.quantization import NVFP4FakeQuantizer, QATLinear, normalize_quant_config
+from lightx2v_train.utils.quantization import NVFP4FakeQuantizer, QATLinear, normalize_quant_config, quantization_call
 
 
 NVFP4 = {"bit": "nvfp4", "symmetric": True, "granularity": "per_group", "group_size": 16}
@@ -31,7 +31,11 @@ def _fsdp_worker(rank, port):
             qat = QATLinear(linear, normalize_quant_config(config), layer_id="fsdp.block.linear")
             fully_shard(qat, mesh=init_device_mesh("cuda", (2,)), mp_policy=MixedPrecisionPolicy(param_dtype=torch.bfloat16, reduce_dtype=torch.float32))
             x = torch.randn(2, 3, 16, device=f"cuda:{rank}", dtype=torch.bfloat16, requires_grad=True)
-            qat(x).square().mean().backward()
+            with quantization_call(27, 1):
+                first = checkpoint(qat, x, use_reentrant=False)
+            with quantization_call(27, 2):
+                second = checkpoint(qat, x, use_reentrant=False)
+            (first.square().mean() + second.square().mean()).backward()
             grad_weight = qat.weight.grad
             if hasattr(grad_weight, "to_local"):
                 grad_weight = grad_weight.to_local()
