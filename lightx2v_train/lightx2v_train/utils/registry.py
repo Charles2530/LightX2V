@@ -75,6 +75,7 @@ SAMPLE_PROCESSOR_REGISTER = Register()
 
 
 _MODEL_MODULES = {
+    "hunyuan_video_1_5": "lightx2v_train.model_zoo.hunyuan_video.hunyuan_video_15",
     "flux2_dev": "lightx2v_train.model_zoo.flux2.flux2_dev",
     "flux2_dev_edit": "lightx2v_train.model_zoo.flux2.flux2_dev_edit",
     "flux2_klein": "lightx2v_train.model_zoo.flux2.flux2_klein",
