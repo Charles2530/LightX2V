@@ -1,0 +1,118 @@
+{
+  "sessions": [
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp1_selected/clean/step_0_low/rank_0",
+      "kernels": 0,
+      "gpu_events_present": false,
+      "record_shapes": false,
+      "rank": 0,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp1_selected/clean/step_2_high/rank_0",
+      "kernels": 2529,
+      "gpu_events_present": true,
+      "record_shapes": false,
+      "rank": 0,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp1_selected/shapes/step_0_low/rank_0",
+      "kernels": 2029,
+      "gpu_events_present": true,
+      "record_shapes": true,
+      "rank": 0,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp1_selected/shapes/step_2_high/rank_0",
+      "kernels": 2529,
+      "gpu_events_present": true,
+      "record_shapes": true,
+      "rank": 0,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp2_scoped/clean/step_0_low/rank_0",
+      "kernels": 36339,
+      "gpu_events_present": true,
+      "record_shapes": false,
+      "rank": 0,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp2_scoped/clean/step_0_low/rank_1",
+      "kernels": 36339,
+      "gpu_events_present": true,
+      "record_shapes": false,
+      "rank": 1,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp2_scoped/clean/step_2_high/rank_0",
+      "kernels": 36339,
+      "gpu_events_present": true,
+      "record_shapes": false,
+      "rank": 0,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp2_scoped/clean/step_2_high/rank_1",
+      "kernels": 36339,
+      "gpu_events_present": true,
+      "record_shapes": false,
+      "rank": 1,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp2_scoped/shapes/step_0_low/rank_0",
+      "kernels": 36339,
+      "gpu_events_present": true,
+      "record_shapes": true,
+      "rank": 0,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp2_scoped/shapes/step_0_low/rank_1",
+      "kernels": 36339,
+      "gpu_events_present": true,
+      "record_shapes": true,
+      "rank": 1,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp2_scoped/shapes/step_2_high/rank_0",
+      "kernels": 36339,
+      "gpu_events_present": true,
+      "record_shapes": true,
+      "rank": 0,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    },
+    {
+      "capture": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp2_scoped/shapes/step_2_high/rank_1",
+      "kernels": 36339,
+      "gpu_events_present": true,
+      "record_shapes": true,
+      "rank": 1,
+      "boundary_checks_pass": true,
+      "metadata_identity_present": true
+    }
+  ],
+  "known_missing_first_single_step_clean": true,
+  "single_rank_low_uses_original_segment_trace": true,
+  "all_dual_rank_scopes_have_gpu_events": true,
+  "resource_protocol": "boundary-only, user requested",
+  "performance_not_profiler_latency": true,
+  "optimizations_validated": false
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "scene": "T04_TEXT",
+    "video": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/videos/T04_TEXT_repair_comparison.mp4",
+    "frames": 243,
+    "seed": 0,
+    "classification": "oracle replay",
+    "order": [
+      "Dense",
+      "S direct (future S)",
+      "R direct (oracle R)",
+      "R oracle mean",
+      "R simple context",
+      "Three-action oracle",
+      "R + head v1",
+      "R + head v2"
+    ],
+    "roi": [
+      362,
+      19,
+      913,
+      384
+    ],
+    "sampled_frames": [
+      7,
+      22,
+      37,
+      53,
+      68,
+      83,
+      98,
+      113,
+      129,
+      144,
+      159,
+      174,
+      189,
+      205,
+      220,
+      235
+    ]
+  },
+  {
+    "scene": "I02_FACE",
+    "video": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/videos/I02_FACE_repair_comparison.mp4",
+    "frames": 192,
+    "seed": 0,
+    "classification": "oracle replay",
+    "order": [
+      "Dense",
+      "S direct (future S)",
+      "R direct (oracle R)",
+      "R oracle mean",
+      "R simple context",
+      "Three-action oracle",
+      "R + head v1",
+      "R + head v2"
+    ],
+    "roi": [
+      571,
+      391,
+      725,
+      506
+    ],
+    "sampled_frames": [
+      6,
+      18,
+      30,
+      42,
+      54,
+      66,
+      78,
+      90,
+      102,
+      114,
+      126,
+      138,
+      150,
+      162,
+      174,
+      186
+    ]
+  },
+  {
+    "scene": "F01_CLAP",
+    "video": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/videos/F01_CLAP_repair_comparison.mp4",
+    "frames": 124,
+    "seed": 0,
+    "classification": "oracle replay",
+    "order": [
+      "Dense",
+      "S direct (future S)",
+      "R direct (oracle R)",
+      "R oracle mean",
+      "R simple context",
+      "Three-action oracle",
+      "R + head v1",
+      "R + head v2"
+    ],
+    "roi": [
+      470,
+      99,
+      873,
+      552
+    ],
+    "sampled_frames": [
+      3,
+      11,
+      19,
+      27,
+      34,
+      42,
+      50,
+      58,
+      65,
+      73,
+      81,
+      89,
+      96,
+      104,
+      112,
+      120
+    ]
+  }
+]

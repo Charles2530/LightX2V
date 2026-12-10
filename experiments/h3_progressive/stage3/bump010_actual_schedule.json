@@ -1,0 +1,14 @@
+{
+  "variant": "LLHH050_BUMP010",
+  "requested_sigma_at_switch": 0.9571428656578064,
+  "monotonic_upper_bound": 0.9463684430122375,
+  "actual_video_sigmas": [
+    1.0,
+    0.9473684430122375,
+    0.9463684558868408,
+    0.7360643744468689,
+    0.0
+  ],
+  "actual_bump": 0.08922559022903442,
+  "note": "Requested +0.10 is capped at sigma_previous - 0.001 to keep a descending schedule; exact cache follows the actual capped grid."
+}

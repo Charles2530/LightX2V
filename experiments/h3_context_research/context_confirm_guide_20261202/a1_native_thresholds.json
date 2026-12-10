@@ -1,0 +1,14 @@
+{
+  "thresholds": [
+    -1000000000.0,
+    -1000000000.0,
+    -1000000000.0
+  ],
+  "tolerances": [
+    0.004678554367274046,
+    0.006974639371037483,
+    0.010986789129674435
+  ],
+  "score": "min all reference L2 / visible median draft norm; native Gaussian sigma1 active-only; native redundancy baseline",
+  "selection": "calibration only"
+}

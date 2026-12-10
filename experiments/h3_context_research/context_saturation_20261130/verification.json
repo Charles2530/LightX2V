@@ -1,0 +1,919 @@
+{
+  "videos": [
+    {
+      "path": "F01_CLAP/dense_control.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/dense_hook.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/full_k1_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/full_k2_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/full_k3_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/interventions/audio_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/interventions/normal_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/interventions/reference_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/interventions/spatial_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/interventions/temporal_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/step_2.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/step_3.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "F01_CLAP/step_4.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "163"
+          }
+        ],
+        "format": {
+          "duration": "5.175000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/dense_control.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/dense_hook.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/full_k1_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/full_k2_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/full_k3_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/interventions/audio_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/interventions/normal_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/interventions/reference_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/interventions/spatial_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/interventions/temporal_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/step_2.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/step_3.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "I02_FACE/step_4.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "192"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "251"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/dense_control.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/dense_hook.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/full_k1_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/full_k2_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/full_k3_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/interventions/audio_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/interventions/normal_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/interventions/spatial_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/interventions/temporal_b0.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/step_2.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/step_3.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    },
+    {
+      "path": "T04_TEXT/step_4.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "243"
+          },
+          {
+            "codec_type": "audio",
+            "sample_rate": "32000",
+            "nb_frames": "318"
+          }
+        ],
+        "format": {
+          "duration": "10.125000"
+        }
+      }
+    }
+  ],
+  "count": 38,
+  "decode_pass": true,
+  "changed_tracked_files": []
+}

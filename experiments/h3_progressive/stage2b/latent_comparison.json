@@ -1,0 +1,79 @@
+{
+  "n_prompt_seed_pairs": 1,
+  "case": "P1 seed0",
+  "new_gpu_runs": 0,
+  "source_paths": {
+    "single_LLHH050": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLHH050/T01_P1/seed_0/latents.pt",
+    "SP2_LLHH050": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/lowres_rank0/LLHH050/latents.pt",
+    "SP2_LLHH050_rank0": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/lowres_rank0/LLHH050_rank0/latents.pt",
+    "single_HHHH": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage1/baseline/T01_P1/seed_0/latents.pt",
+    "SP2_HHHH": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/lowres_rank0/HHHH/latents.pt"
+  },
+  "rows": [
+    {
+      "a": "SP2_LLHH050_rank0",
+      "b": "single_LLHH050",
+      "modality": "video",
+      "max_abs_diff": 4.837590456008911,
+      "cosine": 0.9000786091614943,
+      "equal": false
+    },
+    {
+      "a": "SP2_LLHH050_rank0",
+      "b": "single_LLHH050",
+      "modality": "audio",
+      "max_abs_diff": 0.48733504861593246,
+      "cosine": 0.9805968638100415,
+      "equal": false
+    },
+    {
+      "a": "SP2_LLHH050",
+      "b": "single_LLHH050",
+      "modality": "video",
+      "max_abs_diff": 4.5539538860321045,
+      "cosine": 0.8895585616388876,
+      "equal": false
+    },
+    {
+      "a": "SP2_LLHH050",
+      "b": "single_LLHH050",
+      "modality": "audio",
+      "max_abs_diff": 0.4761393070220947,
+      "cosine": 0.9832039261605046,
+      "equal": false
+    },
+    {
+      "a": "SP2_LLHH050_rank0",
+      "b": "SP2_LLHH050",
+      "modality": "video",
+      "max_abs_diff": 4.5803738832473755,
+      "cosine": 0.9090151150843996,
+      "equal": false
+    },
+    {
+      "a": "SP2_LLHH050_rank0",
+      "b": "SP2_LLHH050",
+      "modality": "audio",
+      "max_abs_diff": 0.4083581566810608,
+      "cosine": 0.9865391905170304,
+      "equal": false
+    },
+    {
+      "a": "SP2_HHHH",
+      "b": "single_HHHH",
+      "modality": "video",
+      "max_abs_diff": 5.870088815689087,
+      "cosine": 0.8835362833860956,
+      "equal": false
+    },
+    {
+      "a": "SP2_HHHH",
+      "b": "single_HHHH",
+      "modality": "audio",
+      "max_abs_diff": 0.746967077255249,
+      "cosine": 0.9878345252424419,
+      "equal": false
+    }
+  ],
+  "limitations": "Existing runs; no new matched-state per-layer replay. Numerical closeness on one sample cannot establish audiovisual quality equivalence across all prompts or directly transfer the full single-GPU acceptance gate."
+}

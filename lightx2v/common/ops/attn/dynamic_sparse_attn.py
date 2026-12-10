@@ -1,4 +1,5 @@
 from functools import partial
+from weakref import WeakSet
 
 import torch
 from loguru import logger
@@ -7,6 +8,18 @@ from lightx2v.utils import workload_stats
 from lightx2v.utils.registry_factory import ATTN_WEIGHT_REGISTER
 
 from .template import AttnWeightTemplate
+
+# Inference-only controller. H3 updates the active ratio once per denoising
+# step; all DynamicSparseAttnWeight instances then use that ratio for the
+# following block calls. A weak set keeps this opt-in and avoids retaining
+# model objects after a request finishes.
+_DYNAMIC_SPARSE_INSTANCES = WeakSet()
+
+
+def set_dynamic_sparse_step(step_index):
+    for instance in tuple(_DYNAMIC_SPARSE_INSTANCES):
+        instance.set_step_index(step_index)
+
 
 try:
     from .utils.sla_util import get_block_map
@@ -88,8 +101,8 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
             facts["note"] = "保留基类的稠密等价量；该backend的SLA精确调度量合同尚未核对。"
             return facts
         q, k, v = (arguments[name] for name in ("q", "k", "v"))
-        # Use the sparsity that initialized the production router; avoid a keep-to-sparsity-to-keep rounding cycle.
-        facts = self.compute_sparse_stats_from_sparsity(q, k, v, self.sparsity_ratio, self.BLKQ, self.BLKK, min_blocks=0 if self.operator == "triton_ar" else 1, layout="SHD")
+        # Use the active router sparsity; avoid a keep-to-sparsity-to-keep rounding cycle.
+        facts = self.compute_sparse_stats_from_sparsity(q, k, v, self.active_sparsity_ratio, self.BLKQ, self.BLKK, min_blocks=0 if self.operator == "triton_ar" else 1, layout="SHD")
         facts["shape"] = {"q": list(q.shape), "k": list(k.shape), "v": list(v.shape), "layout": "SHD"}
         facts["sparse"].update(method="SLA", backend=self.operator)
         return facts
@@ -100,13 +113,27 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
         self._get_block_map = get_block_map
         self.config = dict(config or {})
         self.sparsity_ratio = float(self.config.get("sparsity_ratio", type(self).sparsity_ratio))
+        schedule = self.config.get("sparsity_schedule")
+        if schedule is not None:
+            if not isinstance(schedule, (list, tuple)) or not schedule:
+                raise ValueError("sparsity_schedule must be a non-empty list")
+            self.sparsity_schedule = tuple(float(x) for x in schedule)
+            if any(not 0.0 <= x < 1.0 for x in self.sparsity_schedule):
+                raise ValueError(f"sparsity_schedule values must be in [0, 1), got {self.sparsity_schedule}")
+        else:
+            self.sparsity_schedule = None
+        self.active_sparsity_ratio = self.sparsity_ratio
+        self.active_topk = 1 - self.active_sparsity_ratio
         self.operator = self.config.get("operator", type(self).operator)
+        if self.sparsity_schedule is not None and self.operator == "intel_xpu_cute_attn":
+            raise NotImplementedError("sparsity_schedule is not supported by the bound XPU partial")
         self.per_block_mean = bool(self.config.get("per_block_mean", type(self).per_block_mean))
 
         if not 0.0 <= self.sparsity_ratio < 1.0:
             raise ValueError(f"dynamic sparse attention sparsity_ratio must be in [0, 1), got {self.sparsity_ratio}")
 
         self.topk = 1 - self.sparsity_ratio
+        _DYNAMIC_SPARSE_INSTANCES.add(self)
         self.arch = get_cuda_arch(torch.cuda.current_device()) if torch.cuda.is_available() else None
 
         if self.operator == "triton":
@@ -150,7 +177,7 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
 
             self.apply_func = partial(
                 apply_intel_xpu_cute_attn,
-                keep_ratio=self.topk,
+                keep_ratio=self.active_topk,
                 block_q=self.BLKQ,
                 block_k=self.BLKK,
             )
@@ -158,6 +185,14 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
             raise NotImplementedError(f"Not supported SLA operator: {self.operator}.")
 
         # logger.info(f"DynamicSparseAttnWeight: sparsity_ratio={self.sparsity_ratio}, operator={self.operator}, topk={self.topk}, BLKQ={self.BLKQ}, BLKK={self.BLKK}")
+
+    def set_step_index(self, step_index):
+        """Select an inference-only sparsity ratio for the current step."""
+        if self.sparsity_schedule is None:
+            return
+        index = min(max(int(step_index), 0), len(self.sparsity_schedule) - 1)
+        self.active_sparsity_ratio = self.sparsity_schedule[index]
+        self.active_topk = 1 - self.active_sparsity_ratio
 
     def apply(
         self,
@@ -192,11 +227,11 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
         k = k.unsqueeze(0).transpose(1, 2).contiguous()
         v = v.unsqueeze(0).transpose(1, 2).contiguous()
 
-        sparse_map, lut, real_topk = self._get_block_map(q, k, topk_ratio=self.topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
+        sparse_map, lut, real_topk = self._get_block_map(q, k, topk_ratio=self.active_topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
 
         out = self._attention.apply(q, k, v, sparse_map, lut, real_topk, self.BLKQ, self.BLKK)
         if workload_stats.enabled("attention"):
-            workload_stats.record_sparse_attn(q, k, v, sparse_map, self.BLKQ, self.BLKK, self.topk, self.arch, operator="dynamic_sparse_triton")
+            workload_stats.record_sparse_attn(q, k, v, sparse_map, self.BLKQ, self.BLKK, self.active_topk, self.arch, operator="dynamic_sparse_triton")
         out = out.transpose(1, 2).reshape(max_seqlen_q, -1)
 
         return out
@@ -217,11 +252,13 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
         k = k.unsqueeze(0)
         v = v.unsqueeze(0)
 
-        sparse_map, lut, real_topk = self._get_block_map_blhd(q, k, topk_ratio=self.topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
+        sparse_map, lut, real_topk = self._get_block_map_blhd(q, k, topk_ratio=self.active_topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
 
         out = self._attention_ar.apply(q, k, v, sparse_map, lut, real_topk, self.BLKQ, self.BLKK)
         if workload_stats.enabled("attention"):
-            workload_stats.record_sparse_attn(q.transpose(1, 2), k.transpose(1, 2), v.transpose(1, 2), sparse_map, self.BLKQ, self.BLKK, self.topk, self.arch, operator="dynamic_sparse_triton_ar")
+            workload_stats.record_sparse_attn(
+                q.transpose(1, 2), k.transpose(1, 2), v.transpose(1, 2), sparse_map, self.BLKQ, self.BLKK, self.active_topk, self.arch, operator="dynamic_sparse_triton_ar"
+            )
         out = out.reshape(max_seqlen_q, -1)
 
         return out
@@ -242,7 +279,7 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
         k = k.unsqueeze(0).transpose(1, 2).contiguous()
         v = v.unsqueeze(0).transpose(1, 2).contiguous()
 
-        out = dynamic_sparse_sage2(q, k, v, self.topk, self.BLKQ, self.BLKK, self.arch)
+        out = dynamic_sparse_sage2(q, k, v, self.active_topk, self.BLKQ, self.BLKK, self.arch)
         out = out.transpose(1, 2).reshape(max_seqlen_q, -1)
         return out
 
@@ -262,11 +299,11 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
         k = k.unsqueeze(0).transpose(1, 2).contiguous()
         v = v.unsqueeze(0).transpose(1, 2).contiguous()
 
-        sparse_map, lut, real_topk = self._get_block_map(q, k, topk_ratio=self.topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
+        sparse_map, lut, real_topk = self._get_block_map(q, k, topk_ratio=self.active_topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
         lut, valid_block_num = self._block_map_ordinal_lut(sparse_map)
         out = sage3_block_sparse_attn(q, k, v, lut, valid_block_num, per_block_mean=self.per_block_mean)
         if workload_stats.enabled("attention"):
-            workload_stats.record_sparse_attn(q, k, v, sparse_map, self.BLKQ, self.BLKK, self.topk, self.arch, operator="dynamic_sparse_sage3")
+            workload_stats.record_sparse_attn(q, k, v, sparse_map, self.BLKQ, self.BLKK, self.active_topk, self.arch, operator="dynamic_sparse_sage3")
         out = out.transpose(1, 2).reshape(max_seqlen_q, -1)
         return out
 
@@ -284,7 +321,7 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
         # (L, H, D) -> (B, L, H, D)
         qt = q.unsqueeze(0).transpose(1, 2).contiguous()
         kt = k.unsqueeze(0).transpose(1, 2).contiguous()
-        sparse_map, lut, real_topk = self._get_block_map(qt, kt, topk_ratio=self.topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
+        sparse_map, lut, real_topk = self._get_block_map(qt, kt, topk_ratio=self.active_topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
 
         # (L, H, D) -> (B, L, H, D)
         q = q.unsqueeze(0)
@@ -310,7 +347,7 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
             block_sparse_tensors=block_sparse_tensors,
         )
         if workload_stats.enabled("attention"):
-            workload_stats.record_sparse_attn(q.transpose(1, 2), k.transpose(1, 2), v.transpose(1, 2), sparse_map, self.BLKQ, self.BLKK, self.topk, self.arch, operator="dynamic_sparse_fa4")
+            workload_stats.record_sparse_attn(q.transpose(1, 2), k.transpose(1, 2), v.transpose(1, 2), sparse_map, self.BLKQ, self.BLKK, self.active_topk, self.arch, operator="dynamic_sparse_fa4")
         out = out.reshape(max_seqlen_q, -1)
         return out
 
@@ -330,7 +367,7 @@ class DynamicSparseAttnWeight(AttnWeightTemplate):
         q_block_map = q_block_map.contiguous()
         k_block_map = k_block_map.contiguous()
 
-        sparse_map, lut, real_topk = self._get_block_map(q_block_map, k_block_map, topk_ratio=self.topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
+        sparse_map, lut, real_topk = self._get_block_map(q_block_map, k_block_map, topk_ratio=self.active_topk, BLKQ=self.BLKQ, BLKK=self.BLKK)
         seqlen, head_num, head_dim = q.shape
 
         q_ranges, k_ranges = self.generate_qk_ranges(sparse_map[0], self.BLKQ, self.BLKK, seqlen)

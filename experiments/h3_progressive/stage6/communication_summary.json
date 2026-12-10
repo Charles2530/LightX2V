@@ -1,0 +1,104 @@
+[
+  {
+    "variant": "HHHH",
+    "rank": 0,
+    "ulysses_gpu_s": 5.94719513671875,
+    "collective_count": 22400,
+    "collective_names": [
+      "all_gather",
+      "all_to_allv",
+      "allgather_into_tensor_coalesced",
+      "broadcast"
+    ],
+    "binding_gaps": 0,
+    "trace_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/profile/HHHH/rank0/app-eeef188d8b9b4ff69322a0f82c809ce3-68d79945f9-j897d_1254710.1795685664249683944.pt.trace.json.gz",
+    "trace_sha256": "09dd6184ee21416555af4727f1b48f69353ac37403cdfd365ff9284c4b893943",
+    "run_id": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/HHHH",
+    "scope": "separate full-request capture; explicit record_param_comms correlation; Ulysses all-to-all GPU interval union overlaps DiT"
+  },
+  {
+    "variant": "HHHH",
+    "rank": 1,
+    "ulysses_gpu_s": 6.815837157226563,
+    "collective_count": 22400,
+    "collective_names": [
+      "all_gather",
+      "all_to_allv",
+      "allgather_into_tensor_coalesced",
+      "broadcast"
+    ],
+    "binding_gaps": 0,
+    "trace_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/profile/HHHH/rank1/app-eeef188d8b9b4ff69322a0f82c809ce3-68d79945f9-j897d_1254711.1795685663255658946.pt.trace.json.gz",
+    "trace_sha256": "ffe996d3a5fd2b1e47e79bb4f54fd870965274b88895520c1a427116bf2d3771",
+    "run_id": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/HHHH",
+    "scope": "separate full-request capture; explicit record_param_comms correlation; Ulysses all-to-all GPU interval union overlaps DiT"
+  },
+  {
+    "variant": "HHH",
+    "rank": 0,
+    "ulysses_gpu_s": 4.5478826328125,
+    "collective_count": 16800,
+    "collective_names": [
+      "all_gather",
+      "all_to_allv",
+      "allgather_into_tensor_coalesced",
+      "broadcast"
+    ],
+    "binding_gaps": 1,
+    "trace_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/profile/HHH/rank0/app-eeef188d8b9b4ff69322a0f82c809ce3-68d79945f9-j897d_1254710.1795685898422754364.pt.trace.json.gz",
+    "trace_sha256": "f650cafd64ceb7c3ac3c6308a411c6d5edca039782596ab5f7d9b184397cbcd0",
+    "run_id": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/HHH",
+    "scope": "separate full-request capture; explicit record_param_comms correlation; Ulysses all-to-all GPU interval union overlaps DiT"
+  },
+  {
+    "variant": "HHH",
+    "rank": 1,
+    "ulysses_gpu_s": 5.015047725585937,
+    "collective_count": 16800,
+    "collective_names": [
+      "all_gather",
+      "all_to_allv",
+      "allgather_into_tensor_coalesced",
+      "broadcast"
+    ],
+    "binding_gaps": 1,
+    "trace_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/profile/HHH/rank1/app-eeef188d8b9b4ff69322a0f82c809ce3-68d79945f9-j897d_1254711.1795685897221456229.pt.trace.json.gz",
+    "trace_sha256": "33e588009e47dbede45899033330860efa813a9f4957f2368b8e69e2e7220357",
+    "run_id": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/HHH",
+    "scope": "separate full-request capture; explicit record_param_comms correlation; Ulysses all-to-all GPU interval union overlaps DiT"
+  },
+  {
+    "variant": "HH",
+    "rank": 0,
+    "ulysses_gpu_s": 3.0690849384765624,
+    "collective_count": 11200,
+    "collective_names": [
+      "all_gather",
+      "all_to_allv",
+      "allgather_into_tensor_coalesced",
+      "broadcast"
+    ],
+    "binding_gaps": 1,
+    "trace_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/profile/HH/rank0/app-eeef188d8b9b4ff69322a0f82c809ce3-68d79945f9-j897d_1254710.1795686092661028779.pt.trace.json.gz",
+    "trace_sha256": "23f845e336c25f7315fa06ff2a243bb46ce593d15c866dccd9c2dd381c9ddd85",
+    "run_id": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/HH",
+    "scope": "separate full-request capture; explicit record_param_comms correlation; Ulysses all-to-all GPU interval union overlaps DiT"
+  },
+  {
+    "variant": "HH",
+    "rank": 1,
+    "ulysses_gpu_s": 3.7111929267578123,
+    "collective_count": 11200,
+    "collective_names": [
+      "all_gather",
+      "all_to_allv",
+      "allgather_into_tensor_coalesced",
+      "broadcast"
+    ],
+    "binding_gaps": 1,
+    "trace_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/profile/HH/rank1/app-eeef188d8b9b4ff69322a0f82c809ce3-68d79945f9-j897d_1254711.1795686091157869707.pt.trace.json.gz",
+    "trace_sha256": "dd6613275d889d79f11be32fb00d72342977a159fb89693959d5f8c271cf07ae",
+    "run_id": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage6/A_profile_sp2_retry/HH",
+    "scope": "separate full-request capture; explicit record_param_comms correlation; Ulysses all-to-all GPU interval union overlaps DiT"
+  }
+]

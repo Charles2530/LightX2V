@@ -1,0 +1,36 @@
+scene,method,request_delta_ms,musiq_delta,local_musiq_delta,laplacian_relative_pct,first_safe_background,first_actual,extra_token_steps,statistic,value,ci_low,ci_high,note
+T04_TEXT,HHH,-3924.1187783579007,0.385229229927063,0.8069289922714233,1.0276010090149779,,0.0,29696.0,,,,,
+I03_ANIMAL,HHH,-430.8004602789879,0.2804175615310669,-0.7190642952919006,2.5787188592100163,,0.0,-10352.0,,,,,
+I05_SHIP,HHH,-2547.825998316206,0.04445850849151611,0.4874478578567505,4.5823464012753945,,0.0,15248.0,,,,,
+F04_SHIP,HHH,-1386.4568533996753,2.5921400785446167,2.963121175765991,4.730767391718138,,0.0,3152.0,,,,,
+four-prompt-bootstrap,HHH,,,,,,,,request_delta_ms,-2072.3005225881925,-3289.7032971183444,-908.6286568393316,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,HHH,,,,,,,,musiq_delta,0.8255613446235657,0.12965118885040283,2.0142094492912292,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,HHH,,,,,,,,local_musiq_delta,0.8846084326505661,-0.33756597340106964,2.344202846288681,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+T04_TEXT,first,-26.90201501051348,0.0,0.0,0.0,0.0,0.0,0.0,,,,,
+I03_ANIMAL,first,6.594876448311027,0.0,0.0,0.0,0.0,0.0,0.0,,,,,
+I05_SHIP,first,11.20429237683851,2.07962965965271,0.37404751777648926,0.15174601829721635,0.0,0.001949317738791423,-912.0,,,,,
+F04_SHIP,first,50.21943524479866,1.5991448163986206,1.334769606590271,0.3948752859472826,0.0,0.011583011583011582,-592.0,,,,,
+four-prompt-bootstrap,first,,,,,,,,request_delta_ms,10.279147264858679,-17.375438163675483,39.31329554567675,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,first,,,,,,,,musiq_delta,0.9196936190128326,0.0,1.8393872380256653,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,first,,,,,,,,local_musiq_delta,0.42720428109169006,0.0,1.0010772049427032,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+T04_TEXT,guide,-8.876470228038613,0.0,0.0,0.0,0.0,0.0,0.0,,,,,
+I03_ANIMAL,guide,9.211794783670513,-0.1752108335494995,0.24378859996795654,-0.5119278530889004,0.0,0.0,0.0,,,,,
+I05_SHIP,guide,197.16303671400226,-0.17757952213287354,-0.4471409320831299,0.043478633153837265,0.0,0.0,0.0,,,,,
+F04_SHIP,guide,102.18864306807518,0.12721216678619385,-0.39468061923980713,-0.32373988507643503,0.0,0.0,0.0,,,,,
+four-prompt-bootstrap,guide,,,,,,,,request_delta_ms,74.92175108442734,0.16766227781594978,150.17522623141932,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,guide,,,,,,,,musiq_delta,-0.0563945472240448,-0.17639517784118652,0.06360608339309692,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,guide,,,,,,,,local_musiq_delta,-0.14950823783874512,-0.4209107756614685,0.12189429998397827,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+T04_TEXT,joint,-30.21109104156494,0.0,0.0,0.0,0.0,0.0,0.0,,,,,
+I03_ANIMAL,joint,41.88280800978106,-0.1752108335494995,0.24378859996795654,-0.5119278530889004,0.0,0.0,0.0,,,,,
+I05_SHIP,joint,279.38228348891414,1.5351948738098145,-0.13178348541259766,-0.3013940129291459,0.0,0.001949317738791423,-912.0,,,,,
+F04_SHIP,joint,177.5298019250222,1.1660194396972656,1.1724201440811157,0.27666739249834205,0.0,0.011583011583011582,-592.0,,,,,
+four-prompt-bootstrap,joint,,,,,,,,request_delta_ms,117.14595059553812,-12.187616278728441,228.4560427069682,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,joint,,,,,,,,musiq_delta,0.6315008699893951,-0.08760541677474976,1.35060715675354,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,joint,,,,,,,,local_musiq_delta,0.32110631465911865,-0.06589174270629883,0.9402622580528259,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+T04_TEXT,verify,-11.264510452747345,0.0,0.0,0.0,0.0,0.0,0.0,,,,,
+I03_ANIMAL,verify,7.843983670078103,0.0,0.0,0.0,0.0,0.0,0.0,,,,,
+I05_SHIP,verify,-31.64297342300415,0.0,0.0,0.0,0.0,0.0,0.0,,,,,
+F04_SHIP,verify,-4.355059315759746,0.0,0.0,0.0,0.0,0.0,0.0,,,,,
+four-prompt-bootstrap,verify,,,,,,,,request_delta_ms,-9.854639880358285,-24.82099489619305,3.066860139371741,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,verify,,,,,,,,musiq_delta,0.0,0.0,0.0,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"
+four-prompt-bootstrap,verify,,,,,,,,local_musiq_delta,0.0,0.0,0.0,"1000 prompt-cluster bootstrap; only4prompts, I05/F04 share reference family; exploratory"

@@ -1,0 +1,20 @@
+[
+  {
+    "scene": "T04_TEXT",
+    "mean_abs_uint8": 0.01055908203125,
+    "max_abs_uint8": 1,
+    "representation": "unencoded same middle frame"
+  },
+  {
+    "scene": "I02_FACE",
+    "mean_abs_uint8": 0.007123351727843915,
+    "max_abs_uint8": 1,
+    "representation": "unencoded same middle frame"
+  },
+  {
+    "scene": "F01_CLAP",
+    "mean_abs_uint8": 0.009295428240740741,
+    "max_abs_uint8": 1,
+    "representation": "unencoded same middle frame"
+  }
+]

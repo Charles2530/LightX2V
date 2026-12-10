@@ -1,0 +1,896 @@
+{
+  "original_latents_unchanged": 75,
+  "tracked_repository_files_unchanged": 3881,
+  "splits": [
+    {
+      "train": [
+        "I02_FACE",
+        "F01_CLAP"
+      ],
+      "test": [
+        "T04_TEXT"
+      ],
+      "validation": [],
+      "alpha": "fixed covariance regularizer0.01; not tuned using test",
+      "split_unit": "entire scene/video",
+      "audio": false
+    },
+    {
+      "train": [
+        "T04_TEXT",
+        "F01_CLAP"
+      ],
+      "test": [
+        "I02_FACE"
+      ],
+      "validation": [],
+      "alpha": "fixed covariance regularizer0.01; not tuned using test",
+      "split_unit": "entire scene/video",
+      "audio": false
+    },
+    {
+      "train": [
+        "T04_TEXT",
+        "I02_FACE"
+      ],
+      "test": [
+        "F01_CLAP"
+      ],
+      "validation": [],
+      "alpha": "fixed covariance regularizer0.01; not tuned using test",
+      "split_unit": "entire scene/video",
+      "audio": false
+    }
+  ],
+  "budget_checks": [
+    {
+      "scene": "T04_TEXT",
+      "budget": 20,
+      "common_cumulative_counts": [
+        4992,
+        9088,
+        14208
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "budget": 30,
+      "common_cumulative_counts": [
+        8064,
+        15232,
+        21376
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "budget": 40,
+      "common_cumulative_counts": [
+        11136,
+        20352,
+        28544
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "budget": 50,
+      "common_cumulative_counts": [
+        14208,
+        26496,
+        35712
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "I02_FACE",
+      "budget": 20,
+      "common_cumulative_counts": [
+        3184,
+        7280,
+        11376
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "I02_FACE",
+      "budget": 30,
+      "common_cumulative_counts": [
+        6256,
+        11376,
+        16496
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "I02_FACE",
+      "budget": 40,
+      "common_cumulative_counts": [
+        8304,
+        16496,
+        22640
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "I02_FACE",
+      "budget": 50,
+      "common_cumulative_counts": [
+        11376,
+        20592,
+        27760
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "budget": 20,
+      "common_cumulative_counts": [
+        2480,
+        4528,
+        6576
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "budget": 30,
+      "common_cumulative_counts": [
+        3504,
+        7600,
+        10672
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "budget": 40,
+      "common_cumulative_counts": [
+        5552,
+        10672,
+        14768
+      ],
+      "R_direct_and_repairs_same_mask": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "budget": 50,
+      "common_cumulative_counts": [
+        7600,
+        13744,
+        17840
+      ],
+      "R_direct_and_repairs_same_mask": true
+    }
+  ],
+  "sync_valid_clips": 29,
+  "videos": [
+    {
+      "path": "jobs/F01_CLAP/dense/video.mp4",
+      "bytes": 3007191,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/dense_seed1/video.mp4",
+      "bytes": 2974994,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/dense_seed2/video.mp4",
+      "bytes": 2976414,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/diagnostic_k2_analytic/video.mp4",
+      "bytes": 3078558,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/diagnostic_k2_draft/video.mp4",
+      "bytes": 2919833,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/diagnostic_k2_mean/video.mp4",
+      "bytes": 2871214,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/diagnostic_k2_ridge/video.mp4",
+      "bytes": 2980982,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k1_best_analytic/video.mp4",
+      "bytes": 3028729,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k1_direct/video.mp4",
+      "bytes": 3012707,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k1_oracle/video.mp4",
+      "bytes": 3011064,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k1_ridge/video.mp4",
+      "bytes": 3013724,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k2_best_analytic/video.mp4",
+      "bytes": 3024557,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k2_direct/video.mp4",
+      "bytes": 3014394,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k2_oracle/video.mp4",
+      "bytes": 3006984,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k2_ridge/video.mp4",
+      "bytes": 3016946,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k3_best_analytic/video.mp4",
+      "bytes": 3017149,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k3_direct/video.mp4",
+      "bytes": 3010498,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k3_oracle/video.mp4",
+      "bytes": 3006212,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/local_k3_ridge/video.mp4",
+      "bytes": 3020541,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_20_R_analytic/video.mp4",
+      "bytes": 3035892,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_20_R_direct/video.mp4",
+      "bytes": 3008988,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_20_R_oracle/video.mp4",
+      "bytes": 3002041,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_20_R_ridge/video.mp4",
+      "bytes": 3025827,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_20_S_direct/video.mp4",
+      "bytes": 3016720,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_20_V_direct/video.mp4",
+      "bytes": 3013486,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_20_three_oracle/video.mp4",
+      "bytes": 3012755,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_R_analytic/video.mp4",
+      "bytes": 3055536,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_R_direct/video.mp4",
+      "bytes": 3009196,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_R_oracle/video.mp4",
+      "bytes": 3000438,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_R_ridge/video.mp4",
+      "bytes": 3028424,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_S_direct/video.mp4",
+      "bytes": 3014387,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_V_direct/video.mp4",
+      "bytes": 3008042,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_three_oracle/video.mp4",
+      "bytes": 3011657,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_40_R_analytic/video.mp4",
+      "bytes": 3069250,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_40_R_direct/video.mp4",
+      "bytes": 3010140,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_40_R_oracle/video.mp4",
+      "bytes": 2995590,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_40_R_ridge/video.mp4",
+      "bytes": 3022614,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_40_S_direct/video.mp4",
+      "bytes": 3015475,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_40_V_direct/video.mp4",
+      "bytes": 3010717,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_40_three_oracle/video.mp4",
+      "bytes": 3011839,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_R_analytic/video.mp4",
+      "bytes": 3080691,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_R_direct/video.mp4",
+      "bytes": 3009268,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_R_oracle/video.mp4",
+      "bytes": 2991393,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_R_ridge/video.mp4",
+      "bytes": 3018783,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_S_direct/video.mp4",
+      "bytes": 3018205,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_V_direct/video.mp4",
+      "bytes": 3004162,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_three_oracle/video.mp4",
+      "bytes": 3014036,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/dense/video.mp4",
+      "bytes": 4094409,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/dense_seed1/video.mp4",
+      "bytes": 4206246,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/dense_seed2/video.mp4",
+      "bytes": 4119546,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/diagnostic_k2_analytic/video.mp4",
+      "bytes": 4432349,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/diagnostic_k2_draft/video.mp4",
+      "bytes": 3999991,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/diagnostic_k2_mean/video.mp4",
+      "bytes": 3958031,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/diagnostic_k2_ridge/video.mp4",
+      "bytes": 3838117,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k1_best_analytic/video.mp4",
+      "bytes": 4102142,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k1_direct/video.mp4",
+      "bytes": 4096037,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k1_oracle/video.mp4",
+      "bytes": 4098273,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k1_ridge/video.mp4",
+      "bytes": 4099928,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k2_best_analytic/video.mp4",
+      "bytes": 4112517,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k2_direct/video.mp4",
+      "bytes": 4110148,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k2_oracle/video.mp4",
+      "bytes": 4099808,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k2_ridge/video.mp4",
+      "bytes": 4109934,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k3_best_analytic/video.mp4",
+      "bytes": 4133701,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k3_direct/video.mp4",
+      "bytes": 4109275,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k3_oracle/video.mp4",
+      "bytes": 4098218,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/local_k3_ridge/video.mp4",
+      "bytes": 4129646,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_20_R_analytic/video.mp4",
+      "bytes": 4177829,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_20_R_direct/video.mp4",
+      "bytes": 4121484,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_20_R_oracle/video.mp4",
+      "bytes": 4087511,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_20_R_ridge/video.mp4",
+      "bytes": 4133614,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_20_S_direct/video.mp4",
+      "bytes": 4123662,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_20_V_direct/video.mp4",
+      "bytes": 4126360,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_20_three_oracle/video.mp4",
+      "bytes": 4121296,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_R_analytic/video.mp4",
+      "bytes": 4181046,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_R_direct/video.mp4",
+      "bytes": 4125134,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_R_oracle/video.mp4",
+      "bytes": 4090382,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_R_ridge/video.mp4",
+      "bytes": 4121562,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_S_direct/video.mp4",
+      "bytes": 4122041,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_V_direct/video.mp4",
+      "bytes": 4127234,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_three_oracle/video.mp4",
+      "bytes": 4127777,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_40_R_analytic/video.mp4",
+      "bytes": 4191185,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_40_R_direct/video.mp4",
+      "bytes": 4121969,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_40_R_oracle/video.mp4",
+      "bytes": 4079122,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_40_R_ridge/video.mp4",
+      "bytes": 4123203,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_40_S_direct/video.mp4",
+      "bytes": 4117596,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_40_V_direct/video.mp4",
+      "bytes": 4134435,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_40_three_oracle/video.mp4",
+      "bytes": 4122916,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_R_analytic/video.mp4",
+      "bytes": 4207968,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_R_direct/video.mp4",
+      "bytes": 4125278,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_R_oracle/video.mp4",
+      "bytes": 4075641,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_R_ridge/video.mp4",
+      "bytes": 4130583,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_S_direct/video.mp4",
+      "bytes": 4118448,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_V_direct/video.mp4",
+      "bytes": 4144109,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_three_oracle/video.mp4",
+      "bytes": 4132945,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/dense/video.mp4",
+      "bytes": 5212335,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/dense_seed1/video.mp4",
+      "bytes": 4883468,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/dense_seed2/video.mp4",
+      "bytes": 5203377,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/diagnostic_k2_analytic/video.mp4",
+      "bytes": 6150286,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/diagnostic_k2_draft/video.mp4",
+      "bytes": 5335765,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/diagnostic_k2_mean/video.mp4",
+      "bytes": 4292530,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/diagnostic_k2_ridge/video.mp4",
+      "bytes": 5359039,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k1_best_analytic/video.mp4",
+      "bytes": 5436197,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k1_direct/video.mp4",
+      "bytes": 5434930,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k1_oracle/video.mp4",
+      "bytes": 5398972,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k1_ridge/video.mp4",
+      "bytes": 5452571,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k2_best_analytic/video.mp4",
+      "bytes": 5478483,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k2_direct/video.mp4",
+      "bytes": 5365993,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k2_oracle/video.mp4",
+      "bytes": 5303065,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k2_ridge/video.mp4",
+      "bytes": 5349345,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k3_best_analytic/video.mp4",
+      "bytes": 5391808,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k3_direct/video.mp4",
+      "bytes": 5287728,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k3_oracle/video.mp4",
+      "bytes": 5230193,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/local_k3_ridge/video.mp4",
+      "bytes": 5319941,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_20_R_analytic/video.mp4",
+      "bytes": 5513300,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_20_R_direct/video.mp4",
+      "bytes": 5360865,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_20_R_oracle/video.mp4",
+      "bytes": 5262173,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_20_R_ridge/video.mp4",
+      "bytes": 5341974,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_20_S_direct/video.mp4",
+      "bytes": 5417162,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_20_V_direct/video.mp4",
+      "bytes": 5390699,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_20_three_oracle/video.mp4",
+      "bytes": 5361144,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_R_analytic/video.mp4",
+      "bytes": 5674159,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_R_direct/video.mp4",
+      "bytes": 5472806,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_R_oracle/video.mp4",
+      "bytes": 5324725,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_R_ridge/video.mp4",
+      "bytes": 5471566,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_S_direct/video.mp4",
+      "bytes": 5501321,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_V_direct/video.mp4",
+      "bytes": 5514293,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_three_oracle/video.mp4",
+      "bytes": 5497765,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_40_R_analytic/video.mp4",
+      "bytes": 5837354,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_40_R_direct/video.mp4",
+      "bytes": 5578899,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_40_R_oracle/video.mp4",
+      "bytes": 5331287,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_40_R_ridge/video.mp4",
+      "bytes": 5603649,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_40_S_direct/video.mp4",
+      "bytes": 5570548,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_40_V_direct/video.mp4",
+      "bytes": 5614948,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_40_three_oracle/video.mp4",
+      "bytes": 5596520,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_R_analytic/video.mp4",
+      "bytes": 6001915,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_R_direct/video.mp4",
+      "bytes": 5679091,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_R_oracle/video.mp4",
+      "bytes": 5381940,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_R_ridge/video.mp4",
+      "bytes": 5721073,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_S_direct/video.mp4",
+      "bytes": 5639314,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_V_direct/video.mp4",
+      "bytes": 5706340,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_three_oracle/video.mp4",
+      "bytes": 5718333,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "videos/F01_CLAP_k2_repair.mp4",
+      "bytes": 2438549,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "videos/I02_FACE_k2_repair.mp4",
+      "bytes": 2415037,
+      "full_video_audio_decode": "pass"
+    },
+    {
+      "path": "videos/T04_TEXT_k2_repair.mp4",
+      "bytes": 4305731,
+      "full_video_audio_decode": "pass"
+    }
+  ],
+  "all_passed": true,
+  "new_future_branches": 0,
+  "new_DiT_forwards": 0,
+  "phase5_MLP": false,
+  "new_online": false,
+  "checkpoints": 15
+}

@@ -1,0 +1,105 @@
+{
+  "sampling": "16 frames, deterministic middle of 16 equal bins",
+  "device": "cpu",
+  "scope": "custom-input subset; not the full VBench benchmark; one seed per method/case",
+  "metrics": {
+    "subject_consistency": [
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/HHHH/measured_0.mp4",
+        "video_results": 0.5354267152647177
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/HHH/measured_0.mp4",
+        "video_results": 0.5504672383268674
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/LLHH050FRESH/measured_0.mp4",
+        "video_results": 0.5535735045870145
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/LHHH075FRESH/measured_0.mp4",
+        "video_results": 0.5475296350816886
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/DPCACHE3/measured_0.mp4",
+        "video_results": 0.5596635356545449
+      }
+    ],
+    "background_consistency": [
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/HHHH/measured_0.mp4",
+        "video_results": 0.7764397462209066,
+        "video_sim": 11.646596193313599,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/HHH/measured_0.mp4",
+        "video_results": 0.7743049442768097,
+        "video_sim": 11.614574164152145,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/LLHH050FRESH/measured_0.mp4",
+        "video_results": 0.7286949475606282,
+        "video_sim": 10.930424213409424,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/LHHH075FRESH/measured_0.mp4",
+        "video_results": 0.7117581228415172,
+        "video_sim": 10.676371842622757,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/DPCACHE3/measured_0.mp4",
+        "video_results": 0.7849854588508606,
+        "video_sim": 11.774781882762909,
+        "cnt_per_video": 15
+      }
+    ],
+    "imaging_quality_raw_0_100": [
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/HHHH/measured_0.mp4",
+        "video_results": 68.95037651062012
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/HHH/measured_0.mp4",
+        "video_results": 66.3373167514801
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/LLHH050FRESH/measured_0.mp4",
+        "video_results": 73.75924706459045
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/LHHH075FRESH/measured_0.mp4",
+        "video_results": 72.52102971076965
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/DPCACHE3/measured_0.mp4",
+        "video_results": 60.36189675331116
+      }
+    ],
+    "aesthetic_quality": [
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/HHHH/measured_0.mp4",
+        "video_results": 0.6882302761077881
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/HHH/measured_0.mp4",
+        "video_results": 0.6903532147407532
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/LLHH050FRESH/measured_0.mp4",
+        "video_results": 0.6895667910575867
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/LHHH075FRESH/measured_0.mp4",
+        "video_results": 0.6589566469192505
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2_ablation_confirm/DPCACHE3/measured_0.mp4",
+        "video_results": 0.574426531791687
+      }
+    ]
+  }
+}

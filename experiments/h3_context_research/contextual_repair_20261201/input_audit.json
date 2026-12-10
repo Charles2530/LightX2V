@@ -1,0 +1,28 @@
+{
+  "decision_inputs": [
+    "current draft",
+    "past drafts",
+    "current same-step spatial and temporal drafts",
+    "task-visible reference conditions"
+  ],
+  "forbidden_inputs_not_used": [
+    "future branches",
+    "dense final",
+    "later denoising drafts"
+  ],
+  "oracle_exceptions": [
+    "oracle predictor labels and upper bound",
+    "R/B/V selection and S quadrant/replay selection"
+  ],
+  "temporal_visibility": "t+1 refers to spatial video time at the current denoising decision, jointly generated and already available; no later denoising draft is read",
+  "reference_nn": "3x3 reference window minimizes current draft-to-reference squared L2, anchors nearest temporal first/last frame; no final matching",
+  "residual": "k2/k3 mean of neighbors current-minus-previous draft; k1 unavailable",
+  "sparse_map_weight": "not captured in saved source; skipped rather than replaced with dense attention attribution",
+  "negative_controls": [
+    "random same-frame non-neighbor mean",
+    "within-video same-frame shuffled context (batch size1)",
+    "wrong temporal offset one third duration",
+    "shuffled reference",
+    "residual random/shuffled/wrong-time"
+  ]
+}

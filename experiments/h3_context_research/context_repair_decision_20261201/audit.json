@@ -1,0 +1,2505 @@
+{
+  "commit": "71b4e9dc03ac842ab6fa0743abb0410f7506a439",
+  "branch": "spec-h3",
+  "tracked_worktree_status": " M lightx2v/common/ops/attn/__init__.py\n M lightx2v/common/ops/attn/dynamic_sparse_attn.py\n M lightx2v/common/ops/attn/sage_attn.py\n M lightx2v/models/networks/minimax_h3/infer/feature_caching/dpcache/schedule.py\n M lightx2v/models/networks/minimax_h3/weights/transformer_weights.py\n",
+  "worktree_clean": false,
+  "source_files": [
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/dense_drafts.pt",
+      "bytes": 223789217,
+      "sha256": "0b1108dd6816482f3124478eea640d03cfe3ab28854e5d3dc83b407e006dcd29",
+      "tensors": [
+        {
+          "key": ".snapshots.0.xt_video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.0.xt_audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.0.video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.0.audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.xt_video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.xt_audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.xt_video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.xt_audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.xt_video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.xt_audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k1_b0.pt",
+      "bytes": 27974845,
+      "sha256": "9db4b3a645955ab3671e25ec0e2d9aedb0e42ded1e1294f958c2aa08ab87b8b5",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k1_b1.pt",
+      "bytes": 27974845,
+      "sha256": "8fdceb2966241f7b18044cfa336a80979e1e83ebefc930f0c4e36ac2386a3ab4",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k1_b2.pt",
+      "bytes": 27974845,
+      "sha256": "3fbf0227534cb733f5457b22775def505a4ee8043872289ac84993c6afb836dd",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k1_b3.pt",
+      "bytes": 27974845,
+      "sha256": "8c6f546ba39783fc0e0116fe923c2e07104b2def9e98ec3ce87dfcaa98b7f3fe",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k1_b4.pt",
+      "bytes": 27974845,
+      "sha256": "4d720ff8b929d79b25ec400d1e1c2ad6abf4e5e77e7fb5c4bbc3e854ed563401",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k1_b5.pt",
+      "bytes": 27974845,
+      "sha256": "234ea7245eb6c6c7d39f6500bb80132862f4927311f5a168ac0557511acaa284",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k1_b6.pt",
+      "bytes": 27974845,
+      "sha256": "3eb440d8fcc4ca50f334528a0ff437d5702fb37dc73c96bf089f8c6bc7d8c1ec",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k1_b7.pt",
+      "bytes": 27974845,
+      "sha256": "8662b913ef812f78bb4e8353488d54ea52eb30ca3351fb6550965dbe0bf85783",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k2_b0.pt",
+      "bytes": 27974845,
+      "sha256": "415bce8dd18d153158508d951abd8b7d619b2247ab7ac295481f2b51eec85e48",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k2_b1.pt",
+      "bytes": 27974845,
+      "sha256": "9001a2997dc5ce65ab64b3b7ec8a0c0b2167be387f30fca6559ca9671edcdd73",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k2_b2.pt",
+      "bytes": 27974845,
+      "sha256": "7e77cdc2ce3bc56270579dd04f655e641bbb3572c86ac9f8687f1450623cdbcc",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k2_b3.pt",
+      "bytes": 27974845,
+      "sha256": "62d562ff19689b95b82deafa201590ef3abbc8331c066e8a6005ced4cdd712a1",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k2_b4.pt",
+      "bytes": 27974845,
+      "sha256": "63c7dff4610bd331b8834b0eabe1810083f793c767a245ecbc4d6a61fdda7593",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k2_b5.pt",
+      "bytes": 27974845,
+      "sha256": "501c2d3be53b2c88e76f9de65adbfd16c5de1551c43ec07881caec9a399e8e56",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k2_b6.pt",
+      "bytes": 27974845,
+      "sha256": "3248c078e4ec87098146bb22b0957b5f057f2a6a52b575ac4526df50ff06f8e2",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k2_b7.pt",
+      "bytes": 27974845,
+      "sha256": "9581879ed01745828ae3be6eb08946167627ffc1e419a37dfe6b49d6d4932357",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k3_b0.pt",
+      "bytes": 27974845,
+      "sha256": "f32da59a178aceba99d038b4cc86230e647b24cd3c3c918a0089434d91de08d1",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k3_b1.pt",
+      "bytes": 27974845,
+      "sha256": "866d7e99b37b0405cc8cb63621711c3e5a3b88edfe440d7f32b7ffcab93b6977",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k3_b2.pt",
+      "bytes": 27974845,
+      "sha256": "151fba5ca87a6585798a28f1f5f3700a1b67f3ee49c8887fb06047bb504ac2bc",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k3_b3.pt",
+      "bytes": 27974845,
+      "sha256": "0c4e338cfbca7c8059b2df00ccc882a926ba85d59e278a091422d33774093b60",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k3_b4.pt",
+      "bytes": 27974845,
+      "sha256": "0148f6cf40d89019db8523e61f5a8143fd478f3421e45bf79298675fd82a7ee4",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k3_b5.pt",
+      "bytes": 27974845,
+      "sha256": "0dc98daa2c129afa2ffa80a59c987cd9a64c86d7a83e751b67da25faee71008d",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k3_b6.pt",
+      "bytes": 27974845,
+      "sha256": "6d78eaa6065278ed2664e79e8fb4bc2045dee27ae94bbd8a61b07cc7be873e57",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/T04_TEXT/full_k3_b7.pt",
+      "bytes": 27974845,
+      "sha256": "7c6a51ef06f0ac382ef7f1805cb9e283a2e1ffbf8f7cc1d7d9e2cd06d94539b9",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            72576,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            810,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/dense_drafts.pt",
+      "bytes": 180263137,
+      "sha256": "c7dd6564a77705bd1b0f8d02a31e4581684917b6bb94f15be2889868a85eef38",
+      "tensors": [
+        {
+          "key": ".snapshots.0.xt_video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.0.xt_audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.0.video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.0.audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.xt_video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.xt_audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.xt_video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.xt_audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.xt_video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.xt_audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k1_b0.pt",
+      "bytes": 22534077,
+      "sha256": "68b5aaad318ce3274d818013a62f79d498f93c1f8a71e81aafabb7f8f0da6014",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k1_b1.pt",
+      "bytes": 22534077,
+      "sha256": "22ceb3578baf7863c25d90d2594b4c2fa3e285de2875b4554bd530c06d1f7c10",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k1_b2.pt",
+      "bytes": 22534077,
+      "sha256": "d5a3f39bf5fbc5d89b155ebaccd1162be8711683ec80bd7c2e428ce12fd2b9ca",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k1_b3.pt",
+      "bytes": 22534077,
+      "sha256": "a941b3ccc041e1519c3a4c7ff0f3bf65a79adc31e5bb9a7b428bde185841de8f",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k1_b4.pt",
+      "bytes": 22534077,
+      "sha256": "411638c39ccfc8ccca039bf28a1930995ade3ed29b329f4ec67b0780e6906fb5",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k1_b5.pt",
+      "bytes": 22534077,
+      "sha256": "14ce5b8c40fbd84cfbd3a97dad8c29dea55bbbc665b4fc7a9545d18abacd18e0",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k1_b6.pt",
+      "bytes": 22534077,
+      "sha256": "b94be94a126526a0c57de6d0121ac2303d2a99ab1e6c1980c8bbd10ca60dd36a",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k1_b7.pt",
+      "bytes": 22534077,
+      "sha256": "33c704c4ca8ae6d3482b442b7e8f2a3e7dd7f7b71dcc284d3028df8481fbec51",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k2_b0.pt",
+      "bytes": 22534077,
+      "sha256": "91fcb4b9e0ee86901a14120f438d340899c5bc39736fc6bcc6acc5f81e44d954",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k2_b1.pt",
+      "bytes": 22534077,
+      "sha256": "084aee51762ef2e161bc8f44dec7ede3967b809d904144e384cbfcf2ad57ed2c",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k2_b2.pt",
+      "bytes": 22534077,
+      "sha256": "188c8052835b460be83564968feab850446c70d829d95249cb23762f5089ffb9",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k2_b3.pt",
+      "bytes": 22534077,
+      "sha256": "e6d1a83653f6b28e25cc37426881496263ac76cdbfaf40cc5d7ef09280a0ce93",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k2_b4.pt",
+      "bytes": 22534077,
+      "sha256": "fbd7e35e6b245124f7ae0cccc6718354bd0f63f5ca25c47da60249fde3e9fc28",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k2_b5.pt",
+      "bytes": 22534077,
+      "sha256": "c8215f76a197b2a450e4f922cfb18b044192ff9e562d2e89083358dc37de705b",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k2_b6.pt",
+      "bytes": 22534077,
+      "sha256": "14de1027a3b30608d09ec1e2f021412973ced71919db76408c6e81c6471f79b7",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k2_b7.pt",
+      "bytes": 22534077,
+      "sha256": "7518e3f9358d9968b72267fe6e2f573152f3f43b2dc3ffb1a4200b6a443d7caf",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k3_b0.pt",
+      "bytes": 22534077,
+      "sha256": "f7403eabd48ac35f5ec94ccfc24a372b905bc9af5e67c2b81dad74be0f716f1c",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k3_b1.pt",
+      "bytes": 22534077,
+      "sha256": "c64a5045c4bd2d08c3846d44bf555ff4aed1eedacb567585ac4b32729df407dc",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k3_b2.pt",
+      "bytes": 22534077,
+      "sha256": "2c05173e3c9f69e427d4fd42caaebdc9ab4e500ef01509e37b7ba25d23bca975",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k3_b3.pt",
+      "bytes": 22534077,
+      "sha256": "fdcc68955df47cf212a15d353ceabcb42c200c320e17245bb76dfa31476a7e66",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k3_b4.pt",
+      "bytes": 22534077,
+      "sha256": "0bb115180449dba8302d545e115fa3c37457f5d2038d368bd84bf9ed7b177d9f",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k3_b5.pt",
+      "bytes": 22534077,
+      "sha256": "cf02f2e9873ca03fad7a577f51918aebbc80be7ad10c6368c8755fc1f6f35c2a",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k3_b6.pt",
+      "bytes": 22534077,
+      "sha256": "6c9ade6180531adf16a8c7c2da5b4c2302db7c5feff64acf87f05ece158dc8eb",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/I02_FACE/full_k3_b7.pt",
+      "bytes": 22534077,
+      "sha256": "6f0d022f6e47357764d6e292b0a6f209c0591e718cadc12c5c5b696b33cccde1",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            58464,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            640,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/dense_drafts.pt",
+      "bytes": 121197473,
+      "sha256": "0f31b0762cb3b8d9d53efd14faf6e9460c7df12e7d87a83f40ef1785353d9fea",
+      "tensors": [
+        {
+          "key": ".snapshots.0.xt_video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.0.xt_audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.0.video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.0.audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.xt_video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.xt_audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.1.audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.xt_video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.xt_audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.2.audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.xt_video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.xt_audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".snapshots.3.audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k1_b0.pt",
+      "bytes": 15150781,
+      "sha256": "ce30cf0224fc615f5f8382ca7c39f0b6b81597480e30aab6621a7b3dd182efec",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k1_b1.pt",
+      "bytes": 15150781,
+      "sha256": "1ae0d2b9cd7c98598d870d93a6d7c3563487ffb397d77f08fa97bb3d7452b175",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k1_b2.pt",
+      "bytes": 15150781,
+      "sha256": "d6b53a7ec0628c37c54c18644c2db49921c89e64ddc9ccb498b17f84d302c0fe",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k1_b3.pt",
+      "bytes": 15150781,
+      "sha256": "627883526a1f40fd64ef030c22b6ee29e3f4382f366e1006c688f0ddd2a9a771",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k1_b4.pt",
+      "bytes": 15150781,
+      "sha256": "665922fd9c81ba386ed2c498f13732d35dae625c313f83f03506a5b5abed76e3",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k1_b5.pt",
+      "bytes": 15150781,
+      "sha256": "fdcff9a21472a23a08872593c451ed0546fc83afb0bf7adcdc23e79ac8729a67",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k1_b6.pt",
+      "bytes": 15150781,
+      "sha256": "63304136354332182ffa23291b7ef1aa67ad2537612c267873e5e4d5f18e3ea5",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k1_b7.pt",
+      "bytes": 15150781,
+      "sha256": "e69a368f78175eba6ff63840118a68647826aea48441a13aa87176a941075ddd",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k2_b0.pt",
+      "bytes": 15150781,
+      "sha256": "0f78a78d03e72b111524d4f7e4b4a7399999b03eaf17a79740c273ee48f0ce77",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k2_b1.pt",
+      "bytes": 15150781,
+      "sha256": "acb0cada1de9962b9dd3dbaa1b7e0c9ca06086851fefffcc8d3e113e24a5e12c",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k2_b2.pt",
+      "bytes": 15150781,
+      "sha256": "5094eca8f7d942ad4fe6c597f8e0c59e55b0f0d18ba91e70850983f8d12582e5",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k2_b3.pt",
+      "bytes": 15150781,
+      "sha256": "b3a4302a61ad0236d3e21c52f3a218222c54d82a9c8fe9181122b6798014f3e0",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k2_b4.pt",
+      "bytes": 15150781,
+      "sha256": "789ae32e9fd123dcebc18ee438a8e83fd7064ce87bf98f90776d2b7d925987df",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k2_b5.pt",
+      "bytes": 15150781,
+      "sha256": "e1761226ff528f9531689d3d9af50b9d77bb95d77077c7e2b4ba407c8072edeb",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k2_b6.pt",
+      "bytes": 15150781,
+      "sha256": "390e1b5140404e2eec05075a2a4e7cee0440b341cfc387acad52f172124a015f",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k2_b7.pt",
+      "bytes": 15150781,
+      "sha256": "6b4ff23d8ffd732a6e3dc6fe7e617372cbb188f50079de756196dc90f73860be",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k3_b0.pt",
+      "bytes": 15150781,
+      "sha256": "3e88551a7dcbfb942065385cee823428d7899e8ef9a27fc90778f755b56c812f",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k3_b1.pt",
+      "bytes": 15150781,
+      "sha256": "685762f40993e9aa3fa1e9a86f20e6fad9cfa69ba5db5e57781d46896abb8136",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k3_b2.pt",
+      "bytes": 15150781,
+      "sha256": "5d6fb59de1c062eba465fe1c44c535611215bbc8a74d0ac6856a54fbe55c6fbe",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k3_b3.pt",
+      "bytes": 15150781,
+      "sha256": "cfcfd9d0421a1744b3fcfc9ffd8c26f4f1de092f836d3d77a9a796f4fdaa18b3",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k3_b4.pt",
+      "bytes": 15150781,
+      "sha256": "dbdeae30518bacafbbfa6a237bc27abfa88b8fb3b74e38c5735c3274b218ea21",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k3_b5.pt",
+      "bytes": 15150781,
+      "sha256": "8629fda610680057f8cf04a2ef07aeed0da10f7cca2df01dbecda2709b878604",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k3_b6.pt",
+      "bytes": 15150781,
+      "sha256": "8485c10d637768507f88c35401e426b9e9b61bd8545a7f0149fe988c72aafb9c",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_saturation_20261130/F01_CLAP/full_k3_b7.pt",
+      "bytes": 15150781,
+      "sha256": "4c28046ac06424efd9902018874f14ceb4e3fba45a1dbfd74aaa0583a4eb7588",
+      "tensors": [
+        {
+          "key": ".video",
+          "shape": [
+            39312,
+            96
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "key": ".audio",
+          "shape": [
+            414,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ]
+    }
+  ],
+  "mapping": [
+    {
+      "scene": "T04_TEXT",
+      "request": {
+        "task": "t2av",
+        "prompt": "A steady nighttime street shot of a small cafe with a glowing sign that reads \"MOON CAFE\". Rain beads on the window, reflections shimmer on the pavement and a small hanging sign moves gently in the wind. Keep the letters readable. Rain and light street ambience, no speech or music.",
+        "size": [
+          768,
+          1344
+        ],
+        "num_frames": 243,
+        "seed": 0,
+        "return_result_tensor": true
+      },
+      "geometry": {
+        "num_frames": 243,
+        "height": 768,
+        "width": 1344,
+        "num_latent_frames": 72,
+        "latent_height": 48,
+        "latent_width": 84,
+        "num_audio_latents": 405,
+        "num_condition_video_rows": 0,
+        "num_condition_audio_rows": 0
+      },
+      "tokens": 72576,
+      "packed_coordinates": 96,
+      "grid": [
+        72,
+        24,
+        42
+      ],
+      "index_mapping": "token i -> t=i//1008; y=(i%1008)//42; x=i%42; coordinates=24channels x2x2patch",
+      "steps": [
+        {
+          "k": 1,
+          "snapshot_index": 0,
+          "sigma_video": 1.0,
+          "sigma_audio": 1.0
+        },
+        {
+          "k": 2,
+          "snapshot_index": 1,
+          "sigma_video": 0.9473684430122375,
+          "sigma_audio": 0.8999999761581421
+        },
+        {
+          "k": 3,
+          "snapshot_index": 2,
+          "sigma_video": 0.8571428656578064,
+          "sigma_audio": 0.75
+        },
+        {
+          "k": 4,
+          "snapshot_index": 3,
+          "sigma_video": 0.6666666865348816,
+          "sigma_audio": 0.5
+        }
+      ]
+    },
+    {
+      "scene": "I02_FACE",
+      "request": {
+        "task": "i2av",
+        "prompt": "The adult woman in the reference image looks toward the camera and says, \"Welcome back. It is a beautiful day.\" Preserve her identity, clothing and background. Natural blinking and lip motion, subtle hair movement, locked camera, no cuts. Clear speech with quiet room tone, no music.",
+        "size": [
+          768,
+          1344
+        ],
+        "num_frames": 192,
+        "seed": 0,
+        "return_result_tensor": true,
+        "image_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/assets/inputs/imgs/woman.jpeg"
+      },
+      "geometry": {
+        "num_frames": 192,
+        "height": 768,
+        "width": 1344,
+        "num_latent_frames": 57,
+        "latent_height": 48,
+        "latent_width": 84,
+        "num_audio_latents": 320,
+        "num_condition_video_rows": 1008,
+        "num_condition_audio_rows": 0
+      },
+      "tokens": 57456,
+      "packed_coordinates": 96,
+      "grid": [
+        57,
+        24,
+        42
+      ],
+      "index_mapping": "token i -> t=i//1008; y=(i%1008)//42; x=i%42; coordinates=24channels x2x2patch",
+      "steps": [
+        {
+          "k": 1,
+          "snapshot_index": 0,
+          "sigma_video": 1.0,
+          "sigma_audio": 1.0
+        },
+        {
+          "k": 2,
+          "snapshot_index": 1,
+          "sigma_video": 0.9473684430122375,
+          "sigma_audio": 0.8999999761581421
+        },
+        {
+          "k": 3,
+          "snapshot_index": 2,
+          "sigma_video": 0.8571428656578064,
+          "sigma_audio": 0.75
+        },
+        {
+          "k": 4,
+          "snapshot_index": 3,
+          "sigma_video": 0.6666666865348816,
+          "sigma_audio": 0.5
+        }
+      ]
+    },
+    {
+      "scene": "F01_CLAP",
+      "request": {
+        "task": "fl2av",
+        "prompt": "A realistic locked-off close-up framed from the neck to the waist of a single adult man wearing a plain dark blue short-sleeved T-shirt, standing against a plain warm gray wall in a quiet room. His head stays outside the image; his forearms and both hands remain fully visible. He starts with his hands separated at chest height, then slowly claps his hands several times, visibly bringing his palms together and separating them fully between claps. Each palm contact produces one crisp, dry handclap at the same moment, with quiet gaps between claps. He finishes with his hands separated at chest height, matching the reference pose. Natural soft indoor lighting, steady framing, no camera motion, no cuts, no other people, no speech, no music, and no other prominent sounds.",
+        "size": [
+          768,
+          1344
+        ],
+        "num_frames": 124,
+        "seed": 0,
+        "return_result_tensor": true,
+        "image_path": "/mnt/afs_1/charles/experiments/minimax_h3/consistent_20261022/MiniMax_H3_consistent_inputs_20261022/inputs/first_frame.png",
+        "last_frame_path": "/mnt/afs_1/charles/experiments/minimax_h3/consistent_20261022/MiniMax_H3_consistent_inputs_20261022/inputs/last_frame.png"
+      },
+      "geometry": {
+        "num_frames": 124,
+        "height": 768,
+        "width": 1344,
+        "num_latent_frames": 37,
+        "latent_height": 48,
+        "latent_width": 84,
+        "num_audio_latents": 207,
+        "num_condition_video_rows": 2016,
+        "num_condition_audio_rows": 0
+      },
+      "tokens": 37296,
+      "packed_coordinates": 96,
+      "grid": [
+        37,
+        24,
+        42
+      ],
+      "index_mapping": "token i -> t=i//1008; y=(i%1008)//42; x=i%42; coordinates=24channels x2x2patch",
+      "steps": [
+        {
+          "k": 1,
+          "snapshot_index": 0,
+          "sigma_video": 1.0,
+          "sigma_audio": 1.0
+        },
+        {
+          "k": 2,
+          "snapshot_index": 1,
+          "sigma_video": 0.9473684430122375,
+          "sigma_audio": 0.8999999761581421
+        },
+        {
+          "k": 3,
+          "snapshot_index": 2,
+          "sigma_video": 0.8571428656578064,
+          "sigma_audio": 0.75
+        },
+        {
+          "k": 4,
+          "snapshot_index": 3,
+          "sigma_video": 0.6666666865348816,
+          "sigma_audio": 0.5
+        }
+      ]
+    }
+  ],
+  "new_branches_generated": 0,
+  "entrypoints": {
+    "sampler": "/mnt/afs_1/charles/codes/5090/LightX2V-main/lightx2v/models/schedulers/minimax_h3/token_saturation.py",
+    "source_capture": "/mnt/afs_1/charles/experiments/context_saturation_20261130/run_branches.py",
+    "hidden_observation": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/capture_hidden.py"
+  },
+  "original_dense_hook_verified": {
+    "T04_TEXT": {
+      "video_equal": true,
+      "audio_equal": true,
+      "video_sigmas": [
+        1.0,
+        0.9473684430122375,
+        0.8571428656578064,
+        0.6666666865348816,
+        0.0
+      ],
+      "audio_sigmas": [
+        1.0,
+        0.8999999761581421,
+        0.75,
+        0.5,
+        0.0
+      ]
+    },
+    "I02_FACE": {
+      "video_equal": true,
+      "audio_equal": true,
+      "video_sigmas": [
+        1.0,
+        0.9473684430122375,
+        0.8571428656578064,
+        0.6666666865348816,
+        0.0
+      ],
+      "audio_sigmas": [
+        1.0,
+        0.8999999761581421,
+        0.75,
+        0.5,
+        0.0
+      ]
+    },
+    "F01_CLAP": {
+      "video_equal": true,
+      "audio_equal": true,
+      "video_sigmas": [
+        1.0,
+        0.9473684430122375,
+        0.8571428656578064,
+        0.6666666865348816,
+        0.0
+      ],
+      "audio_sigmas": [
+        1.0,
+        0.8999999761581421,
+        0.75,
+        0.5,
+        0.0
+      ]
+    }
+  }
+}

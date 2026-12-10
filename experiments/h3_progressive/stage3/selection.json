@@ -1,0 +1,58 @@
+{
+  "n_prompt_seed_pairs": 7,
+  "hardware": "single RTX5090; other card idle",
+  "resource": {
+    "LLHH050": 7,
+    "LLHH050FRESH": 7,
+    "LLLH050": 7,
+    "L0375L050HH": 7,
+    "LLHH0375": 7,
+    "HHH": 7,
+    "HH": 7
+  },
+  "selected_for_full": [
+    "LLHH050",
+    "LLHH050_BUMP010",
+    "LLLH050",
+    "HHH",
+    "HH"
+  ],
+  "slow_tier_ranking": [
+    {
+      "variant": "LLHH050",
+      "inferior_metric_count": 8,
+      "negative_sigma_sum": 33.88827647936514,
+      "latency_s": 21.289401338568755,
+      "mean_abs_lufs_delta": 5.746808482025413
+    },
+    {
+      "variant": "LLHH050FRESH",
+      "inferior_metric_count": 8,
+      "negative_sigma_sum": 36.91163213325634,
+      "latency_s": 21.387017909969604,
+      "mean_abs_lufs_delta": 5.586112251522196
+    },
+    {
+      "variant": "L0375L050HH",
+      "inferior_metric_count": 8,
+      "negative_sigma_sum": 58.21198509446613,
+      "latency_s": 20.668197314654076,
+      "mean_abs_lufs_delta": 6.06638152368
+    },
+    {
+      "variant": "LLHH0375",
+      "inferior_metric_count": 8,
+      "negative_sigma_sum": 66.1114250025582,
+      "latency_s": 20.175185365336283,
+      "mean_abs_lufs_delta": 6.542901894396443
+    }
+  ],
+  "fast_tier": "LLLH050 is the only screened progressive configuration faster than HH by the stage1 estimate; remains unapproved",
+  "rule": "Exploratory lexicographic metric screening, no quality pass. Full set reuses screen cases; selection bias disclosed.",
+  "not_selected": {
+    "LLHH050FRESH": "Less favorable standardized multi-metric departure in this subset; not a universal rejection",
+    "L0375L050HH": "Less favorable standardized multi-metric departure in this subset; not a universal rejection",
+    "LLHH0375": "Less favorable standardized multi-metric departure in this subset; not a universal rejection"
+  },
+  "additional_ablation_candidate": "LLHH050_BUMP010"
+}

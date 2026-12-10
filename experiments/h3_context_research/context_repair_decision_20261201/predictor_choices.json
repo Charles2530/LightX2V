@@ -1,0 +1,53 @@
+[
+  {
+    "scene": "T04_TEXT",
+    "analytic_selected_on": [
+      "I02_FACE",
+      "F01_CLAP"
+    ],
+    "analytic": [
+      "spatial_bilinear",
+      "residual_uniform",
+      "residual_uniform"
+    ],
+    "learned": [
+      "ridge_spatial_reference_temporal",
+      "ridge_spatial_reference_temporal",
+      "ridge_spatial_reference_temporal"
+    ]
+  },
+  {
+    "scene": "I02_FACE",
+    "analytic_selected_on": [
+      "T04_TEXT",
+      "F01_CLAP"
+    ],
+    "analytic": [
+      "spatial_bilinear",
+      "residual_uniform",
+      "residual_uniform"
+    ],
+    "learned": [
+      "ridge_spatial_reference_temporal",
+      "ridge_spatial_reference_temporal",
+      "ridge_spatial_reference_temporal"
+    ]
+  },
+  {
+    "scene": "F01_CLAP",
+    "analytic_selected_on": [
+      "T04_TEXT",
+      "I02_FACE"
+    ],
+    "analytic": [
+      "spatial_bilinear",
+      "residual_uniform",
+      "residual_uniform"
+    ],
+    "learned": [
+      "ridge_spatial_reference_temporal",
+      "ridge_spatial_reference_temporal",
+      "ridge_spatial_reference_temporal"
+    ]
+  }
+]

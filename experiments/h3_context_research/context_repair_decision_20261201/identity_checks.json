@@ -1,0 +1,83 @@
+[
+  {
+    "scene": "T04_TEXT",
+    "k": 1,
+    "identity_max_abs": 1.4210854715202004e-14,
+    "identity_mean_abs": 1.6308970634887138e-15,
+    "identity_max_relative": 5.285615813935968e-16,
+    "identity_mean_relative": 9.000233666161434e-17,
+    "variance": "population trace ddof0; sampleddof1 diagnostic exported"
+  },
+  {
+    "scene": "T04_TEXT",
+    "k": 2,
+    "identity_max_abs": 1.0658141036401503e-14,
+    "identity_mean_abs": 7.277157333030131e-16,
+    "identity_max_relative": 4.757033681117803e-16,
+    "identity_mean_relative": 8.76402222153241e-17,
+    "variance": "population trace ddof0; sampleddof1 diagnostic exported"
+  },
+  {
+    "scene": "T04_TEXT",
+    "k": 3,
+    "identity_max_abs": 4.884981308350689e-15,
+    "identity_mean_abs": 2.601802212339941e-16,
+    "identity_max_relative": 4.723063294688435e-16,
+    "identity_mean_relative": 8.830543671289963e-17,
+    "variance": "population trace ddof0; sampleddof1 diagnostic exported"
+  },
+  {
+    "scene": "I02_FACE",
+    "k": 1,
+    "identity_max_abs": 1.4210854715202004e-14,
+    "identity_mean_abs": 7.693486539074127e-16,
+    "identity_max_relative": 4.960082275024509e-16,
+    "identity_mean_relative": 8.742271612417082e-17,
+    "variance": "population trace ddof0; sampleddof1 diagnostic exported"
+  },
+  {
+    "scene": "I02_FACE",
+    "k": 2,
+    "identity_max_abs": 1.4210854715202004e-14,
+    "identity_mean_abs": 3.4117363587880423e-16,
+    "identity_max_relative": 4.956111943555612e-16,
+    "identity_mean_relative": 8.773700757639306e-17,
+    "variance": "population trace ddof0; sampleddof1 diagnostic exported"
+  },
+  {
+    "scene": "I02_FACE",
+    "k": 3,
+    "identity_max_abs": 3.552713678800501e-15,
+    "identity_mean_abs": 1.8395870511780506e-16,
+    "identity_max_relative": 5.08765429930566e-16,
+    "identity_mean_relative": 8.850278173049981e-17,
+    "variance": "population trace ddof0; sampleddof1 diagnostic exported"
+  },
+  {
+    "scene": "F01_CLAP",
+    "k": 1,
+    "identity_max_abs": 2.842170943040401e-14,
+    "identity_mean_abs": 8.691135779980344e-16,
+    "identity_max_relative": 4.813310767572482e-16,
+    "identity_mean_relative": 8.475458000960177e-17,
+    "variance": "population trace ddof0; sampleddof1 diagnostic exported"
+  },
+  {
+    "scene": "F01_CLAP",
+    "k": 2,
+    "identity_max_abs": 1.4210854715202004e-14,
+    "identity_mean_abs": 3.757972173590769e-16,
+    "identity_max_relative": 5.091311656848993e-16,
+    "identity_mean_relative": 8.682089121059805e-17,
+    "variance": "population trace ddof0; sampleddof1 diagnostic exported"
+  },
+  {
+    "scene": "F01_CLAP",
+    "k": 3,
+    "identity_max_abs": 3.552713678800501e-15,
+    "identity_mean_abs": 2.1400318299467206e-16,
+    "identity_max_relative": 4.4383214457444663e-16,
+    "identity_mean_relative": 8.822675949498328e-17,
+    "variance": "population trace ddof0; sampleddof1 diagnostic exported"
+  }
+]

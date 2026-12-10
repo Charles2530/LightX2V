@@ -1,0 +1,26 @@
+{
+  "checkpoint": "/mnt/afs_1/charles/models/LightVAE/lightvae-lite-h3-decoder.safetensors",
+  "kept_layers": [
+    1,
+    3,
+    6,
+    9,
+    13,
+    16,
+    18,
+    21,
+    26,
+    27,
+    30,
+    34
+  ],
+  "original_depth": 36,
+  "decoder_depth": 12,
+  "decoder_linear_dtype": "torch.float16",
+  "sensitive_dtype": "torch.float32",
+  "attention": "sage_attn2",
+  "original_encoder_retained": true,
+  "original_tiling_retained": true,
+  "strict_state_dict": true,
+  "note": "Decoder/post_quant_conv use official LightVAE weights. Encoder retains original FP8 checkpoint. No training."
+}

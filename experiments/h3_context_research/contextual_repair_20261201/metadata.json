@@ -1,0 +1,18 @@
+{
+  "branch": "spec-h3",
+  "head": "71b4e9dc03ac842ab6fa0743abb0410f7506a439",
+  "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130",
+  "new_denoising_branches_generated": 0,
+  "decision_index": "k=1/2/3 maps snapshots[0/1/2], source field step=1/2/3; source filename b0..b7 maps math b1..b8",
+  "variance": "population mean squared vector deviation; ddof=0; 96 packed coordinates=24channels x2x2; per-coordinate variance saved",
+  "normalization": "torch float64 lower median of dense-final packed token L2 norms squared",
+  "S": "squared forward difference d[k+1]-d[k]; S3 equals L3 exactly; all S forward-looking and analysis-only",
+  "labels": "L high if exceeding whole-video step-specific75th percentile; fixed threshold for region subsets and bootstrap",
+  "sample_independence": "requested token bootstrap; neighbouring tokens correlated, CI describes token-resampling uncertainty, not prompt generalization",
+  "classification": [
+    "dense oracle analysis",
+    "oracle replay",
+    "real inference only after gates"
+  ],
+  "stopping_rule": "any requested stop condition blocks learned-head training"
+}

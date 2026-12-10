@@ -1,0 +1,1362 @@
+{
+  "unchanged_original_files": 75,
+  "repository_head_and_original_changes_unchanged": true,
+  "strict_policy_online_identical_latents": {
+    "T04_TEXT": true,
+    "I02_FACE": true,
+    "F01_CLAP": true
+  },
+  "new_dense_vs_saved_dense": {
+    "T04_TEXT": {
+      "video": {
+        "exact": true,
+        "max_absolute_difference": 0.0
+      },
+      "audio": {
+        "exact": true,
+        "max_absolute_difference": 0.0
+      }
+    },
+    "I02_FACE": {
+      "video": {
+        "exact": true,
+        "max_absolute_difference": 0.0
+      },
+      "audio": {
+        "exact": true,
+        "max_absolute_difference": 0.0
+      }
+    },
+    "F01_CLAP": {
+      "video": {
+        "exact": true,
+        "max_absolute_difference": 0.0
+      },
+      "audio": {
+        "exact": true,
+        "max_absolute_difference": 0.0
+      }
+    }
+  },
+  "native_replay_vs_online_mask": {
+    "T04_TEXT": {
+      "exact": true,
+      "different_tokens": 0,
+      "different_fraction": 0.0,
+      "same_commit_count": true,
+      "committed_jaccard": 1.0
+    },
+    "I02_FACE": {
+      "exact": true,
+      "different_tokens": 0,
+      "different_fraction": 0.0,
+      "same_commit_count": true,
+      "committed_jaccard": 1.0
+    },
+    "F01_CLAP": {
+      "exact": true,
+      "different_tokens": 0,
+      "different_fraction": 0.0,
+      "same_commit_count": true,
+      "committed_jaccard": 1.0
+    }
+  },
+  "fixed_online_mask_identical": {
+    "T04_TEXT": true,
+    "I02_FACE": true,
+    "F01_CLAP": true
+  },
+  "fixed_online_committed_value_verified": {
+    "T04_TEXT": true,
+    "I02_FACE": true,
+    "F01_CLAP": true
+  },
+  "future_draft_perturbation_and_video_split_check": true,
+  "unavailable_post_freeze_neighbor_perturbation_check": true,
+  "media": [
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/A_matched/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "f81bb62f9745e377c6355ef4bc51f3225d6e489b6454180c2c01a1974feae3dd",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/B/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/B_matched/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "23eb89f8084af84272ce128e15acc9850be73868df55d2dcc629fe34b0da34f7",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/C/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/C_matched/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "19f3639818bb6c707a7ada418dfc3f6f0addb4ed0fbb5c337714a497210eb97f",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/dense/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "2866f103f01dcc090c9715d30a3a20bc68afaabc679f6bda0c7718532b2949f9",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/freeze/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k2_A/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "b4b30cb3791789d51f91aae4dfc5cb56c5229e90b271c1bdb2ead442db7a6df6",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k2_B/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "548e07268cbf90730ee3c4a608f6d702e5b626a9f37fe82fa16b193901b861fd",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k2_C/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "b3b70b7ed605c582c8157023994d31916d055bdf93c5a9fe0f620b5983399298",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k2_C_shuffle/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "2a5bba0cd6282e709edcd7705fe1a784ae9759fc788e4d6424e8432ebb9d79fd",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k2_oracle_half0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "b484c7b57adf0e864c3b33032538689373b073560bb272f9cbccd4cf49b5cbca",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k2_oracle_half1/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "449e034f8abe5e3adbb04b8a2a441b2284d9646cd6c16176851279d83b4848a3",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k3_A/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "24b0b946000725974b5e733096b4b21ff3ca4e60df39270bb67b5bce1006659d",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k3_B/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "1fa91d222a2adec1ea57f9e1fc44ce72943b4cffaf4898178a7db3d2268ee27d",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k3_C/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "78b57c99b8140126a95b1dacd8e245deb75c99f6b098b8731e12ea1f6e0ceeef",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k3_C_shuffle/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "632560934e787b0e0a537e7c42500ec0b54a88cf0d7699abd7dc6a15de78bd93",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k3_oracle_half0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "6f7fb9887e37c9662c1d1f5afa94fb80b279fba157d731b0c4e629294a6e5362",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/replay_k3_oracle_half1/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "9134e22587cabb08cc563b540a054a22604aef853355cdfd71f92ba232a96f73",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/A_matched/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "6a92747518f8e95bb9c3c0ca124686aaa87e63e171b5010d63c7032db4ad0062",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/B/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/B_matched/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "34c5d64c9128a1355afc7e5c050c3ceedbd6ccf970a7753bbf7e4c730219b87a",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/C/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/C_matched/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "76d1f47ee0677af8e03f84601314331cd083ff620a9dadbc82a897ab27dfe02b",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/dense/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "da4518f4acfeddc4749889a329d0b9454d741ad16a9d04b08780d899dace08ef",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/freeze/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k2_A/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "3b6b12a1aa819599729bb4415b234c0f7f574efc789cf9eef43c5ce2e8697aa8",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k2_B/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "2d08ebe04fd4272fed2b9ce448a1c24e551af4efb38bb269e7f11e3903989266",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k2_C/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "d31555c2ce69ec09de2b46ed751fcfeb5406e3de38f643dee550b2a1703a7a0b",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k2_C_shuffle/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "79976651fbf0cadbd142333e48ce9c29384e373f0b56e8c1d1e4a746cf71ab3e",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k2_oracle_half0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "c84ceeeb41a3b620590b7d95208d8befd49d7f4bc6cf5eec3190622c0b5e5a92",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k2_oracle_half1/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "943156daedb23b4e3f941d7df9233935b2331e0bda0dac6e10896a22e40854bb",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k3_A/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "0e474a5608feded3a72084e09299230d908e1ab7cc9bfaca93139843aac5db65",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k3_B/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "29e4d24bb7fbd60b70cc249c5bab444e8f7e7b11b26bb3c1531e456e047e4e65",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k3_C/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e922a93e980aff71c7b35aaa8a3cfdaa0151c3397b11db3c895aa59909c156df",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k3_C_shuffle/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "c60f3e49464151ac8f3eda4fd5c86355de0e4e3ccd3f2db752dc6ad35d1b6ada",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k3_oracle_half0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "2edc8b23cc46c29927a57344d13d36b8d9f9e0da59c3b44662fb816402c834c3",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/replay_k3_oracle_half1/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "293570984d898fec4f8b1998c95ebb91a531c1ba7379067fe4e5feb211b20fc6",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/A_matched/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "0d892dd2ecebe31c3188a1f7948395e23eb8dc20e51ac51f6497b11b296980a8",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/B/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/B_matched/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "98d10a18ef9ef7d3b7bcfa8dbc8c3f5bd889082375f284e012b4758637cfac05",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/C/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/C_matched/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "81e9713386fa3a00638f85c2182ca80499cf96c5bc0bc658a04e3dbba83ecfda",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/dense/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "c3c7ace64021b7e60bbbadb8a3273ce1ac03ec49a7eaaf3c73885e0f76a615eb",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/freeze/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k2_A/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "349d8d29fd51b5034451c0d986cf642b7a1c56df33bd0b353080bdfc7a1ae2a8",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k2_B/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "db89838c16f0db478ee3fba4760c933e34b0073397cb64b9bd795205e84b89cc",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k2_C/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "fe33817ae9f425af8b34d98f6ba8e5a3549a95206899b3752592ab0061bed0a7",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k2_C_shuffle/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "21047c58210924efece156312dc1a53392b6b2176586e647ee5c5b71c6cc78b2",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k2_oracle_half0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "747927178afa9c045cdc21e0655e5066f4322c3af9d68c36f3ce05bac50a3851",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k2_oracle_half1/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "b867949b5baa72f71af30ee1c2441c12059c7af76674f91a0baf9b70bf89ce0a",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k3_A/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "292a30421cb9c39f8640442b6447d79f584d0a99d0c859efb7552ec025c232c9",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k3_B/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "4ad8ce87c5b69ccd7a57f995353b131890810d6a9f7bc11230eebb7e84b2976f",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k3_C/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "380f96bf7f1398c05ea6b6e2cdf7dad151ecc40f8a3b3fdbb1d3f9c866a8c909",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k3_C_shuffle/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "ab50f5eb5db217b5f083eade16a90f0a634975dbfc7524c9c9402e2ae43bbecc",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k3_oracle_half0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "70dc1e0ca2f6062a47d28835b7f70e178dde1d8a95a06f81eb52b9e958934a47",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/replay_k3_oracle_half1/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "45d623d0d52b922eaa9a84edb5899d02cd79a7958f381a6c47ac050b2b9693ea",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/A_matched_measured0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "f81bb62f9745e377c6355ef4bc51f3225d6e489b6454180c2c01a1974feae3dd",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/A_matched_warmup0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "f81bb62f9745e377c6355ef4bc51f3225d6e489b6454180c2c01a1974feae3dd",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/B_matched_measured0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "23eb89f8084af84272ce128e15acc9850be73868df55d2dcc629fe34b0da34f7",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/B_matched_warmup0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "23eb89f8084af84272ce128e15acc9850be73868df55d2dcc629fe34b0da34f7",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/B_measured0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/B_measured1/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/B_measured2/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/B_measured3/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/B_warmup0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/C_matched_measured0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "19f3639818bb6c707a7ada418dfc3f6f0addb4ed0fbb5c337714a497210eb97f",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/C_matched_warmup0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "19f3639818bb6c707a7ada418dfc3f6f0addb4ed0fbb5c337714a497210eb97f",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/C_measured0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/C_measured1/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/C_measured2/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/C_measured3/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/C_warmup0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/dense_measured0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "2866f103f01dcc090c9715d30a3a20bc68afaabc679f6bda0c7718532b2949f9",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/dense_measured1/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "2866f103f01dcc090c9715d30a3a20bc68afaabc679f6bda0c7718532b2949f9",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/dense_measured2/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "2866f103f01dcc090c9715d30a3a20bc68afaabc679f6bda0c7718532b2949f9",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/dense_measured3/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "2866f103f01dcc090c9715d30a3a20bc68afaabc679f6bda0c7718532b2949f9",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/dense_warmup0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "2866f103f01dcc090c9715d30a3a20bc68afaabc679f6bda0c7718532b2949f9",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/freeze_measured0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/freeze_measured1/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/freeze_measured2/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/freeze_measured3/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/F01_CLAP/freeze_warmup0/video.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.175000",
+      "full_decode": true,
+      "sha256": "53b49581381acd41009d5c09fed5133f4217e294c089d561a6f3182a77db0f8e",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/A_matched_measured0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "6a92747518f8e95bb9c3c0ca124686aaa87e63e171b5010d63c7032db4ad0062",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/A_matched_warmup0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "6a92747518f8e95bb9c3c0ca124686aaa87e63e171b5010d63c7032db4ad0062",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/B_matched_measured0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "34c5d64c9128a1355afc7e5c050c3ceedbd6ccf970a7753bbf7e4c730219b87a",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/B_matched_warmup0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "34c5d64c9128a1355afc7e5c050c3ceedbd6ccf970a7753bbf7e4c730219b87a",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/B_measured0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/B_measured1/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/B_measured2/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/B_measured3/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/B_warmup0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/C_matched_measured0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "76d1f47ee0677af8e03f84601314331cd083ff620a9dadbc82a897ab27dfe02b",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/C_matched_warmup0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "76d1f47ee0677af8e03f84601314331cd083ff620a9dadbc82a897ab27dfe02b",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/C_measured0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/C_measured1/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/C_measured2/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/C_measured3/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/C_warmup0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/dense_measured0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "da4518f4acfeddc4749889a329d0b9454d741ad16a9d04b08780d899dace08ef",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/dense_measured1/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "da4518f4acfeddc4749889a329d0b9454d741ad16a9d04b08780d899dace08ef",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/dense_measured2/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "da4518f4acfeddc4749889a329d0b9454d741ad16a9d04b08780d899dace08ef",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/dense_measured3/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "da4518f4acfeddc4749889a329d0b9454d741ad16a9d04b08780d899dace08ef",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/dense_warmup0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "da4518f4acfeddc4749889a329d0b9454d741ad16a9d04b08780d899dace08ef",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/freeze_measured0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/freeze_measured1/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/freeze_measured2/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/freeze_measured3/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/I02_FACE/freeze_warmup0/video.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "e68834d137860224acf0d002a7741a81e1c9830d0b021d3005ec83794996197c",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/A_matched_measured0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "0d892dd2ecebe31c3188a1f7948395e23eb8dc20e51ac51f6497b11b296980a8",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/A_matched_warmup0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "0d892dd2ecebe31c3188a1f7948395e23eb8dc20e51ac51f6497b11b296980a8",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/B_matched_measured0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "98d10a18ef9ef7d3b7bcfa8dbc8c3f5bd889082375f284e012b4758637cfac05",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/B_matched_warmup0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "98d10a18ef9ef7d3b7bcfa8dbc8c3f5bd889082375f284e012b4758637cfac05",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/B_measured0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/B_measured1/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/B_measured2/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/B_warmup0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/C_matched_measured0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "81e9713386fa3a00638f85c2182ca80499cf96c5bc0bc658a04e3dbba83ecfda",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/C_matched_warmup0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "81e9713386fa3a00638f85c2182ca80499cf96c5bc0bc658a04e3dbba83ecfda",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/C_measured0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/C_measured1/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/C_measured2/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/C_warmup0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/dense_measured0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "c3c7ace64021b7e60bbbadb8a3273ce1ac03ec49a7eaaf3c73885e0f76a615eb",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/dense_measured1/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "c3c7ace64021b7e60bbbadb8a3273ce1ac03ec49a7eaaf3c73885e0f76a615eb",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/dense_measured2/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "c3c7ace64021b7e60bbbadb8a3273ce1ac03ec49a7eaaf3c73885e0f76a615eb",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/dense_warmup0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "c3c7ace64021b7e60bbbadb8a3273ce1ac03ec49a7eaaf3c73885e0f76a615eb",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/freeze_measured0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/freeze_measured1/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/freeze_measured2/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online/T04_TEXT/freeze_warmup0/video.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.125000",
+      "full_decode": true,
+      "sha256": "32b72a4e161fddf7a5c085205ba956bcbad37f244004838e5ca00c3ba30325f4",
+      "reused_identical_content_decode": true
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/videos/F01_CLAP_online_fixed_hands_ABC.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.184000",
+      "full_decode": true,
+      "sha256": "935c3c09160d16af71273801c42a45550a973f1e3d6fc13d30293cd4f5bf4a81",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/videos/F01_CLAP_replay_k2_hands_ABC.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.184000",
+      "full_decode": true,
+      "sha256": "914a72fab367889c39fccf119a931532989c9d1b511b6e4993b6d39279884774",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/videos/F01_CLAP_replay_k3_hands_ABC.mp4",
+      "frames": "124",
+      "audio": "aac",
+      "duration_s": "5.184000",
+      "full_decode": true,
+      "sha256": "6029dcf1495781558828f85f62541b6abfe04ef5073fe9e551414874df5dafb2",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/videos/I02_FACE_online_fixed_mouth_ABC.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "c24adef07dedfb2551ec746029649df113bff69c36c758821917f6377f965dd7",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/videos/I02_FACE_replay_k2_mouth_ABC.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "4bf3e6b14d9e3ce98b0fd0e7f5d965dc8ce5c646b11681e21479866768ec64a4",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/videos/I02_FACE_replay_k3_mouth_ABC.mp4",
+      "frames": "192",
+      "audio": "aac",
+      "duration_s": "8.000000",
+      "full_decode": true,
+      "sha256": "190edf7d2be180d99d349bc5588abebd8ce86a66fa463ee4ff1370042eee9f41",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/videos/T04_TEXT_online_fixed_sign_ABC.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.144000",
+      "full_decode": true,
+      "sha256": "47c592da0b3934de1c7aad8200763b4eb8636be1633e5afea242b35dbd63d879",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/videos/T04_TEXT_replay_k2_sign_ABC.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.144000",
+      "full_decode": true,
+      "sha256": "87c8f374a227817bc33360f2a908c9011482203d81f9edfde2e799cd592a97be",
+      "reused_identical_content_decode": false
+    },
+    {
+      "path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/videos/T04_TEXT_replay_k3_sign_ABC.mp4",
+      "frames": "243",
+      "audio": "aac",
+      "duration_s": "10.144000",
+      "full_decode": true,
+      "sha256": "8a38c8b78f62d76debf1a3ff2f0b8fdb504046051ba4d6e5c9a17eb01ecbb183",
+      "reused_identical_content_decode": false
+    }
+  ],
+  "full_audio_video_decode_count": 140,
+  "unique_media_content_decodes": 60,
+  "formal_repeat_indices": {
+    "T04_TEXT": [
+      0,
+      1,
+      2
+    ],
+    "I02_FACE": [
+      1,
+      2,
+      3
+    ],
+    "F01_CLAP": [
+      1,
+      2,
+      3
+    ]
+  },
+  "paired_repeated_measured_requests": 36,
+  "primary_warmups": 12,
+  "no_new_branches": true,
+  "native_dense_replay_and_online_freeze_at_identical": true,
+  "conditioning_alignment": "I02/F01 uses saved pre-generation reference prefix; normal encoder executed and timed; every dense video/audio final must equal original. T04 native prefix0."
+}

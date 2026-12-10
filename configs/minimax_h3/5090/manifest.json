@@ -1,0 +1,97 @@
+{
+  "platform": "RTX 5090",
+  "cuda": "cu130",
+  "formal_only": true,
+  "entries": [
+    {
+      "config": "bf16_29step.json",
+      "status": "baseline",
+      "description": "formal 29-step BF16 reference"
+    },
+    {
+      "config": "sla85.json",
+      "status": "formal",
+      "description": "4-step 85% Sage2"
+    },
+    {
+      "config": "sla90.json",
+      "status": "formal",
+      "description": "4-step 90% Sage2"
+    },
+    {
+      "config": "sparse80.json",
+      "status": "exploratory",
+      "description": "80% Sage2"
+    },
+    {
+      "config": "sparse95.json",
+      "status": "exploratory",
+      "description": "95% Sage2"
+    },
+    {
+      "config": "steps3.json",
+      "status": "exploratory",
+      "description": "3-step sampling"
+    },
+    {
+      "config": "steps8.json",
+      "status": "exploratory",
+      "description": "8-step sampling"
+    },
+    {
+      "config": "sparse90_patch_lightvae.json",
+      "status": "formal",
+      "description": "90% Sage2 + vision patch + LightVAE"
+    },
+    {
+      "config": "control90_fl2av.json",
+      "status": "production",
+      "description": "production FL2AV control90"
+    },
+    {
+      "config": "control95_fl2av.json",
+      "status": "exploratory",
+      "description": "FL2AV control95"
+    },
+    {
+      "config": "dpcache90_3of4_t2av.json",
+      "status": "production_candidate",
+      "description": "production compile + DPCache; 3 computed steps / 4"
+    },
+    {
+      "config": "dpcache90_3of4_fl2av.json",
+      "status": "production_candidate",
+      "description": "production compile + FL2AV-calibrated DPCache; 3 computed steps / 4; 56.285 s wall on formal request"
+    },
+    {
+      "config": "veda90_t2av.json",
+      "status": "research",
+      "description": "Veda predictor comparison; slower in measured 5090 run"
+    },
+    {
+      "config": "jev_proxy_t015_t2av.json",
+      "status": "research_proxy",
+      "description": "local JEV-like step rule; not real JEV"
+    },
+    {
+      "config": "jev_proxy_t04_t2av.json",
+      "status": "research_proxy",
+      "description": "local JEV-like step rule; not real JEV"
+    },
+    {
+      "config": "sla_triton95_t2av.json",
+      "status": "research",
+      "description": "SLA Triton forward comparison; slower than Sage2"
+    },
+    {
+      "config": "dpcache90_3of4_order2_fl2av.json",
+      "status": "research_quality",
+      "description": "DPCache order-2; 3 computed steps / 4; FL2AV calibrated cost table"
+    },
+    {
+      "config": "dpcache90_3of4_order2_t2av.json",
+      "status": "research_quality",
+      "description": "DPCache order-2; 3 computed steps / 4; T2AV calibrated cost table"
+    }
+  ]
+}

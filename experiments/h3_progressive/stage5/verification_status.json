@@ -1,0 +1,33 @@
+{
+  "scripts_parsed": 29,
+  "regression_log": "regression_final.log",
+  "regression_summary": "71 passed in 24.51s",
+  "stage5_outcomes": {
+    "E": {
+      "generated": 48,
+      "screen_candidates": 8,
+      "quality_pairs": 48,
+      "six_metric_NI_vs_HHH": true,
+      "speed_ratio_vs_HHH": 1.001426893762918,
+      "automatic_acceleration_gate": false,
+      "human_GSB": 0
+    },
+    "F": {
+      "decode_pairs": 96,
+      "automatic_quality_gate": true,
+      "single_gpu_rows": 18,
+      "full_RGB_stream_checks": 6,
+      "encoded_AV_pairs": 10,
+      "SP2": "hardware_blocked_original_batch_performance_rejected"
+    },
+    "G": {
+      "dense_layers": 50,
+      "projection_surrogates": 300,
+      "first_block_backward": true,
+      "minimum_two_gpu_capacity": "forward_OOM",
+      "formal_training_steps": 0,
+      "remaining_two_gpu": "hardware_blocked",
+      "data50": "running"
+    }
+  }
+}

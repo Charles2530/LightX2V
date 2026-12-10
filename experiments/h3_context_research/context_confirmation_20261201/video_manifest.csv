@@ -1,0 +1,166 @@
+scene,tag,seed,classification,frames,resolution,cards_for_decode,path
+F01_CLAP,commit_k1_R_low30_draft,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_R_low30_draft/video.mp4
+F01_CLAP,commit_k1_R_low30_neighbors,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_R_low30_neighbors/video.mp4
+F01_CLAP,commit_k1_R_low30_oracle_mean,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_R_low30_oracle_mean/video.mp4
+F01_CLAP,commit_k1_R_low30_reference,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_R_low30_reference/video.mp4
+F01_CLAP,commit_k1_R_low30_temporal,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_R_low30_temporal/video.mp4
+F01_CLAP,commit_k1_S_high_V_low_draft,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_high_V_low_draft/video.mp4
+F01_CLAP,commit_k1_S_high_V_low_neighbors,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_high_V_low_neighbors/video.mp4
+F01_CLAP,commit_k1_S_high_V_low_oracle_mean,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_high_V_low_oracle_mean/video.mp4
+F01_CLAP,commit_k1_S_high_V_low_reference,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_high_V_low_reference/video.mp4
+F01_CLAP,commit_k1_S_high_V_low_temporal,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_high_V_low_temporal/video.mp4
+F01_CLAP,commit_k1_S_low30_draft,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_low30_draft/video.mp4
+F01_CLAP,commit_k1_S_low30_neighbors,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_low30_neighbors/video.mp4
+F01_CLAP,commit_k1_S_low30_oracle_mean,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_low30_oracle_mean/video.mp4
+F01_CLAP,commit_k1_S_low30_reference,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_low30_reference/video.mp4
+F01_CLAP,commit_k1_S_low30_temporal,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k1_S_low30_temporal/video.mp4
+F01_CLAP,commit_k2_R_low30_draft,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_R_low30_draft/video.mp4
+F01_CLAP,commit_k2_R_low30_neighbors,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_R_low30_neighbors/video.mp4
+F01_CLAP,commit_k2_R_low30_oracle_mean,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_R_low30_oracle_mean/video.mp4
+F01_CLAP,commit_k2_R_low30_reference,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_R_low30_reference/video.mp4
+F01_CLAP,commit_k2_R_low30_temporal,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_R_low30_temporal/video.mp4
+F01_CLAP,commit_k2_S_high_V_low_draft,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_high_V_low_draft/video.mp4
+F01_CLAP,commit_k2_S_high_V_low_neighbors,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_high_V_low_neighbors/video.mp4
+F01_CLAP,commit_k2_S_high_V_low_oracle_mean,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_high_V_low_oracle_mean/video.mp4
+F01_CLAP,commit_k2_S_high_V_low_reference,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_high_V_low_reference/video.mp4
+F01_CLAP,commit_k2_S_high_V_low_temporal,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_high_V_low_temporal/video.mp4
+F01_CLAP,commit_k2_S_low30_draft,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_low30_draft/video.mp4
+F01_CLAP,commit_k2_S_low30_neighbors,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_low30_neighbors/video.mp4
+F01_CLAP,commit_k2_S_low30_oracle_mean,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_low30_oracle_mean/video.mp4
+F01_CLAP,commit_k2_S_low30_reference,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_low30_reference/video.mp4
+F01_CLAP,commit_k2_S_low30_temporal,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k2_S_low30_temporal/video.mp4
+F01_CLAP,commit_k3_R_low30_draft,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_R_low30_draft/video.mp4
+F01_CLAP,commit_k3_R_low30_neighbors,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_R_low30_neighbors/video.mp4
+F01_CLAP,commit_k3_R_low30_oracle_mean,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_R_low30_oracle_mean/video.mp4
+F01_CLAP,commit_k3_R_low30_reference,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_R_low30_reference/video.mp4
+F01_CLAP,commit_k3_R_low30_temporal,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_R_low30_temporal/video.mp4
+F01_CLAP,commit_k3_S_high_V_low_draft,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_high_V_low_draft/video.mp4
+F01_CLAP,commit_k3_S_high_V_low_neighbors,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_high_V_low_neighbors/video.mp4
+F01_CLAP,commit_k3_S_high_V_low_oracle_mean,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_high_V_low_oracle_mean/video.mp4
+F01_CLAP,commit_k3_S_high_V_low_reference,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_high_V_low_reference/video.mp4
+F01_CLAP,commit_k3_S_high_V_low_temporal,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_high_V_low_temporal/video.mp4
+F01_CLAP,commit_k3_S_low30_draft,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_low30_draft/video.mp4
+F01_CLAP,commit_k3_S_low30_neighbors,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_low30_neighbors/video.mp4
+F01_CLAP,commit_k3_S_low30_oracle_mean,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_low30_oracle_mean/video.mp4
+F01_CLAP,commit_k3_S_low30_reference,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_low30_reference/video.mp4
+F01_CLAP,commit_k3_S_low30_temporal,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/commit_k3_S_low30_temporal/video.mp4
+F01_CLAP,dense,0,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/dense/video.mp4
+F01_CLAP,dense_seed1,1,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/dense_seed1/video.mp4
+F01_CLAP,dense_seed2,2,dense oracle analysis,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/dense_seed2/video.mp4
+F01_CLAP,replay_30_A_S,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_30_A_S/video.mp4
+F01_CLAP,replay_30_B_V,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_30_B_V/video.mp4
+F01_CLAP,replay_30_C_R,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_30_C_R/video.mp4
+F01_CLAP,replay_30_D_S_mean,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_30_D_S_mean/video.mp4
+F01_CLAP,replay_30_E_R_mean,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_30_E_R_mean/video.mp4
+F01_CLAP,replay_50_A_S,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_50_A_S/video.mp4
+F01_CLAP,replay_50_B_V,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_50_B_V/video.mp4
+F01_CLAP,replay_50_C_R,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_50_C_R/video.mp4
+F01_CLAP,replay_50_D_S_mean,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_50_D_S_mean/video.mp4
+F01_CLAP,replay_50_E_R_mean,0,oracle replay,124,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/F01_CLAP/replay_50_E_R_mean/video.mp4
+I02_FACE,commit_k1_R_low30_draft,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_R_low30_draft/video.mp4
+I02_FACE,commit_k1_R_low30_neighbors,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_R_low30_neighbors/video.mp4
+I02_FACE,commit_k1_R_low30_oracle_mean,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_R_low30_oracle_mean/video.mp4
+I02_FACE,commit_k1_R_low30_reference,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_R_low30_reference/video.mp4
+I02_FACE,commit_k1_R_low30_temporal,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_R_low30_temporal/video.mp4
+I02_FACE,commit_k1_S_high_V_low_draft,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_high_V_low_draft/video.mp4
+I02_FACE,commit_k1_S_high_V_low_neighbors,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_high_V_low_neighbors/video.mp4
+I02_FACE,commit_k1_S_high_V_low_oracle_mean,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_high_V_low_oracle_mean/video.mp4
+I02_FACE,commit_k1_S_high_V_low_reference,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_high_V_low_reference/video.mp4
+I02_FACE,commit_k1_S_high_V_low_temporal,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_high_V_low_temporal/video.mp4
+I02_FACE,commit_k1_S_low30_draft,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_low30_draft/video.mp4
+I02_FACE,commit_k1_S_low30_neighbors,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_low30_neighbors/video.mp4
+I02_FACE,commit_k1_S_low30_oracle_mean,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_low30_oracle_mean/video.mp4
+I02_FACE,commit_k1_S_low30_reference,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_low30_reference/video.mp4
+I02_FACE,commit_k1_S_low30_temporal,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k1_S_low30_temporal/video.mp4
+I02_FACE,commit_k2_R_low30_draft,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_R_low30_draft/video.mp4
+I02_FACE,commit_k2_R_low30_neighbors,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_R_low30_neighbors/video.mp4
+I02_FACE,commit_k2_R_low30_oracle_mean,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_R_low30_oracle_mean/video.mp4
+I02_FACE,commit_k2_R_low30_reference,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_R_low30_reference/video.mp4
+I02_FACE,commit_k2_R_low30_temporal,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_R_low30_temporal/video.mp4
+I02_FACE,commit_k2_S_high_V_low_draft,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_high_V_low_draft/video.mp4
+I02_FACE,commit_k2_S_high_V_low_neighbors,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_high_V_low_neighbors/video.mp4
+I02_FACE,commit_k2_S_high_V_low_oracle_mean,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_high_V_low_oracle_mean/video.mp4
+I02_FACE,commit_k2_S_high_V_low_reference,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_high_V_low_reference/video.mp4
+I02_FACE,commit_k2_S_high_V_low_temporal,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_high_V_low_temporal/video.mp4
+I02_FACE,commit_k2_S_low30_draft,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_low30_draft/video.mp4
+I02_FACE,commit_k2_S_low30_neighbors,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_low30_neighbors/video.mp4
+I02_FACE,commit_k2_S_low30_oracle_mean,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_low30_oracle_mean/video.mp4
+I02_FACE,commit_k2_S_low30_reference,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_low30_reference/video.mp4
+I02_FACE,commit_k2_S_low30_temporal,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k2_S_low30_temporal/video.mp4
+I02_FACE,commit_k3_R_low30_draft,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_R_low30_draft/video.mp4
+I02_FACE,commit_k3_R_low30_neighbors,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_R_low30_neighbors/video.mp4
+I02_FACE,commit_k3_R_low30_oracle_mean,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_R_low30_oracle_mean/video.mp4
+I02_FACE,commit_k3_R_low30_reference,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_R_low30_reference/video.mp4
+I02_FACE,commit_k3_R_low30_temporal,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_R_low30_temporal/video.mp4
+I02_FACE,commit_k3_S_high_V_low_draft,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_high_V_low_draft/video.mp4
+I02_FACE,commit_k3_S_high_V_low_neighbors,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_high_V_low_neighbors/video.mp4
+I02_FACE,commit_k3_S_high_V_low_oracle_mean,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_high_V_low_oracle_mean/video.mp4
+I02_FACE,commit_k3_S_high_V_low_reference,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_high_V_low_reference/video.mp4
+I02_FACE,commit_k3_S_high_V_low_temporal,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_high_V_low_temporal/video.mp4
+I02_FACE,commit_k3_S_low30_draft,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_low30_draft/video.mp4
+I02_FACE,commit_k3_S_low30_neighbors,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_low30_neighbors/video.mp4
+I02_FACE,commit_k3_S_low30_oracle_mean,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_low30_oracle_mean/video.mp4
+I02_FACE,commit_k3_S_low30_reference,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_low30_reference/video.mp4
+I02_FACE,commit_k3_S_low30_temporal,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/commit_k3_S_low30_temporal/video.mp4
+I02_FACE,dense,0,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/dense/video.mp4
+I02_FACE,dense_seed1,1,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/dense_seed1/video.mp4
+I02_FACE,dense_seed2,2,dense oracle analysis,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/dense_seed2/video.mp4
+I02_FACE,replay_30_A_S,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_30_A_S/video.mp4
+I02_FACE,replay_30_B_V,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_30_B_V/video.mp4
+I02_FACE,replay_30_C_R,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_30_C_R/video.mp4
+I02_FACE,replay_30_D_S_mean,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_30_D_S_mean/video.mp4
+I02_FACE,replay_30_E_R_mean,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_30_E_R_mean/video.mp4
+I02_FACE,replay_50_A_S,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_50_A_S/video.mp4
+I02_FACE,replay_50_B_V,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_50_B_V/video.mp4
+I02_FACE,replay_50_C_R,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_50_C_R/video.mp4
+I02_FACE,replay_50_D_S_mean,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_50_D_S_mean/video.mp4
+I02_FACE,replay_50_E_R_mean,0,oracle replay,192,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/I02_FACE/replay_50_E_R_mean/video.mp4
+T04_TEXT,commit_k1_R_low30_draft,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_R_low30_draft/video.mp4
+T04_TEXT,commit_k1_R_low30_neighbors,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_R_low30_neighbors/video.mp4
+T04_TEXT,commit_k1_R_low30_oracle_mean,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_R_low30_oracle_mean/video.mp4
+T04_TEXT,commit_k1_R_low30_temporal,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_R_low30_temporal/video.mp4
+T04_TEXT,commit_k1_S_high_V_low_draft,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_S_high_V_low_draft/video.mp4
+T04_TEXT,commit_k1_S_high_V_low_neighbors,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_S_high_V_low_neighbors/video.mp4
+T04_TEXT,commit_k1_S_high_V_low_oracle_mean,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_S_high_V_low_oracle_mean/video.mp4
+T04_TEXT,commit_k1_S_high_V_low_temporal,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_S_high_V_low_temporal/video.mp4
+T04_TEXT,commit_k1_S_low30_draft,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_S_low30_draft/video.mp4
+T04_TEXT,commit_k1_S_low30_neighbors,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_S_low30_neighbors/video.mp4
+T04_TEXT,commit_k1_S_low30_oracle_mean,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_S_low30_oracle_mean/video.mp4
+T04_TEXT,commit_k1_S_low30_temporal,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k1_S_low30_temporal/video.mp4
+T04_TEXT,commit_k2_R_low30_draft,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_R_low30_draft/video.mp4
+T04_TEXT,commit_k2_R_low30_neighbors,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_R_low30_neighbors/video.mp4
+T04_TEXT,commit_k2_R_low30_oracle_mean,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_R_low30_oracle_mean/video.mp4
+T04_TEXT,commit_k2_R_low30_temporal,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_R_low30_temporal/video.mp4
+T04_TEXT,commit_k2_S_high_V_low_draft,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_S_high_V_low_draft/video.mp4
+T04_TEXT,commit_k2_S_high_V_low_neighbors,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_S_high_V_low_neighbors/video.mp4
+T04_TEXT,commit_k2_S_high_V_low_oracle_mean,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_S_high_V_low_oracle_mean/video.mp4
+T04_TEXT,commit_k2_S_high_V_low_temporal,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_S_high_V_low_temporal/video.mp4
+T04_TEXT,commit_k2_S_low30_draft,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_S_low30_draft/video.mp4
+T04_TEXT,commit_k2_S_low30_neighbors,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_S_low30_neighbors/video.mp4
+T04_TEXT,commit_k2_S_low30_oracle_mean,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_S_low30_oracle_mean/video.mp4
+T04_TEXT,commit_k2_S_low30_temporal,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k2_S_low30_temporal/video.mp4
+T04_TEXT,commit_k3_R_low30_draft,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_R_low30_draft/video.mp4
+T04_TEXT,commit_k3_R_low30_neighbors,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_R_low30_neighbors/video.mp4
+T04_TEXT,commit_k3_R_low30_oracle_mean,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_R_low30_oracle_mean/video.mp4
+T04_TEXT,commit_k3_R_low30_temporal,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_R_low30_temporal/video.mp4
+T04_TEXT,commit_k3_S_high_V_low_draft,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_S_high_V_low_draft/video.mp4
+T04_TEXT,commit_k3_S_high_V_low_neighbors,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_S_high_V_low_neighbors/video.mp4
+T04_TEXT,commit_k3_S_high_V_low_oracle_mean,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_S_high_V_low_oracle_mean/video.mp4
+T04_TEXT,commit_k3_S_high_V_low_temporal,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_S_high_V_low_temporal/video.mp4
+T04_TEXT,commit_k3_S_low30_draft,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_S_low30_draft/video.mp4
+T04_TEXT,commit_k3_S_low30_neighbors,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_S_low30_neighbors/video.mp4
+T04_TEXT,commit_k3_S_low30_oracle_mean,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_S_low30_oracle_mean/video.mp4
+T04_TEXT,commit_k3_S_low30_temporal,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/commit_k3_S_low30_temporal/video.mp4
+T04_TEXT,dense,0,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/dense/video.mp4
+T04_TEXT,dense_seed1,1,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/dense_seed1/video.mp4
+T04_TEXT,dense_seed2,2,dense oracle analysis,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/dense_seed2/video.mp4
+T04_TEXT,replay_30_A_S,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_30_A_S/video.mp4
+T04_TEXT,replay_30_B_V,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_30_B_V/video.mp4
+T04_TEXT,replay_30_C_R,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_30_C_R/video.mp4
+T04_TEXT,replay_30_D_S_mean,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_30_D_S_mean/video.mp4
+T04_TEXT,replay_30_E_R_mean,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_30_E_R_mean/video.mp4
+T04_TEXT,replay_50_A_S,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_50_A_S/video.mp4
+T04_TEXT,replay_50_B_V,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_50_B_V/video.mp4
+T04_TEXT,replay_50_C_R,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_50_C_R/video.mp4
+T04_TEXT,replay_50_D_S_mean,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_50_D_S_mean/video.mp4
+T04_TEXT,replay_50_E_R_mean,0,oracle replay,243,1344x768,1,/mnt/afs_1/charles/experiments/context_confirmation_20261201/jobs/T04_TEXT/replay_50_E_R_mean/video.mp4

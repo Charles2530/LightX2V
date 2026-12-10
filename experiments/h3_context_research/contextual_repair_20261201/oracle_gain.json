@@ -1,0 +1,65 @@
+[
+  {
+    "scene": "T04_TEXT",
+    "k": 1,
+    "selected_tokens": 1797,
+    "mean_gain": 0.03987518100997456,
+    "improved_fraction": 0.8280467445742905
+  },
+  {
+    "scene": "T04_TEXT",
+    "k": 2,
+    "selected_tokens": 2629,
+    "mean_gain": 0.02833360066776329,
+    "improved_fraction": 0.8516546215290985
+  },
+  {
+    "scene": "T04_TEXT",
+    "k": 3,
+    "selected_tokens": 1286,
+    "mean_gain": 0.0016029802276437387,
+    "improved_fraction": 0.6003110419906688
+  },
+  {
+    "scene": "I02_FACE",
+    "k": 1,
+    "selected_tokens": 24,
+    "mean_gain": 0.060655746482403426,
+    "improved_fraction": 1.0
+  },
+  {
+    "scene": "I02_FACE",
+    "k": 2,
+    "selected_tokens": 434,
+    "mean_gain": 0.013024867857667764,
+    "improved_fraction": 0.8986175115207373
+  },
+  {
+    "scene": "I02_FACE",
+    "k": 3,
+    "selected_tokens": 521,
+    "mean_gain": 0.00299767887316413,
+    "improved_fraction": 0.7216890595009597
+  },
+  {
+    "scene": "F01_CLAP",
+    "k": 1,
+    "selected_tokens": 97,
+    "mean_gain": 0.06270092642313485,
+    "improved_fraction": 0.979381443298969
+  },
+  {
+    "scene": "F01_CLAP",
+    "k": 2,
+    "selected_tokens": 354,
+    "mean_gain": 0.014960368694037164,
+    "improved_fraction": 0.8954802259887006
+  },
+  {
+    "scene": "F01_CLAP",
+    "k": 3,
+    "selected_tokens": 315,
+    "mean_gain": 0.0020998042940841132,
+    "improved_fraction": 0.6285714285714286
+  }
+]

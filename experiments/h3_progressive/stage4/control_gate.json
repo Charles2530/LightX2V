@@ -1,0 +1,69 @@
+{
+  "n_prompt_seed_pairs": 7,
+  "complete_variants": [
+    "HH",
+    "BUMP_MATCH",
+    "CTRL_SUFFIX",
+    "CTRL_ZERO",
+    "SIGNAL_ZERO",
+    "SIGMA900",
+    "SIGMA930",
+    "SIGMA946",
+    "SIGMA970",
+    "SIGMA990",
+    "MOTION_ONLY2",
+    "MOTION_ONLY4"
+  ],
+  "suffix_noninferior_both_consistency": false,
+  "sigma_sweep_complete": true,
+  "monotonic": {
+    "subject_consistency": {
+      "values": [
+        0.87477993113654,
+        0.8922746011189052,
+        0.8987194044249398,
+        0.9156593254634312,
+        0.9398033278329032
+      ],
+      "tolerance": 0.000982321566289633,
+      "monotonic_with_tolerance": true
+    },
+    "background_consistency": {
+      "values": [
+        0.8989887918744769,
+        0.9190513747079032,
+        0.9260806015559605,
+        0.9333729914256504,
+        0.9448726092066083
+      ],
+      "tolerance": 0.0014852636123779725,
+      "monotonic_with_tolerance": true
+    },
+    "musiq": {
+      "values": [
+        65.52122858592442,
+        67.20704453332084,
+        68.77510271753583,
+        69.99689183916364,
+        67.25640181132725
+      ],
+      "tolerance": 0.31257749506931337,
+      "monotonic_with_tolerance": false
+    },
+    "lpips_deviation_from_same_seed_hhhh": {
+      "values": [
+        0.33164033408876137,
+        0.3139052860861228,
+        0.29337130707436715,
+        0.25853305041322244,
+        0.21349473051170512
+      ],
+      "tolerance": 0.0001,
+      "monotonic_with_tolerance": true
+    }
+  },
+  "subset_no_positive_signal_gate": false,
+  "full_confirmation_required": false,
+  "full_confirmation_complete": false,
+  "interpretation": "Subset control has noise and audio initialization differences. Signal-zero preserves low audio but still has joint-response changes. No subset result alone authorizes training or route closure."
+}

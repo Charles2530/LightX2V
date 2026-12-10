@@ -14,7 +14,11 @@ def select_steps(cost, steps, budget, first=3, last=1):
     # The edge cost depends on BOTH preceding anchors. Keeping only the best
     # path to current (as upstream does) can discard the globally best path.
     states = {(0, 0): (0.0, [0])}
-    max_jump = max(int(steps * 0.3), 1)
+    # Keep the upstream proportional bound for longer schedules, but allow a
+    # two-step jump on the 4-step H3 schedule.  Without this floor, a budget
+    # of 3 can never skip one denoising step because every edge is restricted
+    # to a one-step jump (including the final sentinel edge).
+    max_jump = max(int(steps * 0.3), 2)
     for count in range(1, budget + 1):
         following = {}
         for (previous, current), (score, path) in states.items():

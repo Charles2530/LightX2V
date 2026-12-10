@@ -1,0 +1,59 @@
+[
+  {
+    "scene": "T04_TEXT",
+    "path": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/videos/T04_TEXT_k2_repair.mp4",
+    "frames": 243,
+    "classification": "dense oracle analysis",
+    "labels": [
+      "Direct",
+      "Oracle mean",
+      "Best analytic",
+      "LOSO ridge",
+      "Dense"
+    ],
+    "roi_pixels": [
+      362,
+      19,
+      913,
+      384
+    ]
+  },
+  {
+    "scene": "I02_FACE",
+    "path": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/videos/I02_FACE_k2_repair.mp4",
+    "frames": 192,
+    "classification": "dense oracle analysis",
+    "labels": [
+      "Direct",
+      "Oracle mean",
+      "Best analytic",
+      "LOSO ridge",
+      "Dense"
+    ],
+    "roi_pixels": [
+      571,
+      391,
+      725,
+      506
+    ]
+  },
+  {
+    "scene": "F01_CLAP",
+    "path": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/videos/F01_CLAP_k2_repair.mp4",
+    "frames": 124,
+    "classification": "dense oracle analysis",
+    "labels": [
+      "Direct",
+      "Oracle mean",
+      "Best analytic",
+      "LOSO ridge",
+      "Dense"
+    ],
+    "roi_pixels": [
+      470,
+      99,
+      873,
+      552
+    ]
+  }
+]

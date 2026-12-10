@@ -1,0 +1,117 @@
+{
+  "removed_own_symlinks": [
+    {
+      "target": "experiments/h3_progressive/stage3/full/HH/F01_CLAP/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HH/F01_CLAP/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HH/F05_STATIC_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HH/F05_STATIC_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HH/I01_P5/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HH/I01_P5/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HH/I02_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HH/I02_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HH/T01_P1/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HH/T01_P1/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HH/T03_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HH/T03_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HH/T04_TEXT/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HH/T04_TEXT/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HHH/F01_CLAP/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HHH/F01_CLAP/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HHH/F05_STATIC_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HHH/F05_STATIC_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HHH/I01_P5/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HHH/I01_P5/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HHH/I02_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HHH/I02_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HHH/T01_P1/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HHH/T01_P1/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HHH/T03_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HHH/T03_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/HHH/T04_TEXT/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/HHH/T04_TEXT/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLHH050/F01_CLAP/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLHH050/F01_CLAP/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLHH050/F05_STATIC_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLHH050/F05_STATIC_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLHH050/I01_P5/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLHH050/I01_P5/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLHH050/I02_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLHH050/I02_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLHH050/T01_P1/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLHH050/T01_P1/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLHH050/T03_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLHH050/T03_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLHH050/T04_TEXT/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLHH050/T04_TEXT/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLLH050/F01_CLAP/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLLH050/F01_CLAP/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLLH050/F05_STATIC_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLLH050/F05_STATIC_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLLH050/I01_P5/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLLH050/I01_P5/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLLH050/I02_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLLH050/I02_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLLH050/T01_P1/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLLH050/T01_P1/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLLH050/T03_FACE/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLLH050/T03_FACE/seed_0"
+    },
+    {
+      "target": "experiments/h3_progressive/stage3/full/LLLH050/T04_TEXT/seed_0",
+      "source": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage3/screen/LLLH050/T04_TEXT/seed_0"
+    }
+  ],
+  "reason": "Full candidates will be regenerated under finalized implementation, avoiding mixing outputs across code/compilation revisions. Subset selection overlap is still disclosed."
+}

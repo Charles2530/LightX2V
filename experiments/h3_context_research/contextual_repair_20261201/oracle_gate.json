@@ -1,0 +1,292 @@
+{
+  "criterion": "exploratory >10% mean error reduction and positive token CI; token dependence does not prove cross-prompt significance",
+  "rows": [
+    {
+      "scene": "T04_TEXT",
+      "k": 1,
+      "region": "all",
+      "tokens": 1797,
+      "direct": 0.161785184693639,
+      "oracle": 0.12191000368366443,
+      "relative_gain": 0.24646991679419428,
+      "gain_CI_low": 0.038037984328752446,
+      "pass_oracle": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 1,
+      "region": "sign",
+      "tokens": 971,
+      "direct": 0.16315585214279743,
+      "oracle": 0.11410743330484134,
+      "relative_gain": 0.3006231048030558,
+      "gain_CI_low": 0.04661501274408988,
+      "pass_oracle": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 1,
+      "region": "background",
+      "tokens": 499,
+      "direct": 0.1602388543762446,
+      "oracle": 0.12466162124575497,
+      "relative_gain": 0.22202625742039717,
+      "gain_CI_low": 0.03234888064978811,
+      "pass_oracle": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 2,
+      "region": "all",
+      "tokens": 2629,
+      "direct": 0.06333667904598449,
+      "oracle": 0.0350030783782212,
+      "relative_gain": 0.44734900999770094,
+      "gain_CI_low": 0.02720987152507756,
+      "pass_oracle": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 2,
+      "region": "sign",
+      "tokens": 1802,
+      "direct": 0.06595758087691604,
+      "oracle": 0.02935976968866348,
+      "relative_gain": 0.5548689127417823,
+      "gain_CI_low": 0.03522649696225592,
+      "pass_oracle": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 2,
+      "region": "background",
+      "tokens": 631,
+      "direct": 0.058397456458998784,
+      "oracle": 0.04841126261920214,
+      "relative_gain": 0.17100391772727333,
+      "gain_CI_low": 0.00846488750115468,
+      "pass_oracle": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 3,
+      "region": "all",
+      "tokens": 1286,
+      "direct": 0.02015557097788408,
+      "oracle": 0.01855259075024034,
+      "relative_gain": 0.07953038042944187,
+      "gain_CI_low": 0.0012004312958553093,
+      "pass_oracle": false
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 3,
+      "region": "sign",
+      "tokens": 306,
+      "direct": 0.020026333144044898,
+      "oracle": 0.016829973180295024,
+      "relative_gain": 0.15960784936309494,
+      "gain_CI_low": 0.0023351651717318767,
+      "pass_oracle": true
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 3,
+      "region": "background",
+      "tokens": 347,
+      "direct": 0.01988346222417461,
+      "oracle": 0.020016096813485647,
+      "relative_gain": -0.006670598300017387,
+      "gain_CI_low": -0.0009583212066333432,
+      "pass_oracle": false
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 1,
+      "region": "all",
+      "tokens": 24,
+      "direct": 0.09352985390346967,
+      "oracle": 0.032874107421066244,
+      "relative_gain": 0.6485174941575877,
+      "gain_CI_low": 0.04737240831598393,
+      "pass_oracle": true
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 1,
+      "region": "mouth",
+      "tokens": 2,
+      "direct": 0.11468359679556145,
+      "oracle": 0.04198440672346502,
+      "relative_gain": 0.6339109698633909,
+      "gain_CI_low": 0.06510915021502195,
+      "pass_oracle": true
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 2,
+      "region": "all",
+      "tokens": 434,
+      "direct": 0.030824143186150215,
+      "oracle": 0.01779927532848245,
+      "relative_gain": 0.42255409271262556,
+      "gain_CI_low": 0.011727299052937607,
+      "pass_oracle": true
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 2,
+      "region": "mouth",
+      "tokens": 10,
+      "direct": 0.04218021323797164,
+      "oracle": 0.016609361151058613,
+      "relative_gain": 0.6062286110942068,
+      "gain_CI_low": 0.01345988871550712,
+      "pass_oracle": true
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 2,
+      "region": "background",
+      "tokens": 33,
+      "direct": 0.03485285586997688,
+      "oracle": 0.017469726734616612,
+      "relative_gain": 0.49875766853110387,
+      "gain_CI_low": 0.012572640268888158,
+      "pass_oracle": true
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 3,
+      "region": "all",
+      "tokens": 521,
+      "direct": 0.01627251110318283,
+      "oracle": 0.013274832230018697,
+      "relative_gain": 0.1842173499932532,
+      "gain_CI_low": 0.0024400240696472782,
+      "pass_oracle": true
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 3,
+      "region": "mouth",
+      "tokens": 30,
+      "direct": 0.018064238245709654,
+      "oracle": 0.012172340036568426,
+      "relative_gain": 0.32616366818238707,
+      "gain_CI_low": 0.0033308006094319763,
+      "pass_oracle": true
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 3,
+      "region": "background",
+      "tokens": 61,
+      "direct": 0.015376728037378879,
+      "oracle": 0.01866365077605497,
+      "relative_gain": -0.21375956774978375,
+      "gain_CI_low": -0.0048572460757559215,
+      "pass_oracle": false
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 1,
+      "region": "all",
+      "tokens": 97,
+      "direct": 0.0874904774625956,
+      "oracle": 0.024789551039460747,
+      "relative_gain": 0.7166600096558061,
+      "gain_CI_low": 0.05446826622575752,
+      "pass_oracle": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 1,
+      "region": "hands",
+      "tokens": 18,
+      "direct": 0.09688104096098295,
+      "oracle": 0.013336791801843342,
+      "relative_gain": 0.8623384754173474,
+      "gain_CI_low": 0.07013809335371847,
+      "pass_oracle": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 1,
+      "region": "background",
+      "tokens": 14,
+      "direct": 0.11275837832309324,
+      "oracle": 0.016472453666950795,
+      "relative_gain": 0.8539137054654041,
+      "gain_CI_low": 0.06112777748930641,
+      "pass_oracle": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 2,
+      "region": "all",
+      "tokens": 354,
+      "direct": 0.03428249590333325,
+      "oracle": 0.01932212720929609,
+      "relative_gain": 0.4363850501498225,
+      "gain_CI_low": 0.013234382643855243,
+      "pass_oracle": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 2,
+      "region": "hands",
+      "tokens": 63,
+      "direct": 0.03968720397495077,
+      "oracle": 0.02018314734265655,
+      "relative_gain": 0.4914444626687361,
+      "gain_CI_low": 0.015522390905399901,
+      "pass_oracle": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 2,
+      "region": "background",
+      "tokens": 42,
+      "direct": 0.030612714360183563,
+      "oracle": 0.016217367902630692,
+      "relative_gain": 0.4702407727776072,
+      "gain_CI_low": 0.011546886410696795,
+      "pass_oracle": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 3,
+      "region": "all",
+      "tokens": 315,
+      "direct": 0.019950812978729256,
+      "oracle": 0.017851008684645144,
+      "relative_gain": 0.10524905908961399,
+      "gain_CI_low": 0.0010680055155301092,
+      "pass_oracle": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 3,
+      "region": "hands",
+      "tokens": 70,
+      "direct": 0.02070577597012628,
+      "oracle": 0.015219326359131879,
+      "relative_gain": 0.2649719391782322,
+      "gain_CI_low": 0.003706002550606733,
+      "pass_oracle": true
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 3,
+      "region": "background",
+      "tokens": 62,
+      "direct": 0.01941995183249641,
+      "oracle": 0.023330988140101237,
+      "relative_gain": -0.2013926883721869,
+      "gain_CI_low": -0.005862966594950971,
+      "pass_oracle": false
+    }
+  ],
+  "enter_hidden_capture": true
+}

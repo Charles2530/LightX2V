@@ -1,0 +1,119 @@
+[
+  {
+    "scene": "T04_TEXT",
+    "video": "assets/T04_TEXT_replay50_local.mp4",
+    "frames": 243,
+    "fps": 24,
+    "roi_pixels": [
+      362,
+      19,
+      913,
+      384
+    ],
+    "grid_order": [
+      "dense",
+      "A_S",
+      "B_V",
+      "C_R",
+      "D_S_mean",
+      "E_R_mean"
+    ],
+    "sampled_frames": [
+      7,
+      22,
+      37,
+      53,
+      68,
+      83,
+      98,
+      113,
+      129,
+      144,
+      159,
+      174,
+      189,
+      205,
+      220,
+      235
+    ],
+    "classification": "oracle replay"
+  },
+  {
+    "scene": "I02_FACE",
+    "video": "assets/I02_FACE_replay50_local.mp4",
+    "frames": 192,
+    "fps": 24,
+    "roi_pixels": [
+      571,
+      391,
+      725,
+      506
+    ],
+    "grid_order": [
+      "dense",
+      "A_S",
+      "B_V",
+      "C_R",
+      "D_S_mean",
+      "E_R_mean"
+    ],
+    "sampled_frames": [
+      6,
+      18,
+      30,
+      42,
+      54,
+      66,
+      78,
+      90,
+      102,
+      114,
+      126,
+      138,
+      150,
+      162,
+      174,
+      186
+    ],
+    "classification": "oracle replay"
+  },
+  {
+    "scene": "F01_CLAP",
+    "video": "assets/F01_CLAP_replay50_local.mp4",
+    "frames": 124,
+    "fps": 24,
+    "roi_pixels": [
+      470,
+      99,
+      873,
+      552
+    ],
+    "grid_order": [
+      "dense",
+      "A_S",
+      "B_V",
+      "C_R",
+      "D_S_mean",
+      "E_R_mean"
+    ],
+    "sampled_frames": [
+      3,
+      11,
+      19,
+      27,
+      34,
+      42,
+      50,
+      58,
+      65,
+      73,
+      81,
+      89,
+      96,
+      104,
+      112,
+      120
+    ],
+    "classification": "oracle replay"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "max_absolute_error": 0.0005933903157711029,
+  "rms_error": 4.510128201218322e-05,
+  "beta0_exact": true,
+  "non_video_queries_unchanged": true,
+  "mask": "same arbitrary block mask; no added edges",
+  "reference": "exact FP32 masked softmax with native int8-dequantized QK",
+  "pv_note": "delta uses BF16 PV/FP32 accumulation; native base still Sage2 FP8 PV",
+  "repository_changes": false
+}

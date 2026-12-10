@@ -1,0 +1,68 @@
+{
+  "recommendation": "停止 Repair，保留现有 token freeze",
+  "continue_contextual_repair": false,
+  "phase5_extra_MLP_trained": false,
+  "phase6_online_run": false,
+  "reason": "fixed conditions1 and3 fail; oracle upper bound alone cannot select Repair",
+  "gates": [
+    {
+      "condition": "1: large_low>5% in at least2scenes",
+      "measured": {
+        "T04_TEXT": 0.05962026014109347,
+        "I02_FACE": 0.041353383458646614,
+        "F01_CLAP": 0.02667846417846418
+      },
+      "passed": false,
+      "status": "evaluated"
+    },
+    {
+      "condition": "2: oracle expected-risk reduction>=20%",
+      "measured": {
+        "T04_TEXT": 0.711232795812786,
+        "I02_FACE": 0.7989666640166521,
+        "F01_CLAP": 0.7966170730755766
+      },
+      "passed": true,
+      "status": "evaluated"
+    },
+    {
+      "condition": "3: nonoracle LOSO recovery>=50% with stability",
+      "measured": {
+        "T04_TEXT": 0.18515395343098312,
+        "I02_FACE": -0.004105532072592478,
+        "F01_CLAP": -0.039071775125865266
+      },
+      "passed": false,
+      "status": "evaluated"
+    },
+    {
+      "condition": "4: repair same quality >=+10pp or consistent same-budget quality gain",
+      "measured": {
+        "tested_equal_quality_10pp_pairs": 1,
+        "paired_comparison_file": "method_comparison.csv",
+        "witnesses": [
+          {
+            "scene": "F01_CLAP",
+            "direct_target_budget": 0.2,
+            "method": "R_analytic",
+            "comparison": "all four full/local MUSIQ+Lap >= direct; discrete tested points only",
+            "max_matching_fraction": 0.28614328614328616,
+            "extra_percentage_points": 10.982410982410984,
+            "at_least_10pp": true,
+            "right_censored": false
+          }
+        ],
+        "note": "Four predeclared MUSIQ/Laplacian quantities matched; isolated point retained, no extra pixel-error requirement added after observation"
+      },
+      "passed": true,
+      "status": "single-scene discrete-point witness; not stable cross-scene evidence"
+    },
+    {
+      "condition": "5: new online >=1.2x and local quality retained",
+      "measured": null,
+      "passed": null,
+      "status": "not run: upstream1 and3 fail; no replay speed"
+    }
+  ],
+  "new_future_branches": 0
+}

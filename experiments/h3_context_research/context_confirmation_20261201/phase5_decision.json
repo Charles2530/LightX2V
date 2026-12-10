@@ -1,0 +1,27 @@
+{
+  "any_stop_suffices": true,
+  "gate1_AUROC_all_differences_under002": false,
+  "gate1_explanation": "Independent causal S comparison shows R gains exceeding0.02; forward-looking S3 is identically L3 and excluded from evidence of superiority.",
+  "gate2_local_quality_difference_under1sigma": true,
+  "gate2_metric_scope": "primary target: fixed-region local MUSIQ and native local Laplacian across all3scenes x2budgets",
+  "gate2_full_image_exception": [
+    [
+      "T04_TEXT",
+      0.5,
+      1.0827042680258574
+    ]
+  ],
+  "gate3_no_oracle_local_improvement": false,
+  "gate3_explanation": "Oracle mean reduces selected-region latent and pixel errors in several scenes; no>1sigma local MUSIQ improvement in sequential replay. Do not describe this as zero benefit.",
+  "gate4_only_one_setting_without_spatial_pattern": false,
+  "gate4_explanation": "Some localized pixel-error reductions have interpretable sign/hand regions; the main stop is insufficient local quality gain.",
+  "enter_phase5": false,
+  "reason": "Gate2 triggers on all6 local-quality comparisons. Full-image T04_50 gain1.08sigma is retained as an exception, insufficient for the requested local-quality objective.",
+  "risk_head_trained": false,
+  "repair_head_trained": false,
+  "real_inference_run": false,
+  "new_denoising_branches": 0,
+  "decoded_jobs": 165,
+  "max_absolute_RminusS_local_musiq_sigma": 0.35989603562029454,
+  "max_absolute_RminusS_local_laplacian_sigma": 0.5169579973688883
+}

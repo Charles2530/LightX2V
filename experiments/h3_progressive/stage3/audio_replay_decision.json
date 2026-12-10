@@ -1,0 +1,79 @@
+{
+  "n": 7,
+  "base_variant": "LLHH050",
+  "variant": "LLHH050_REPLAY",
+  "rows": [
+    {
+      "id": "F01_CLAP",
+      "seed": 0,
+      "switch_audio_rms_diff": 0.0,
+      "final_cosine": 0.889858814744276,
+      "final_rms_diff": 0.17958531260940508,
+      "lufs_delta": -2.2020973521213705,
+      "abs_lufs_sigma": 0.4705075343356633
+    },
+    {
+      "id": "F05_STATIC_FACE",
+      "seed": 0,
+      "switch_audio_rms_diff": 0.0,
+      "final_cosine": 0.9371465528200503,
+      "final_rms_diff": 0.17760059221681948,
+      "lufs_delta": -0.7796005094559284,
+      "abs_lufs_sigma": 0.1665720696306068
+    },
+    {
+      "id": "I01_P5",
+      "seed": 0,
+      "switch_audio_rms_diff": 0.0,
+      "final_cosine": 0.96097431362422,
+      "final_rms_diff": 0.0991500058561224,
+      "lufs_delta": 3.5338417372158055,
+      "abs_lufs_sigma": 0.7550525234082496
+    },
+    {
+      "id": "I02_FACE",
+      "seed": 0,
+      "switch_audio_rms_diff": 0.0,
+      "final_cosine": 0.9367310588778669,
+      "final_rms_diff": 0.15000211128023808,
+      "lufs_delta": -1.419767370261992,
+      "abs_lufs_sigma": 0.3033522764416732
+    },
+    {
+      "id": "T01_P1",
+      "seed": 0,
+      "switch_audio_rms_diff": 0.0,
+      "final_cosine": 0.9810580002033757,
+      "final_rms_diff": 0.09412267469191092,
+      "lufs_delta": -0.2300092308225743,
+      "abs_lufs_sigma": 0.04914454665890138
+    },
+    {
+      "id": "T03_FACE",
+      "seed": 0,
+      "switch_audio_rms_diff": 0.0,
+      "final_cosine": 0.9427229120432019,
+      "final_rms_diff": 0.1510930573827709,
+      "lufs_delta": -4.133890015090532,
+      "abs_lufs_sigma": 0.8832608587178676
+    },
+    {
+      "id": "T04_TEXT",
+      "seed": 0,
+      "switch_audio_rms_diff": 0.0,
+      "final_cosine": 0.9790425079060103,
+      "final_rms_diff": 0.08812701892920483,
+      "lufs_delta": -5.557777579225549,
+      "abs_lufs_sigma": 1.1874934696544324
+    }
+  ],
+  "half_sigma_lufs": 2.3401297443946767,
+  "n_cases_over_half_sigma": 3,
+  "skip_B_C_D": true,
+  "interpretation": "Replay is exact at the switch; any later state difference is produced by high-grid inference conditioned on a different video trajectory. Loudness departure is not semantic audio or AV-sync quality. If >=1 case still exceeds half-seed-sigma, the claim that low-step audio updates alone explain all observed loudness changes is not supported. This is a subset diagnostic, not a universal causal estimate.",
+  "missing": [
+    "CLAP",
+    "DeSync",
+    "human GSB"
+  ]
+}

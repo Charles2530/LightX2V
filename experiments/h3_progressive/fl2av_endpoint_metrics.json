@@ -1,0 +1,23 @@
+[
+  {
+    "variant": "HHHH",
+    "frames": 124,
+    "full_av_decode_pass": true,
+    "first_psnr_db": 34.26605987840374,
+    "last_psnr_db": 31.777838529669694
+  },
+  {
+    "variant": "LHHH075",
+    "frames": 124,
+    "full_av_decode_pass": true,
+    "first_psnr_db": 34.29002894766412,
+    "last_psnr_db": 31.55868303892488
+  },
+  {
+    "variant": "LLHH050",
+    "frames": 124,
+    "full_av_decode_pass": true,
+    "first_psnr_db": 33.33923672745301,
+    "last_psnr_db": 30.620605613583642
+  }
+]

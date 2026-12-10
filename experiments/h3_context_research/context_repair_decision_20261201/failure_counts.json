@@ -1,0 +1,9 @@
+{
+  "R_analytic": 3,
+  "R_direct": 3,
+  "R_oracle": 3,
+  "R_ridge": 6,
+  "S_direct": 7,
+  "V_direct": 4,
+  "three_oracle": 4
+}

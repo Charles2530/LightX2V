@@ -1,0 +1,32 @@
+{
+  "v1": [
+    "fixed64d current last-block hidden",
+    "current draft96",
+    "current-minus-previous draft96 (zero k1)",
+    "current sigma",
+    "has_previous flag"
+  ],
+  "v2_additions": [
+    "same-frame ring hidden mean/max/distanceweightedmean",
+    "same-step adjacent-video-time hidden mean",
+    "visible reference latent at matching location",
+    "draft-minus-ringdraftmean",
+    "reference-present flag"
+  ],
+  "not_used": [
+    "audio",
+    "future drafts",
+    "dense final input",
+    "branch mean input",
+    "full-four-step masks",
+    "attention attribution sampled by future stability"
+  ],
+  "unavailable": [
+    "full native sparse attention map",
+    "reference hidden projection",
+    "true attention coverage/value novelty; v3 not substituted with geometry"
+  ],
+  "projection": "same fixed seed22017/72021 projection across videos; projection never fit to labels",
+  "no_random_token_split": true,
+  "predictor_time": "head evaluation timer excludes CPU feature assembly; no online speed claim"
+}

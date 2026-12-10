@@ -1,0 +1,8 @@
+{
+  "train_count": 3,
+  "eval_count": 16,
+  "overlaps": [],
+  "normalization": "NFKC + casefold + whitespace",
+  "semantic_overlap_checked": false,
+  "eval_set_sha256": "85f80a8d314ce797bc504268cb1d9b4fc93fba908886cae2ba4ec6452f4ac992"
+}

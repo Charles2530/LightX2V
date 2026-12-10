@@ -1,0 +1,285 @@
+{
+  "sampling": "16 frames, deterministic middle of 16 equal bins",
+  "device": "cpu",
+  "scope": "custom-input subset; not the full VBench benchmark; one seed per method/case",
+  "metrics": {
+    "subject_consistency": [
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/HHHH/measured_0.mp4",
+        "video_results": 0.7118906279404958
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LHHH075/measured_0.mp4",
+        "video_results": 0.7376179625590642
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LLHH075/measured_0.mp4",
+        "video_results": 0.7069196194410324
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LLHH050/measured_0.mp4",
+        "video_results": 0.661849390467008
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/HHH/measured_0.mp4",
+        "video_results": 0.7175167202949524
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/HHHH/measured_0.mp4",
+        "video_results": 0.9252541244029999
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/LLHH075/measured_0.mp4",
+        "video_results": 0.8927125712235768
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/LLHH050/measured_0.mp4",
+        "video_results": 0.9023898839950562
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/HHHH/measured_0.mp4",
+        "video_results": 0.5354267152647177
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LHHH075/measured_0.mp4",
+        "video_results": 0.5797676679988703
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LLHH075/measured_0.mp4",
+        "video_results": 0.4880207228163878
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LLHH050/measured_0.mp4",
+        "video_results": 0.5713616761068503
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/HHHH/measured_0.mp4",
+        "video_results": 0.7108371863762538
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/LLHH075/measured_0.mp4",
+        "video_results": 0.6648614803949991
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/LLHH050/measured_0.mp4",
+        "video_results": 0.639242880543073
+      }
+    ],
+    "background_consistency": [
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/HHHH/measured_0.mp4",
+        "video_results": 0.8850426812966664,
+        "video_sim": 13.275640219449997,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LHHH075/measured_0.mp4",
+        "video_results": 0.901903651158015,
+        "video_sim": 13.528554767370224,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LLHH075/measured_0.mp4",
+        "video_results": 0.8434990406036377,
+        "video_sim": 12.652485609054565,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LLHH050/measured_0.mp4",
+        "video_results": 0.8480684141318003,
+        "video_sim": 12.721026211977005,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/HHH/measured_0.mp4",
+        "video_results": 0.857440306742986,
+        "video_sim": 12.86160460114479,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/HHHH/measured_0.mp4",
+        "video_results": 0.9507924516995748,
+        "video_sim": 14.261886775493622,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/LLHH075/measured_0.mp4",
+        "video_results": 0.892731245358785,
+        "video_sim": 13.390968680381775,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/LLHH050/measured_0.mp4",
+        "video_results": 0.9018277049064636,
+        "video_sim": 13.527415573596954,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/HHHH/measured_0.mp4",
+        "video_results": 0.7764397462209066,
+        "video_sim": 11.646596193313599,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LHHH075/measured_0.mp4",
+        "video_results": 0.7567354718844096,
+        "video_sim": 11.351032078266144,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LLHH075/measured_0.mp4",
+        "video_results": 0.7544842024644216,
+        "video_sim": 11.317263036966324,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LLHH050/measured_0.mp4",
+        "video_results": 0.762287809451421,
+        "video_sim": 11.434317141771317,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/HHHH/measured_0.mp4",
+        "video_results": 0.8747395475705465,
+        "video_sim": 13.121093213558197,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/LLHH075/measured_0.mp4",
+        "video_results": 0.8327855428059896,
+        "video_sim": 12.491783142089844,
+        "cnt_per_video": 15
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/LLHH050/measured_0.mp4",
+        "video_results": 0.846078097820282,
+        "video_sim": 12.69117146730423,
+        "cnt_per_video": 15
+      }
+    ],
+    "imaging_quality_raw_0_100": [
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/HHHH/measured_0.mp4",
+        "video_results": 61.12099504470825
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LHHH075/measured_0.mp4",
+        "video_results": 58.51044464111328
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LLHH075/measured_0.mp4",
+        "video_results": 47.64647579193115
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LLHH050/measured_0.mp4",
+        "video_results": 54.18878889083862
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/HHH/measured_0.mp4",
+        "video_results": 58.56358289718628
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/HHHH/measured_0.mp4",
+        "video_results": 56.84403324127197
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/LLHH075/measured_0.mp4",
+        "video_results": 55.03003525733948
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/LLHH050/measured_0.mp4",
+        "video_results": 56.78538465499878
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/HHHH/measured_0.mp4",
+        "video_results": 68.95037651062012
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LHHH075/measured_0.mp4",
+        "video_results": 68.69615149497986
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LLHH075/measured_0.mp4",
+        "video_results": 64.70868039131165
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LLHH050/measured_0.mp4",
+        "video_results": 71.19840216636658
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/HHHH/measured_0.mp4",
+        "video_results": 62.330894470214844
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/LLHH075/measured_0.mp4",
+        "video_results": 51.19305753707886
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/LLHH050/measured_0.mp4",
+        "video_results": 54.63065838813782
+      }
+    ],
+    "aesthetic_quality": [
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/HHHH/measured_0.mp4",
+        "video_results": 0.6008485555648804
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LHHH075/measured_0.mp4",
+        "video_results": 0.6255167126655579
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LLHH075/measured_0.mp4",
+        "video_results": 0.6060231924057007
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/LLHH050/measured_0.mp4",
+        "video_results": 0.5683692097663879
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1/HHH/measured_0.mp4",
+        "video_results": 0.5987892150878906
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/HHHH/measured_0.mp4",
+        "video_results": 0.6505212783813477
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/LLHH075/measured_0.mp4",
+        "video_results": 0.6101024150848389
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P5/LLHH050/measured_0.mp4",
+        "video_results": 0.5726743936538696
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/HHHH/measured_0.mp4",
+        "video_results": 0.6882302761077881
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LHHH075/measured_0.mp4",
+        "video_results": 0.6750713586807251
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LLHH075/measured_0.mp4",
+        "video_results": 0.6195461750030518
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P2/LLHH050/measured_0.mp4",
+        "video_results": 0.6683605313301086
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/HHHH/measured_0.mp4",
+        "video_results": 0.6052318811416626
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/LLHH075/measured_0.mp4",
+        "video_results": 0.5942402482032776
+      },
+      {
+        "video_path": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/P1_sp2/LLHH050/measured_0.mp4",
+        "video_results": 0.5519883036613464
+      }
+    ]
+  }
+}

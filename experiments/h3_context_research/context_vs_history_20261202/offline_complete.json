@@ -1,0 +1,12 @@
+{
+  "fits": 18,
+  "source_branch_regeneration": false,
+  "future_input": false,
+  "features": 144,
+  "coefficients_per_model": 13920,
+  "B_C_shared": 96,
+  "B_extra_own": 48,
+  "C_extra_context": 48,
+  "same_samples": 24000,
+  "alpha": 0.1
+}

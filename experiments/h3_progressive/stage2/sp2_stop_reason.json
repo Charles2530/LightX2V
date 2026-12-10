@@ -1,0 +1,5 @@
+{
+  "reason": "The preceding full-segment single-rank trace exhausted GPU event coverage before the high step. Stop the same broad capture layout and narrow to one selected low/high inference per session.",
+  "root_pid": 369316,
+  "not_model_failure": true
+}

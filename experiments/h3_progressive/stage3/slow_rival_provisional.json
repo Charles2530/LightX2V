@@ -1,0 +1,206 @@
+[
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "sigma": 0.00982321566289633,
+    "metric": "subject_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.07216581950585048,
+    "ci95": [
+      -0.08585586274663608,
+      -0.05798902483657003
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0625,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "sigma": 0.014852636123779723,
+    "metric": "background_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.04069810981551806,
+    "ci95": [
+      -0.0493322088693579,
+      -0.031796767345319187
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.08333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "sigma": 3.1257749506931334,
+    "metric": "musiq",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -3.7113097657759986,
+    "ci95": [
+      -5.534114845842123,
+      -1.8845927363882473
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.2916666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "sigma": 0.01866095743005766,
+    "metric": "aesthetic",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.029570968200763065,
+    "ci95": [
+      -0.042763493830959,
+      -0.0161473749515911
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.2916666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "sigma": 0.0010585601043647422,
+    "metric": "first_lpips_256x448",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": 0.007991066575050354,
+    "ci95": [
+      0.00390020709640036,
+      0.01373676392249763
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.06666666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "sigma": 0.0015105489713378997,
+    "metric": "last_lpips_256x448",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": 0.017425328120589258,
+    "ci95": [
+      0.013782723067949216,
+      0.021656989563877384
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "sigma": 0.00982321566289633,
+    "metric": "subject_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.036216169595718384,
+    "ci95": [
+      -0.04754958500464757,
+      -0.024869726008425158
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.14583333333333334,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "sigma": 0.014852636123779723,
+    "metric": "background_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.01596826935807864,
+    "ci95": [
+      -0.0230643459285299,
+      -0.008902807347476484
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.25,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "sigma": 3.1257749506931334,
+    "metric": "musiq",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.3867967873811722,
+    "ci95": [
+      -1.0471285216510295,
+      1.8605183292180296
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.5208333333333334,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "sigma": 0.01866095743005766,
+    "metric": "aesthetic",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.007502211878697078,
+    "ci95": [
+      -0.005326062937577565,
+      0.02011689501814544
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.625,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "sigma": 0.0010585601043647422,
+    "metric": "first_lpips_256x448",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": 0.002548110360900561,
+    "ci95": [
+      0.0014641552651301027,
+      0.003770842255714039
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.26666666666666666,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "sigma": 0.0015105489713378997,
+    "metric": "last_lpips_256x448",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": 0.005301098152995109,
+    "ci95": [
+      0.00406148253629605,
+      0.006570611583689849
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  }
+]

@@ -1,0 +1,390 @@
+{
+  "eval_manifest_unchanged": true,
+  "samples": [
+    {
+      "id": "T01_P1",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T01_P1",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T01_P1",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T02_P2",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T02_P2",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T02_P2",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T03_FACE",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T03_FACE",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T03_FACE",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T04_TEXT",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T04_TEXT",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T04_TEXT",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T05_FUR",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T05_FUR",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T05_FUR",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T06_CONCERT",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T06_CONCERT",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "T06_CONCERT",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 243,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I01_P5",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I01_P5",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I01_P5",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I02_FACE",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I02_FACE",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I02_FACE",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I03_ANIMAL",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I03_ANIMAL",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I03_ANIMAL",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I04_BAKERY",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I04_BAKERY",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I04_BAKERY",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I05_SHIP",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I05_SHIP",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "I05_SHIP",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 192,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F01_CLAP",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F01_CLAP",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F01_CLAP",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F02_RAMEN",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F02_RAMEN",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F02_RAMEN",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F03_BAKERY",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F03_BAKERY",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F03_BAKERY",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F04_SHIP",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F04_SHIP",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F04_SHIP",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F05_STATIC_FACE",
+      "seed": 0,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F05_STATIC_FACE",
+      "seed": 1,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    },
+    {
+      "id": "F05_STATIC_FACE",
+      "seed": 2,
+      "finite_latents": true,
+      "full_av_decode": true,
+      "frames": 124,
+      "boundary_checks_pass": true
+    }
+  ],
+  "n": 48
+}

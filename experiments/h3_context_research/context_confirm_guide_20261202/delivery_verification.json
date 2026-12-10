@@ -1,0 +1,11 @@
+{
+  "report": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/第一步上下文确认与后续引导-1202-2254.md",
+  "report_sha256": "c69d3db1daeb49cb1e612d75e4db36619412c31cc1d8f3a6efab95d78e786083",
+  "report_local_links_valid": true,
+  "all_required_artifacts_present": true,
+  "original_repository_diff_unchanged": true,
+  "syntax": "passed",
+  "main_requests": 168,
+  "quality_records": 150,
+  "independent_media": 382
+}

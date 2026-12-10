@@ -1,0 +1,44 @@
+{
+  "n_prompt_seed_pairs": 7,
+  "base": "LLHH050",
+  "base_rank": [
+    8,
+    33.88827647936514
+  ],
+  "candidates": [
+    {
+      "variant": "LLHH050_BUMP010",
+      "negative_metric_count": 5,
+      "negative_sigma_sum": 11.322375219606648,
+      "eligible_exploratory_addition": true,
+      "mean_wall_s": 21.29496097671134,
+      "audio_abs_delta": 5.384363551918689
+    },
+    {
+      "variant": "LLHH050_BUMP005",
+      "negative_metric_count": 6,
+      "negative_sigma_sum": 22.625982998863307,
+      "eligible_exploratory_addition": true,
+      "mean_wall_s": 21.256900313709462,
+      "audio_abs_delta": 5.311906934547809
+    },
+    {
+      "variant": "LLHH050_BLUR",
+      "negative_metric_count": 8,
+      "negative_sigma_sum": 40.03885465487074,
+      "eligible_exploratory_addition": false,
+      "mean_wall_s": 21.1968681961298,
+      "audio_abs_delta": 5.326982308879138
+    },
+    {
+      "variant": "LLHH050_FULLCOND",
+      "negative_metric_count": 8,
+      "negative_sigma_sum": 60.13658188888256,
+      "eligible_exploratory_addition": false,
+      "mean_wall_s": 21.37384398707322,
+      "audio_abs_delta": 3.6469862245076543
+    }
+  ],
+  "added_to_full": "LLHH050_BUMP010",
+  "rule_fixed_before_ablation_completion": "Fewer metrics below -0.5sigma, or >=20% smaller sum of negative sigma departures with same count; LUFS absolute departure no more than baseline+0.5sigma; request no slower than HHH. At most one extra slow-tier candidate. Exploratory only, not quality approval."
+}

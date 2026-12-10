@@ -118,6 +118,9 @@ ignore = ["F"]
 "**/__init__.py" = ["F401"]
 "**/lightx2v_kernel/*" = ["F401"]
 "**/{cookbook,docs}/*" = ["E402", "F401", "F811", "F841"]
+# Archived research entry points set runtime paths before importing backends.
+"experiments/**/*.py" = ["E402"]
+"archive/h3_legacy_scripts/*.py" = ["E402"]
 
 [tool.ruff.lint.isort]
 known-first-party = ["lightx2v"]

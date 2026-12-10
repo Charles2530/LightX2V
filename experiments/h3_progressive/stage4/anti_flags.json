@@ -1,0 +1,39 @@
+[
+  {
+    "variant": "HHH",
+    "consistency_mean_higher": true,
+    "significantly_lower_sharpness_motion": [],
+    "consistency_may_come_from_static_or_blur": false,
+    "anti_metrics_complete": true
+  },
+  {
+    "variant": "HH",
+    "consistency_mean_higher": true,
+    "significantly_lower_sharpness_motion": [
+      "laplacian_log_mean"
+    ],
+    "consistency_may_come_from_static_or_blur": true,
+    "anti_metrics_complete": true
+  },
+  {
+    "variant": "LLHH050",
+    "consistency_mean_higher": false,
+    "significantly_lower_sharpness_motion": [],
+    "consistency_may_come_from_static_or_blur": false,
+    "anti_metrics_complete": true
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "consistency_mean_higher": false,
+    "significantly_lower_sharpness_motion": [],
+    "consistency_may_come_from_static_or_blur": false,
+    "anti_metrics_complete": true
+  },
+  {
+    "variant": "LLLH050",
+    "consistency_mean_higher": false,
+    "significantly_lower_sharpness_motion": [],
+    "consistency_may_come_from_static_or_blur": false,
+    "anti_metrics_complete": true
+  }
+]

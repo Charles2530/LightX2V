@@ -1,0 +1,289 @@
+scene,configuration,seed,frames,resolution,classification,path
+F01_CLAP,dense,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/dense/video.mp4
+F01_CLAP,dense_seed1,1,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/dense_seed1/video.mp4
+F01_CLAP,dense_seed2,2,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/dense_seed2/video.mp4
+F01_CLAP,quadrant_k1_direct,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_direct/video.mp4
+F01_CLAP,quadrant_k1_head_v1,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_head_v1/video.mp4
+F01_CLAP,quadrant_k1_head_v2,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_head_v2/video.mp4
+F01_CLAP,quadrant_k1_head_v2_random,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_head_v2_random/video.mp4
+F01_CLAP,quadrant_k1_head_v2_shuffled,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_head_v2_shuffled/video.mp4
+F01_CLAP,quadrant_k1_head_v2_wrongtime,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_head_v2_wrongtime/video.mp4
+F01_CLAP,quadrant_k1_oracle,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_oracle/video.mp4
+F01_CLAP,quadrant_k1_random_context,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_random_context/video.mp4
+F01_CLAP,quadrant_k1_reference_fixed,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_reference_fixed/video.mp4
+F01_CLAP,quadrant_k1_reference_local_nn,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_reference_local_nn/video.mp4
+F01_CLAP,quadrant_k1_reference_shuffled,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_reference_shuffled/video.mp4
+F01_CLAP,quadrant_k1_shuffled_context,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_shuffled_context/video.mp4
+F01_CLAP,quadrant_k1_spatial_distance,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_spatial_distance/video.mp4
+F01_CLAP,quadrant_k1_spatial_mean,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_spatial_mean/video.mp4
+F01_CLAP,quadrant_k1_temporal_mean,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_temporal_mean/video.mp4
+F01_CLAP,quadrant_k1_temporal_next,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_temporal_next/video.mp4
+F01_CLAP,quadrant_k1_temporal_prev,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_temporal_prev/video.mp4
+F01_CLAP,quadrant_k1_wrong_temporal,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k1_wrong_temporal/video.mp4
+F01_CLAP,quadrant_k2_direct,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_direct/video.mp4
+F01_CLAP,quadrant_k2_head_v1,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_head_v1/video.mp4
+F01_CLAP,quadrant_k2_head_v2,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_head_v2/video.mp4
+F01_CLAP,quadrant_k2_head_v2_random,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_head_v2_random/video.mp4
+F01_CLAP,quadrant_k2_head_v2_shuffled,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_head_v2_shuffled/video.mp4
+F01_CLAP,quadrant_k2_head_v2_wrongtime,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_head_v2_wrongtime/video.mp4
+F01_CLAP,quadrant_k2_oracle,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_oracle/video.mp4
+F01_CLAP,quadrant_k2_random_context,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_random_context/video.mp4
+F01_CLAP,quadrant_k2_reference_fixed,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_reference_fixed/video.mp4
+F01_CLAP,quadrant_k2_reference_local_nn,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_reference_local_nn/video.mp4
+F01_CLAP,quadrant_k2_reference_shuffled,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_reference_shuffled/video.mp4
+F01_CLAP,quadrant_k2_residual_distance,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_residual_distance/video.mp4
+F01_CLAP,quadrant_k2_residual_random,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_residual_random/video.mp4
+F01_CLAP,quadrant_k2_residual_shuffled,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_residual_shuffled/video.mp4
+F01_CLAP,quadrant_k2_residual_temporal,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_residual_temporal/video.mp4
+F01_CLAP,quadrant_k2_residual_uniform,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_residual_uniform/video.mp4
+F01_CLAP,quadrant_k2_residual_wrong_temporal,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_residual_wrong_temporal/video.mp4
+F01_CLAP,quadrant_k2_shuffled_context,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_shuffled_context/video.mp4
+F01_CLAP,quadrant_k2_spatial_distance,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_spatial_distance/video.mp4
+F01_CLAP,quadrant_k2_spatial_mean,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_spatial_mean/video.mp4
+F01_CLAP,quadrant_k2_temporal_mean,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_temporal_mean/video.mp4
+F01_CLAP,quadrant_k2_temporal_next,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_temporal_next/video.mp4
+F01_CLAP,quadrant_k2_temporal_prev,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_temporal_prev/video.mp4
+F01_CLAP,quadrant_k2_wrong_temporal,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k2_wrong_temporal/video.mp4
+F01_CLAP,quadrant_k3_direct,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_direct/video.mp4
+F01_CLAP,quadrant_k3_head_v1,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_head_v1/video.mp4
+F01_CLAP,quadrant_k3_head_v2,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_head_v2/video.mp4
+F01_CLAP,quadrant_k3_head_v2_random,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_head_v2_random/video.mp4
+F01_CLAP,quadrant_k3_head_v2_shuffled,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_head_v2_shuffled/video.mp4
+F01_CLAP,quadrant_k3_head_v2_wrongtime,0,124,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_head_v2_wrongtime/video.mp4
+F01_CLAP,quadrant_k3_oracle,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_oracle/video.mp4
+F01_CLAP,quadrant_k3_random_context,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_random_context/video.mp4
+F01_CLAP,quadrant_k3_reference_fixed,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_reference_fixed/video.mp4
+F01_CLAP,quadrant_k3_reference_local_nn,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_reference_local_nn/video.mp4
+F01_CLAP,quadrant_k3_reference_shuffled,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_reference_shuffled/video.mp4
+F01_CLAP,quadrant_k3_residual_distance,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_residual_distance/video.mp4
+F01_CLAP,quadrant_k3_residual_random,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_residual_random/video.mp4
+F01_CLAP,quadrant_k3_residual_shuffled,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_residual_shuffled/video.mp4
+F01_CLAP,quadrant_k3_residual_temporal,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_residual_temporal/video.mp4
+F01_CLAP,quadrant_k3_residual_uniform,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_residual_uniform/video.mp4
+F01_CLAP,quadrant_k3_residual_wrong_temporal,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_residual_wrong_temporal/video.mp4
+F01_CLAP,quadrant_k3_shuffled_context,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_shuffled_context/video.mp4
+F01_CLAP,quadrant_k3_spatial_distance,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_spatial_distance/video.mp4
+F01_CLAP,quadrant_k3_spatial_mean,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_spatial_mean/video.mp4
+F01_CLAP,quadrant_k3_temporal_mean,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_temporal_mean/video.mp4
+F01_CLAP,quadrant_k3_temporal_next,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_temporal_next/video.mp4
+F01_CLAP,quadrant_k3_temporal_prev,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_temporal_prev/video.mp4
+F01_CLAP,quadrant_k3_wrong_temporal,0,124,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/quadrant_k3_wrong_temporal/video.mp4
+F01_CLAP,replay_30_A_S_direct,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_A_S_direct/video.mp4
+F01_CLAP,replay_30_B_R_direct,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_B_R_direct/video.mp4
+F01_CLAP,replay_30_C_R_oracle,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_C_R_oracle/video.mp4
+F01_CLAP,replay_30_D_R_context,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_D_R_context/video.mp4
+F01_CLAP,replay_30_D_R_residual_distance,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_D_R_residual_distance/video.mp4
+F01_CLAP,replay_30_D_R_residual_random,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_D_R_residual_random/video.mp4
+F01_CLAP,replay_30_D_R_residual_shuffled,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_D_R_residual_shuffled/video.mp4
+F01_CLAP,replay_30_D_R_residual_uniform,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_D_R_residual_uniform/video.mp4
+F01_CLAP,replay_30_D_R_residual_wrong_temporal,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_D_R_residual_wrong_temporal/video.mp4
+F01_CLAP,replay_30_E_three_oracle,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_E_three_oracle/video.mp4
+F01_CLAP,replay_30_H_R_head_v1,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_H_R_head_v1/video.mp4
+F01_CLAP,replay_30_H_R_head_v2,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_H_R_head_v2/video.mp4
+F01_CLAP,replay_30_H_R_head_v2_random,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_H_R_head_v2_random/video.mp4
+F01_CLAP,replay_30_H_R_head_v2_shuffled,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_H_R_head_v2_shuffled/video.mp4
+F01_CLAP,replay_30_H_R_head_v2_wrongtime,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_30_H_R_head_v2_wrongtime/video.mp4
+F01_CLAP,replay_50_A_S_direct,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_A_S_direct/video.mp4
+F01_CLAP,replay_50_B_R_direct,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_B_R_direct/video.mp4
+F01_CLAP,replay_50_C_R_oracle,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_C_R_oracle/video.mp4
+F01_CLAP,replay_50_D_R_context,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_D_R_context/video.mp4
+F01_CLAP,replay_50_D_R_residual_distance,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_D_R_residual_distance/video.mp4
+F01_CLAP,replay_50_D_R_residual_random,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_D_R_residual_random/video.mp4
+F01_CLAP,replay_50_D_R_residual_shuffled,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_D_R_residual_shuffled/video.mp4
+F01_CLAP,replay_50_D_R_residual_uniform,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_D_R_residual_uniform/video.mp4
+F01_CLAP,replay_50_D_R_residual_wrong_temporal,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_D_R_residual_wrong_temporal/video.mp4
+F01_CLAP,replay_50_E_three_oracle,0,124,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_E_three_oracle/video.mp4
+F01_CLAP,replay_50_H_R_head_v1,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_H_R_head_v1/video.mp4
+F01_CLAP,replay_50_H_R_head_v2,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_H_R_head_v2/video.mp4
+F01_CLAP,replay_50_H_R_head_v2_random,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_H_R_head_v2_random/video.mp4
+F01_CLAP,replay_50_H_R_head_v2_shuffled,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_H_R_head_v2_shuffled/video.mp4
+F01_CLAP,replay_50_H_R_head_v2_wrongtime,0,124,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/F01_CLAP/replay_50_H_R_head_v2_wrongtime/video.mp4
+I02_FACE,dense,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/dense/video.mp4
+I02_FACE,dense_seed1,1,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/dense_seed1/video.mp4
+I02_FACE,dense_seed2,2,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/dense_seed2/video.mp4
+I02_FACE,quadrant_k1_direct,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_direct/video.mp4
+I02_FACE,quadrant_k1_head_v1,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_head_v1/video.mp4
+I02_FACE,quadrant_k1_head_v2,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_head_v2/video.mp4
+I02_FACE,quadrant_k1_head_v2_random,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_head_v2_random/video.mp4
+I02_FACE,quadrant_k1_head_v2_shuffled,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_head_v2_shuffled/video.mp4
+I02_FACE,quadrant_k1_head_v2_wrongtime,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_head_v2_wrongtime/video.mp4
+I02_FACE,quadrant_k1_oracle,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_oracle/video.mp4
+I02_FACE,quadrant_k1_random_context,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_random_context/video.mp4
+I02_FACE,quadrant_k1_reference_fixed,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_reference_fixed/video.mp4
+I02_FACE,quadrant_k1_reference_local_nn,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_reference_local_nn/video.mp4
+I02_FACE,quadrant_k1_reference_shuffled,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_reference_shuffled/video.mp4
+I02_FACE,quadrant_k1_shuffled_context,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_shuffled_context/video.mp4
+I02_FACE,quadrant_k1_spatial_distance,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_spatial_distance/video.mp4
+I02_FACE,quadrant_k1_spatial_mean,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_spatial_mean/video.mp4
+I02_FACE,quadrant_k1_temporal_mean,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_temporal_mean/video.mp4
+I02_FACE,quadrant_k1_temporal_next,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_temporal_next/video.mp4
+I02_FACE,quadrant_k1_temporal_prev,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_temporal_prev/video.mp4
+I02_FACE,quadrant_k1_wrong_temporal,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k1_wrong_temporal/video.mp4
+I02_FACE,quadrant_k2_direct,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_direct/video.mp4
+I02_FACE,quadrant_k2_head_v1,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_head_v1/video.mp4
+I02_FACE,quadrant_k2_head_v2,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_head_v2/video.mp4
+I02_FACE,quadrant_k2_head_v2_random,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_head_v2_random/video.mp4
+I02_FACE,quadrant_k2_head_v2_shuffled,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_head_v2_shuffled/video.mp4
+I02_FACE,quadrant_k2_head_v2_wrongtime,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_head_v2_wrongtime/video.mp4
+I02_FACE,quadrant_k2_oracle,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_oracle/video.mp4
+I02_FACE,quadrant_k2_random_context,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_random_context/video.mp4
+I02_FACE,quadrant_k2_reference_fixed,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_reference_fixed/video.mp4
+I02_FACE,quadrant_k2_reference_local_nn,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_reference_local_nn/video.mp4
+I02_FACE,quadrant_k2_reference_shuffled,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_reference_shuffled/video.mp4
+I02_FACE,quadrant_k2_residual_distance,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_residual_distance/video.mp4
+I02_FACE,quadrant_k2_residual_random,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_residual_random/video.mp4
+I02_FACE,quadrant_k2_residual_shuffled,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_residual_shuffled/video.mp4
+I02_FACE,quadrant_k2_residual_temporal,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_residual_temporal/video.mp4
+I02_FACE,quadrant_k2_residual_uniform,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_residual_uniform/video.mp4
+I02_FACE,quadrant_k2_residual_wrong_temporal,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_residual_wrong_temporal/video.mp4
+I02_FACE,quadrant_k2_shuffled_context,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_shuffled_context/video.mp4
+I02_FACE,quadrant_k2_spatial_distance,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_spatial_distance/video.mp4
+I02_FACE,quadrant_k2_spatial_mean,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_spatial_mean/video.mp4
+I02_FACE,quadrant_k2_temporal_mean,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_temporal_mean/video.mp4
+I02_FACE,quadrant_k2_temporal_next,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_temporal_next/video.mp4
+I02_FACE,quadrant_k2_temporal_prev,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_temporal_prev/video.mp4
+I02_FACE,quadrant_k2_wrong_temporal,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k2_wrong_temporal/video.mp4
+I02_FACE,quadrant_k3_direct,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_direct/video.mp4
+I02_FACE,quadrant_k3_head_v1,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_head_v1/video.mp4
+I02_FACE,quadrant_k3_head_v2,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_head_v2/video.mp4
+I02_FACE,quadrant_k3_head_v2_random,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_head_v2_random/video.mp4
+I02_FACE,quadrant_k3_head_v2_shuffled,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_head_v2_shuffled/video.mp4
+I02_FACE,quadrant_k3_head_v2_wrongtime,0,192,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_head_v2_wrongtime/video.mp4
+I02_FACE,quadrant_k3_oracle,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_oracle/video.mp4
+I02_FACE,quadrant_k3_random_context,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_random_context/video.mp4
+I02_FACE,quadrant_k3_reference_fixed,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_reference_fixed/video.mp4
+I02_FACE,quadrant_k3_reference_local_nn,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_reference_local_nn/video.mp4
+I02_FACE,quadrant_k3_reference_shuffled,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_reference_shuffled/video.mp4
+I02_FACE,quadrant_k3_residual_distance,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_residual_distance/video.mp4
+I02_FACE,quadrant_k3_residual_random,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_residual_random/video.mp4
+I02_FACE,quadrant_k3_residual_shuffled,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_residual_shuffled/video.mp4
+I02_FACE,quadrant_k3_residual_temporal,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_residual_temporal/video.mp4
+I02_FACE,quadrant_k3_residual_uniform,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_residual_uniform/video.mp4
+I02_FACE,quadrant_k3_residual_wrong_temporal,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_residual_wrong_temporal/video.mp4
+I02_FACE,quadrant_k3_shuffled_context,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_shuffled_context/video.mp4
+I02_FACE,quadrant_k3_spatial_distance,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_spatial_distance/video.mp4
+I02_FACE,quadrant_k3_spatial_mean,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_spatial_mean/video.mp4
+I02_FACE,quadrant_k3_temporal_mean,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_temporal_mean/video.mp4
+I02_FACE,quadrant_k3_temporal_next,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_temporal_next/video.mp4
+I02_FACE,quadrant_k3_temporal_prev,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_temporal_prev/video.mp4
+I02_FACE,quadrant_k3_wrong_temporal,0,192,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/quadrant_k3_wrong_temporal/video.mp4
+I02_FACE,replay_30_A_S_direct,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_A_S_direct/video.mp4
+I02_FACE,replay_30_B_R_direct,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_B_R_direct/video.mp4
+I02_FACE,replay_30_C_R_oracle,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_C_R_oracle/video.mp4
+I02_FACE,replay_30_D_R_context,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_D_R_context/video.mp4
+I02_FACE,replay_30_D_R_residual_distance,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_D_R_residual_distance/video.mp4
+I02_FACE,replay_30_D_R_residual_random,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_D_R_residual_random/video.mp4
+I02_FACE,replay_30_D_R_residual_shuffled,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_D_R_residual_shuffled/video.mp4
+I02_FACE,replay_30_D_R_residual_uniform,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_D_R_residual_uniform/video.mp4
+I02_FACE,replay_30_D_R_residual_wrong_temporal,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_D_R_residual_wrong_temporal/video.mp4
+I02_FACE,replay_30_E_three_oracle,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_E_three_oracle/video.mp4
+I02_FACE,replay_30_H_R_head_v1,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_H_R_head_v1/video.mp4
+I02_FACE,replay_30_H_R_head_v2,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_H_R_head_v2/video.mp4
+I02_FACE,replay_30_H_R_head_v2_random,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_H_R_head_v2_random/video.mp4
+I02_FACE,replay_30_H_R_head_v2_shuffled,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_H_R_head_v2_shuffled/video.mp4
+I02_FACE,replay_30_H_R_head_v2_wrongtime,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_30_H_R_head_v2_wrongtime/video.mp4
+I02_FACE,replay_50_A_S_direct,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_A_S_direct/video.mp4
+I02_FACE,replay_50_B_R_direct,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_B_R_direct/video.mp4
+I02_FACE,replay_50_C_R_oracle,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_C_R_oracle/video.mp4
+I02_FACE,replay_50_D_R_context,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_D_R_context/video.mp4
+I02_FACE,replay_50_D_R_residual_distance,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_D_R_residual_distance/video.mp4
+I02_FACE,replay_50_D_R_residual_random,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_D_R_residual_random/video.mp4
+I02_FACE,replay_50_D_R_residual_shuffled,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_D_R_residual_shuffled/video.mp4
+I02_FACE,replay_50_D_R_residual_uniform,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_D_R_residual_uniform/video.mp4
+I02_FACE,replay_50_D_R_residual_wrong_temporal,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_D_R_residual_wrong_temporal/video.mp4
+I02_FACE,replay_50_E_three_oracle,0,192,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_E_three_oracle/video.mp4
+I02_FACE,replay_50_H_R_head_v1,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_H_R_head_v1/video.mp4
+I02_FACE,replay_50_H_R_head_v2,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_H_R_head_v2/video.mp4
+I02_FACE,replay_50_H_R_head_v2_random,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_H_R_head_v2_random/video.mp4
+I02_FACE,replay_50_H_R_head_v2_shuffled,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_H_R_head_v2_shuffled/video.mp4
+I02_FACE,replay_50_H_R_head_v2_wrongtime,0,192,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/I02_FACE/replay_50_H_R_head_v2_wrongtime/video.mp4
+T04_TEXT,dense,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/dense/video.mp4
+T04_TEXT,dense_seed1,1,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/dense_seed1/video.mp4
+T04_TEXT,dense_seed2,2,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/dense_seed2/video.mp4
+T04_TEXT,quadrant_k1_direct,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_direct/video.mp4
+T04_TEXT,quadrant_k1_head_v1,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_head_v1/video.mp4
+T04_TEXT,quadrant_k1_head_v2,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_head_v2/video.mp4
+T04_TEXT,quadrant_k1_head_v2_random,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_head_v2_random/video.mp4
+T04_TEXT,quadrant_k1_head_v2_shuffled,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_head_v2_shuffled/video.mp4
+T04_TEXT,quadrant_k1_head_v2_wrongtime,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_head_v2_wrongtime/video.mp4
+T04_TEXT,quadrant_k1_oracle,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_oracle/video.mp4
+T04_TEXT,quadrant_k1_random_context,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_random_context/video.mp4
+T04_TEXT,quadrant_k1_shuffled_context,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_shuffled_context/video.mp4
+T04_TEXT,quadrant_k1_spatial_distance,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_spatial_distance/video.mp4
+T04_TEXT,quadrant_k1_spatial_mean,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_spatial_mean/video.mp4
+T04_TEXT,quadrant_k1_temporal_mean,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_temporal_mean/video.mp4
+T04_TEXT,quadrant_k1_temporal_next,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_temporal_next/video.mp4
+T04_TEXT,quadrant_k1_temporal_prev,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_temporal_prev/video.mp4
+T04_TEXT,quadrant_k1_wrong_temporal,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k1_wrong_temporal/video.mp4
+T04_TEXT,quadrant_k2_direct,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_direct/video.mp4
+T04_TEXT,quadrant_k2_head_v1,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_head_v1/video.mp4
+T04_TEXT,quadrant_k2_head_v2,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_head_v2/video.mp4
+T04_TEXT,quadrant_k2_head_v2_random,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_head_v2_random/video.mp4
+T04_TEXT,quadrant_k2_head_v2_shuffled,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_head_v2_shuffled/video.mp4
+T04_TEXT,quadrant_k2_head_v2_wrongtime,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_head_v2_wrongtime/video.mp4
+T04_TEXT,quadrant_k2_oracle,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_oracle/video.mp4
+T04_TEXT,quadrant_k2_random_context,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_random_context/video.mp4
+T04_TEXT,quadrant_k2_residual_distance,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_residual_distance/video.mp4
+T04_TEXT,quadrant_k2_residual_random,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_residual_random/video.mp4
+T04_TEXT,quadrant_k2_residual_shuffled,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_residual_shuffled/video.mp4
+T04_TEXT,quadrant_k2_residual_temporal,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_residual_temporal/video.mp4
+T04_TEXT,quadrant_k2_residual_uniform,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_residual_uniform/video.mp4
+T04_TEXT,quadrant_k2_residual_wrong_temporal,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_residual_wrong_temporal/video.mp4
+T04_TEXT,quadrant_k2_shuffled_context,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_shuffled_context/video.mp4
+T04_TEXT,quadrant_k2_spatial_distance,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_spatial_distance/video.mp4
+T04_TEXT,quadrant_k2_spatial_mean,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_spatial_mean/video.mp4
+T04_TEXT,quadrant_k2_temporal_mean,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_temporal_mean/video.mp4
+T04_TEXT,quadrant_k2_temporal_next,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_temporal_next/video.mp4
+T04_TEXT,quadrant_k2_temporal_prev,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_temporal_prev/video.mp4
+T04_TEXT,quadrant_k2_wrong_temporal,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k2_wrong_temporal/video.mp4
+T04_TEXT,quadrant_k3_direct,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_direct/video.mp4
+T04_TEXT,quadrant_k3_head_v1,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_head_v1/video.mp4
+T04_TEXT,quadrant_k3_head_v2,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_head_v2/video.mp4
+T04_TEXT,quadrant_k3_head_v2_random,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_head_v2_random/video.mp4
+T04_TEXT,quadrant_k3_head_v2_shuffled,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_head_v2_shuffled/video.mp4
+T04_TEXT,quadrant_k3_head_v2_wrongtime,0,243,1344x768,held-out-video predictor / dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_head_v2_wrongtime/video.mp4
+T04_TEXT,quadrant_k3_oracle,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_oracle/video.mp4
+T04_TEXT,quadrant_k3_random_context,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_random_context/video.mp4
+T04_TEXT,quadrant_k3_residual_distance,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_residual_distance/video.mp4
+T04_TEXT,quadrant_k3_residual_random,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_residual_random/video.mp4
+T04_TEXT,quadrant_k3_residual_shuffled,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_residual_shuffled/video.mp4
+T04_TEXT,quadrant_k3_residual_temporal,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_residual_temporal/video.mp4
+T04_TEXT,quadrant_k3_residual_uniform,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_residual_uniform/video.mp4
+T04_TEXT,quadrant_k3_residual_wrong_temporal,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_residual_wrong_temporal/video.mp4
+T04_TEXT,quadrant_k3_shuffled_context,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_shuffled_context/video.mp4
+T04_TEXT,quadrant_k3_spatial_distance,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_spatial_distance/video.mp4
+T04_TEXT,quadrant_k3_spatial_mean,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_spatial_mean/video.mp4
+T04_TEXT,quadrant_k3_temporal_mean,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_temporal_mean/video.mp4
+T04_TEXT,quadrant_k3_temporal_next,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_temporal_next/video.mp4
+T04_TEXT,quadrant_k3_temporal_prev,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_temporal_prev/video.mp4
+T04_TEXT,quadrant_k3_wrong_temporal,0,243,1344x768,dense oracle analysis,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/quadrant_k3_wrong_temporal/video.mp4
+T04_TEXT,replay_30_A_S_direct,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_A_S_direct/video.mp4
+T04_TEXT,replay_30_B_R_direct,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_B_R_direct/video.mp4
+T04_TEXT,replay_30_C_R_oracle,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_C_R_oracle/video.mp4
+T04_TEXT,replay_30_D_R_context,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_D_R_context/video.mp4
+T04_TEXT,replay_30_D_R_residual_distance,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_D_R_residual_distance/video.mp4
+T04_TEXT,replay_30_D_R_residual_random,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_D_R_residual_random/video.mp4
+T04_TEXT,replay_30_D_R_residual_shuffled,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_D_R_residual_shuffled/video.mp4
+T04_TEXT,replay_30_D_R_residual_uniform,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_D_R_residual_uniform/video.mp4
+T04_TEXT,replay_30_D_R_residual_wrong_temporal,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_D_R_residual_wrong_temporal/video.mp4
+T04_TEXT,replay_30_E_three_oracle,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_E_three_oracle/video.mp4
+T04_TEXT,replay_30_H_R_head_v1,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_H_R_head_v1/video.mp4
+T04_TEXT,replay_30_H_R_head_v2,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_H_R_head_v2/video.mp4
+T04_TEXT,replay_30_H_R_head_v2_random,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_H_R_head_v2_random/video.mp4
+T04_TEXT,replay_30_H_R_head_v2_shuffled,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_H_R_head_v2_shuffled/video.mp4
+T04_TEXT,replay_30_H_R_head_v2_wrongtime,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_30_H_R_head_v2_wrongtime/video.mp4
+T04_TEXT,replay_50_A_S_direct,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_A_S_direct/video.mp4
+T04_TEXT,replay_50_B_R_direct,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_B_R_direct/video.mp4
+T04_TEXT,replay_50_C_R_oracle,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_C_R_oracle/video.mp4
+T04_TEXT,replay_50_D_R_context,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_D_R_context/video.mp4
+T04_TEXT,replay_50_D_R_residual_distance,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_D_R_residual_distance/video.mp4
+T04_TEXT,replay_50_D_R_residual_random,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_D_R_residual_random/video.mp4
+T04_TEXT,replay_50_D_R_residual_shuffled,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_D_R_residual_shuffled/video.mp4
+T04_TEXT,replay_50_D_R_residual_uniform,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_D_R_residual_uniform/video.mp4
+T04_TEXT,replay_50_D_R_residual_wrong_temporal,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_D_R_residual_wrong_temporal/video.mp4
+T04_TEXT,replay_50_E_three_oracle,0,243,1344x768,oracle replay,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_E_three_oracle/video.mp4
+T04_TEXT,replay_50_H_R_head_v1,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_H_R_head_v1/video.mp4
+T04_TEXT,replay_50_H_R_head_v2,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_H_R_head_v2/video.mp4
+T04_TEXT,replay_50_H_R_head_v2_random,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_H_R_head_v2_random/video.mp4
+T04_TEXT,replay_50_H_R_head_v2_shuffled,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_H_R_head_v2_shuffled/video.mp4
+T04_TEXT,replay_50_H_R_head_v2_wrongtime,0,243,1344x768,oracle replay with held-out-video predictions,/mnt/afs_1/charles/experiments/contextual_repair_20261201/jobs/T04_TEXT/replay_50_H_R_head_v2_wrongtime/video.mp4

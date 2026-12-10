@@ -1,0 +1,271 @@
+{
+  "created_utc": "2026-12-02 10:18:37.466961+00:00",
+  "seeds": [
+    0,
+    1
+  ],
+  "splits": {
+    "train": [
+      {
+        "id": "T01_P1",
+        "task": "t2av",
+        "categories": [
+          "motion",
+          "music"
+        ],
+        "prompt": "integrated_multimodal_description: [Shot 1] Cinematic, medium wide shot, pushing in slowly. In the cavernous, dimly lit bridge of a starship, sleek metallic consoles with glowing amber displays flank a massive, curved observation window. A female captain, in her late 40s with an athletic build and short silver-streaked black hair, stands in the center midground. She wears a structured, high-collared dark navy military tunic with silver chest insignias. Her back is to the camera, silhouetted against the cool, ambient starlight pouring through the thick glass. She stands perfectly still with her hands clasped tightly behind her back. Outside the window, a massive armada of jagged, dark grey dreadnoughts hovers in tight formation against a deep purple space nebula. The fleet's massive rear thrusters begin to glow with an intense, escalating bright blue light. [Shot 2] At 00:04.500, the camera cuts to a close-up of the captain's face and shakes strongly. The brilliant blue-white light from the fleet's gathering energy reflects vividly in her dark eyes. Suddenly, a blinding white flash floods through the window, completely washing out the background as the fleet jumps to hyperspace. The sheer spatial force violently jolts the bridge, causing the captain from Shot 1 to stagger slightly forward, her shoulders tensing as she visibly braces herself against the physical tremors. As the intense white light fades abruptly, leaving only the dim, empty expanse of the purple nebula reflected on her starkly lit skin, her jaw clenches, and she slowly closes her eyes in the newly emptied space.\noverall_soundscape: A low, resonant hum of the ship's ambient life support systems serves as the baseline, soon drowned out by an audible, escalating, high-pitched electronic whine as the fleet outside charges its hyperdrives. A massive, deafening, bass-heavy boom and sharp crackle erupts during the blinding flash, accompanied by the loud metallic creaking, rattling, and deep thuds of the bridge's bulkheads vibrating under immense physical stress. The intense roaring impact then cuts abruptly back to a hollow, echoing room tone, leaving only the faint, steady hum of the isolated bridge.\nnon_diegetic_music: Cinematic space-opera orchestral score, slow tempo, featuring a solitary, mournful French horn melody over deep, sustained string dissonances that build rapidly in volume and intensity, swelling to a massive orchestral peak before snapping immediately into silence right after the jump.",
+        "num_frames": 243,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {},
+        "source": "previous official P1 prompt, verbatim"
+      },
+      {
+        "id": "I02_FACE",
+        "task": "i2av",
+        "categories": [
+          "face_speech",
+          "texture"
+        ],
+        "prompt": "The adult woman in the reference image looks toward the camera and says, \"Welcome back. It is a beautiful day.\" Preserve her identity, clothing and background. Natural blinking and lip motion, subtle hair movement, locked camera, no cuts. Clear speech with quiet room tone, no music.",
+        "num_frames": 192,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {
+          "image_path": {
+            "path": "assets/inputs/imgs/woman.jpeg",
+            "sha256": "acf0a6de9f7fb5551702fa8065ab423811e2011c36338f49636f84b033715df8"
+          }
+        },
+        "source": "authored for evaluation"
+      },
+      {
+        "id": "F01_CLAP",
+        "task": "fl2av",
+        "categories": [
+          "motion",
+          "environment"
+        ],
+        "prompt": "A realistic locked-off close-up framed from the neck to the waist of a single adult man wearing a plain dark blue short-sleeved T-shirt, standing against a plain warm gray wall in a quiet room. His head stays outside the image; his forearms and both hands remain fully visible. He starts with his hands separated at chest height, then slowly claps his hands several times, visibly bringing his palms together and separating them fully between claps. Each palm contact produces one crisp, dry handclap at the same moment, with quiet gaps between claps. He finishes with his hands separated at chest height, matching the reference pose. Natural soft indoor lighting, steady framing, no camera motion, no cuts, no other people, no speech, no music, and no other prominent sounds.",
+        "num_frames": 124,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {
+          "image_path": {
+            "path": "/mnt/afs_1/charles/experiments/minimax_h3/consistent_20261022/MiniMax_H3_consistent_inputs_20261022/inputs/first_frame.png",
+            "sha256": "58dfd69a6871e90c3dc493cd6d49a4005ce68b7d8fddc24b6b6bf884db0eb63a"
+          },
+          "last_frame_path": {
+            "path": "/mnt/afs_1/charles/experiments/minimax_h3/consistent_20261022/MiniMax_H3_consistent_inputs_20261022/inputs/last_frame.png",
+            "sha256": "58dfd69a6871e90c3dc493cd6d49a4005ce68b7d8fddc24b6b6bf884db0eb63a"
+          }
+        },
+        "source": "fixed previous FL2AV clap references; evaluation seeds are now 0,1,2"
+      },
+      {
+        "id": "I04_BAKERY",
+        "task": "i2av",
+        "categories": [
+          "texture",
+          "multiple_people",
+          "text"
+        ],
+        "prompt": "Continue the bakery scene in the reference image. Staff arrange pastries as the camera gently slides sideways; preserve the room layout, faces, utensils, labels and fine bread texture. Natural shop ambience and quiet conversation, no music, no cuts.",
+        "num_frames": 192,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {
+          "image_path": {
+            "path": "experiments/h3_progressive/eval/inputs/bakery_first.png",
+            "sha256": "532ae5c01081aa82426546733109f4e3a65681ee8608be1111816314dee963ce"
+          }
+        },
+        "source": "authored for evaluation"
+      }
+    ],
+    "calibration": [
+      {
+        "id": "T03_FACE",
+        "task": "t2av",
+        "categories": [
+          "face_speech"
+        ],
+        "prompt": "A locked-off medium close-up of an adult woman in a quiet office. Her face and mouth are clearly visible. She smiles and says, \"Good morning. The meeting starts at nine.\" Natural lip motion, steady identity, realistic skin and hair. Only clear speech and faint room ambience; no music, no cuts.",
+        "num_frames": 243,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {},
+        "source": "authored for evaluation"
+      },
+      {
+        "id": "I01_P5",
+        "task": "i2av",
+        "categories": [
+          "multiple_people",
+          "face_speech",
+          "environment"
+        ],
+        "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] This is a live-action, cinematic shot with a shallow depth of field. The camera holds a perfectly static shot throughout the entire eight-second duration, capturing a cozy family gathering in a traditional Japanese dining room. The scene opens with a large, intricately patterned blue and white ceramic bowl of ramen in the immediate foreground, rendered in crisp, sharp focus. The bowl sits on a smooth, polished long wooden table. Inside the bowl, a rich, oily golden-brown broth surrounds yellow wavy noodles, topped with two thick, round slices of chashu pork featuring visible fat marbling and a distinct spiral meat pattern. A generous mound of freshly chopped, bright green scallions rests in the center, and a crisp, dark green rectangular sheet of nori seaweed is tucked into the right edge. To the left of the bowl, a pair of light brown wooden chopsticks rests horizontally on a small, dark rectangular chopstick rest, near a small cylindrical ceramic teacup with blue painted patterns. On the right side of the table, a spherical paper lantern with a ribbed bamboo frame sits on a black wooden base. In the background, a large family of seven is gathered around the table, initially appearing as a soft, blurred presence. Behind them, traditional Japanese sliding shoji screens with wooden lattice frames are open, revealing a bright outdoor scene with lush green trees. Early in the clip, the thick, white steam rising from the hot ramen broth immediately intensifies, billowing upwards in thick, swirling clouds that dance continuously above the bowl. As the clip progresses into the middle seconds, the camera maintains its static position while the focus begins a deliberate, smooth shift deeper into the room. The foreground ramen bowl, its vibrant ingredients, and the rising steam gradually soften into a hazy, out-of-focus blur. Simultaneously, the family members in the background come into sharp, detailed clarity. The heavy steam continues to rise from the foreground, creating a dynamic, translucent veil between the camera and the family. With the focus now firmly locked on the background, the vibrant family dinner comes alive. The man in the dark navy blue long-sleeved shirt on the left leans forward, his mouth moving animatedly in a silent exchange. The young girl in the crisp white short-sleeved t-shirt beside him smiles brightly, looking toward the center of the table. The woman on the far left, wearing a soft light blue long-sleeved blouse, turns her head slightly, smiling gently. Across the table, the woman in the light grey button-down shirt smiles broadly, her eyes crinkling, as she rests her hands near her plate. The woman in the dark grey top further back uses her wooden chopsticks to pick up a small piece of food from a central ceramic dish filled with bright red pickled vegetables. The woman in the center back in the light grey sweater smiles gently, her hands clasped softly in front of her, observing the interaction. Throughout the remainder of the clip, the family continues their lively physical interaction, their mouths moving in continuous, silent cadences of conversation, while the thick, white steam from the blurred ramen bowl in the foreground never stops rising, adding a comforting atmosphere to the warm gathering.\n\noverall_soundscape: The soundscape begins with a quiet room tone mixed with the faint, airy rustle of the thick steam billowing from the hot ramen bowl in the foreground, accompanied by the subtle, continuous hissing and bubbling of the rich broth. As the visual focus shifts deeper into the room, the physical sounds of the bustling family dinner become dominant in the foreground. The clear, sharp clinking of ceramic bowls and wooden chopsticks touching plates is clearly heard as the family members reach for food. This is followed by the faint, muffled thud of a cup being set down on the smooth wooden table, and the subtle, rhythmic rustle of cotton and wool clothing as the family members lean forward and gesture, perfectly capturing the lively, physical atmosphere of the shared meal.\n\nnon_diegetic_music: A gentle, heartwarming acoustic guitar melody plays softly in the background, accompanied by the subtle, resonant notes of a traditional Japanese koto. The music maintains a slow, comforting tempo that enhances the cozy, nostalgic, and joyful atmosphere of the family gathering.",
+        "num_frames": 192,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {
+          "image_path": {
+            "path": "/mnt/afs_1/charles/experiments/minimax_h3/official_prompts_20261101/sources/ramen_first.png",
+            "sha256": "352e959e08b886406d3766cee25ebe7bbf679e6d53eeffbd1c607b8dc93e2068"
+          }
+        },
+        "source": "previous official P5 prompt and first frame"
+      },
+      {
+        "id": "F02_RAMEN",
+        "task": "fl2av",
+        "categories": [
+          "multiple_people",
+          "face_speech"
+        ],
+        "prompt": "A continuous shot of the family having ramen dinner shown in the reference frames. Preserve each person, table layout and bowl. Natural eating gestures and quiet conversation with clinking dishes. Move smoothly from the first image to the last, no cuts, no music.",
+        "num_frames": 124,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {
+          "image_path": {
+            "path": "experiments/h3_progressive/eval/inputs/ramen_first.png",
+            "sha256": "7ec1aa0fdb9998fae6d87e445c0dea177843862af54be2929f8ab8c1750943ee"
+          },
+          "last_frame_path": {
+            "path": "experiments/h3_progressive/eval/inputs/ramen_last.png",
+            "sha256": "7bc6068400a5af9f4c2e4d6462285986940ef3c83f8bb8b6288cc77967a11a90"
+          }
+        },
+        "source": "reference endpoints extracted from previous P5 HHHH, not a real-video dataset"
+      },
+      {
+        "id": "F03_BAKERY",
+        "task": "fl2av",
+        "categories": [
+          "texture",
+          "multiple_people",
+          "text"
+        ],
+        "prompt": "A continuous shot inside the bakery shown in the reference frames. Preserve staff identity, bread texture, signs and room geometry. Staff arrange bread and continue their work, with faint conversation and ceramic clinks. Smoothly connect both reference frames, no cuts or music.",
+        "num_frames": 124,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {
+          "image_path": {
+            "path": "experiments/h3_progressive/eval/inputs/bakery_first.png",
+            "sha256": "532ae5c01081aa82426546733109f4e3a65681ee8608be1111816314dee963ce"
+          },
+          "last_frame_path": {
+            "path": "experiments/h3_progressive/eval/inputs/bakery_last.png",
+            "sha256": "b72d9499da97da9d6098d64995b4b81839cecee17f18d3994e2ba1590e2d535f"
+          }
+        },
+        "source": "reference endpoints extracted from previous P2 HHHH"
+      }
+    ],
+    "test": [
+      {
+        "id": "T04_TEXT",
+        "task": "t2av",
+        "categories": [
+          "text",
+          "environment"
+        ],
+        "prompt": "A steady nighttime street shot of a small cafe with a glowing sign that reads \"MOON CAFE\". Rain beads on the window, reflections shimmer on the pavement and a small hanging sign moves gently in the wind. Keep the letters readable. Rain and light street ambience, no speech or music.",
+        "num_frames": 243,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {},
+        "source": "authored for evaluation"
+      },
+      {
+        "id": "I03_ANIMAL",
+        "task": "i2av",
+        "categories": [
+          "texture",
+          "motion"
+        ],
+        "prompt": "The snake in the reference image slowly moves its head and body while its scales remain crisp and its anatomy consistent. Keep the same setting and a steady camera. Soft rustling and natural environmental sound, no people, no speech, no music.",
+        "num_frames": 192,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {
+          "image_path": {
+            "path": "assets/inputs/imgs/snake.png",
+            "sha256": "60ae5e275f64de6ca99c5e63eaea6812fe09a6d7e7a233e483e700122ad08124"
+          }
+        },
+        "source": "authored for evaluation"
+      },
+      {
+        "id": "I05_SHIP",
+        "task": "i2av",
+        "categories": [
+          "motion",
+          "music"
+        ],
+        "prompt": "Continue the starship scene in the reference image. Ships move smoothly through space as the camera tracks them, preserving the designs, stars and lighting. Detailed hull texture. Deep engine rumble and a cinematic musical bed, no speech, no cuts.",
+        "num_frames": 192,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {
+          "image_path": {
+            "path": "experiments/h3_progressive/eval/inputs/ship_first.png",
+            "sha256": "158db3f42296d8d970f3ccd4829c4393618dd74ffd440c3c7be7cc5a32bde4e4"
+          }
+        },
+        "source": "authored for evaluation"
+      },
+      {
+        "id": "F04_SHIP",
+        "task": "fl2av",
+        "categories": [
+          "motion",
+          "music"
+        ],
+        "prompt": "Continue the fleet movement from the first reference frame to the last. Preserve ship geometry and lighting, smooth camera and ship motion through a starfield, no cuts. Engine rumble and a low cinematic musical score, no dialogue.",
+        "num_frames": 124,
+        "size": [
+          768,
+          1344
+        ],
+        "inputs": {
+          "image_path": {
+            "path": "experiments/h3_progressive/eval/inputs/ship_first.png",
+            "sha256": "158db3f42296d8d970f3ccd4829c4393618dd74ffd440c3c7be7cc5a32bde4e4"
+          },
+          "last_frame_path": {
+            "path": "experiments/h3_progressive/eval/inputs/ship_last.png",
+            "sha256": "48fcab6980773ba40066a00ebaef31f2df61363b7c7cffebf49b8db791afaae3"
+          }
+        },
+        "source": "reference endpoints extracted from previous P1 HHHH"
+      }
+    ]
+  },
+  "test_policy": "T04 prior labels not used to choose candidates; beta0/causality only. test metrics after frozen_parameters.json. Images ship/snake absent train/cal; bakery train/cal references overlap disclosed."
+}

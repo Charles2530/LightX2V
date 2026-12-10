@@ -1,0 +1,40 @@
+{
+  "original_files_unchanged": 75,
+  "original_branches_complete": 72,
+  "repository_original_dirty_diff_unchanged": true,
+  "normal_dense_trajectories": 24,
+  "causal_feature_checks": [
+    {
+      "k": 1,
+      "future_draft_perturbation_invariant": true
+    },
+    {
+      "k": 2,
+      "future_draft_perturbation_invariant": true
+    },
+    {
+      "k": 3,
+      "future_draft_perturbation_invariant": true
+    }
+  ],
+  "measured_main_requests": 168,
+  "main_repeats": 3,
+  "warmed_all_methods": true,
+  "dense_endpoints_exact": true,
+  "frozen_parameters_unchanged": true,
+  "implementation_hashes_unchanged": true,
+  "unique_media_full_decode_passed": 382,
+  "media_paths": 480,
+  "test_prompts": [
+    "T04_TEXT",
+    "I03_ANIMAL",
+    "I05_SHIP",
+    "F04_SHIP"
+  ],
+  "limitations": [
+    "Test has no talking face/clapping: mouth/hand are mechanism observations, not held-out generalization",
+    "B4 source matching positional only, not strictly texture matched",
+    "nonzero guidance correction PV differs from native FP8 PV; same sparse mask/QK; beta0 exact",
+    "main repeat SD and seed variation reported separately; two seeds cannot establish population noninferiority"
+  ]
+}

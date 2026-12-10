@@ -1,0 +1,12 @@
+{
+  "n_full_pairs": 48,
+  "n_control_subset_pairs": 7,
+  "HH_four_means_ge_minus_one_sigma": false,
+  "HH_not_flagged_static_blur": false,
+  "low_signal_no_positive_full_confirmed": false,
+  "route_closure_automatic": false,
+  "human_gsb_received": false,
+  "training_started": false,
+  "training_allowed": false,
+  "decision": "All automatic route-closure conditions not met; mixed evidence, user decision required. Do not declare HH quality-equivalent or train D1/D2 without actual gate reason and feasibility."
+}

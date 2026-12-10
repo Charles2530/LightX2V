@@ -1,0 +1,9 @@
+{
+  "cpu": 73.46391296386719,
+  "cuda": 73.4649658203125,
+  "original_cpu": 73.46391296386719,
+  "absolute_difference": 0.0010528564453125,
+  "original_vs_cuda": 0.0010528564453125,
+  "input": "same I02 frame96 at293x512",
+  "tolerance": 0.002
+}

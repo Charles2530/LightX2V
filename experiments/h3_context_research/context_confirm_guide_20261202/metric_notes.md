@@ -1,0 +1,21 @@
+# 指标与统计口径
+
+- normal dense4step final 是同seed主要保真参考；续采分支均值不作主质量上界。
+- `*_error` 是每token96维均方误差除以可见草稿的token范数中位数平方/96。四个候选同一决策组共享尺度。改变引导后的误差比较也使用固定基线尺度。
+- `verified_fraction_full` 是阈值接受，尚未按1024分桶；`first_committed_fraction` 是真实打包后提交；`first_safe_fraction` 是这些真实提交中离线评价达标的部分。95%是校准目标，并非测试已保证。
+- `net_fraction_full` =（新达标−被损害）/全部目标token，不是只报改善位置。
+- `background_excluding_keyframe_times` 排除首个目标latent帧，FL2AV再排除最后一个；条件前缀本来就不计入目标token。
+- `background_static/displaced/occluded_proxy` 根据对应位移、反向cycle和结构误差分组，是代理分组，非语义真值。固定背景ROI未进行语义分割，所有结论限定该ROI。
+- `background_textured` 原覆盖文件使用参考latent坐标方差代理；另以`texture_coverage.csv`中真实参考像素Laplacian上半分层为准，二者不可混称。
+- 逐prompt请求均值来自每seed3次正式重复，先每方案预热再交错；补充point0/2只有1次，不能用于可靠的速度显著性。主表总体平均按4prompt×2seed等权，±为每输入重复SD的均值；不同帧数不能直接池化速度SD。
+- row预算报告target independent forward和support recomputation分开；省下token×步数不等于相同百分比的DiT或端到端加速。
+- DINO/CLIP/RAFT/FFT/LUFS沿用现有工具。MUSIQ为现有SPAQ权重，16帧。局部MUSIQ是参考指标，裁图中嘴/手过小、低纹理可能得到很低绝对分；不作单独结论。
+- Δσ用本轮每prompt两seed的dense样本标准差，样本少且易接近0。正文优先同时列原始Δ和Laplacian比例；不冒充既有48prompt×3seed非劣评测。
+- 同一视频token/帧bootstrap只衡量视频内波动，不代表跨prompt泛化；跨prompt结果逐一呈现。
+- B1/B2/B3配对总增强量相同、S/U相同，mask未增加边；B4只匹配位置，纹理未严格配平。非零算子PV差分精度区别见PROTOCOL.md。
+- B1中原freeze来源置信度使用`1/(1+raw stability/tau)`，属于在线可见可靠性启发式，不是校准概率。第一步来源使用候选误差预测的指数映射。B2/B3相同来源总增强量控制不变。
+- 本轮保持原max_ratio=.6。若原策略在第2步已达到上限，在线机制即使改善U也不能再突破该cap；配对误差/gain-harm仍有效，但新增行数结论同时受该预算约束。额外验证器校准已无有效接受，不能把cap下的零提交单独解释为所有引导方式不可能有效。
+- 校准T03 seed1在第2步没有已确认来源。其B1–B4按实际实现均为空来源no-op，汇总时补入零效应，不能只汇总有来源的seed。原冻结参数中的7个非空校准样例记录保持不变；额外验证器校准使用全部8个状态。
+- 少量第一步提交的support格点数也按原实现分桶。例如I05 seed0提交112行，但第2步context_rows仍为0；第3步active反增1024行。以真实curve为准，不能将每个已提交token都当作后续已读的可信来源。
+- B1/B2/B3保持全体保留来源的bias总和相同；每个query受原SLA子集可见性限制，未额外强制逐query bias和相同。此限制与原sparse连接共同解释置信度归因。
+- 参考像素Laplacian纹理覆盖最终也排除目标首帧、FL2AV尾帧时刻，名称`reference_pixel_textured_background_nonanchor`。这只改变评价分组，不改变任何接受集合。

@@ -1,0 +1,11 @@
+review_id,pair_id,label,role,source,id,seed
+c5ad9cbb4381130d,9d5fcd0af42a,A,reference,HH,T04_TEXT,0
+c5ad9cbb4381130d,9d5fcd0af42a,B,candidate,HH,T04_TEXT,0
+c5ad9cbb4381130d,4f8174879a3b,A,reference,HH,F05_STATIC_FACE,0
+c5ad9cbb4381130d,4f8174879a3b,B,candidate,HH,F05_STATIC_FACE,0
+c5ad9cbb4381130d,e25eca09300b,A,candidate,HHHH,F01_CLAP,0
+c5ad9cbb4381130d,e25eca09300b,B,reference,HHHH,F01_CLAP,0
+c5ad9cbb4381130d,80d6d0c768bd,A,reference,HH,F01_CLAP,2
+c5ad9cbb4381130d,80d6d0c768bd,B,candidate,HH,F01_CLAP,2
+c5ad9cbb4381130d,b7a68d58d643,A,reference,HH,F01_CLAP,0
+c5ad9cbb4381130d,b7a68d58d643,B,candidate,HH,F01_CLAP,0

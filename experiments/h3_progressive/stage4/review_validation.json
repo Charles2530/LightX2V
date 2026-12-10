@@ -1,0 +1,20 @@
+[
+  {
+    "review": "priority_01",
+    "n_pairs": 48,
+    "anonymous_relative_media_paths": true,
+    "no_config_prompt_identity_in_html": true,
+    "javascript_syntax_pass": true,
+    "manual_browser_visual_check": false,
+    "human_scores": 0
+  },
+  {
+    "review": "priority_02",
+    "n_pairs": 48,
+    "anonymous_relative_media_paths": true,
+    "no_config_prompt_identity_in_html": true,
+    "javascript_syntax_pass": true,
+    "manual_browser_visual_check": false,
+    "human_scores": 0
+  }
+]

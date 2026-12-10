@@ -1,0 +1,69 @@
+{
+  "HHHH": {
+    "infer_steps": 4
+  },
+  "HHH": {
+    "infer_steps": 3
+  },
+  "HH": {
+    "infer_steps": 2
+  },
+  "LLHH050": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ]
+  },
+  "LLHH050FRESH": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_lowres_noise": "fresh"
+  },
+  "LLLH050": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      3
+    ]
+  },
+  "L0375L050HH": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.375
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_intermediate_rate": 0.5
+  },
+  "LLHH0375": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.375
+    ],
+    "changing_resolution_steps": [
+      2
+    ]
+  },
+  "LLHH050_BUMP010": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_sigma_bump": 0.1,
+    "cr_extended_adaln_cache": true
+  }
+}

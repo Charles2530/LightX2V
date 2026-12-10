@@ -1,0 +1,100 @@
+{
+  "groups": [
+    {
+      "rate": 0.25,
+      "tokens": 5667,
+      "hw": [
+        12,
+        20
+      ],
+      "event_mean_ms": 489.09623463948566,
+      "event_median_ms": 485.67755126953125,
+      "per_request_step_mean_ms": [
+        486.7106628417969,
+        496.8197937011719,
+        483.7582473754883
+      ],
+      "resources_pass": true,
+      "n_requests": 3,
+      "n_prompt_seed_pairs": 1
+    },
+    {
+      "rate": 0.375,
+      "tokens": 11715,
+      "hw": [
+        18,
+        32
+      ],
+      "event_mean_ms": 1030.6765441894531,
+      "event_median_ms": 1031.1254272460938,
+      "per_request_step_mean_ms": [
+        1031.5834350585938,
+        1031.5135192871094,
+        1028.9326782226562
+      ],
+      "resources_pass": true,
+      "n_requests": 3,
+      "n_prompt_seed_pairs": 1
+    },
+    {
+      "rate": 0.5,
+      "tokens": 19491,
+      "hw": [
+        24,
+        42
+      ],
+      "event_mean_ms": 1760.0550130208333,
+      "event_median_ms": 1759.8671875,
+      "per_request_step_mean_ms": [
+        1762.7653198242188,
+        1759.4880981445312,
+        1757.91162109375
+      ],
+      "resources_pass": true,
+      "n_requests": 3,
+      "n_prompt_seed_pairs": 1
+    },
+    {
+      "rate": 0.75,
+      "tokens": 42819,
+      "hw": [
+        36,
+        64
+      ],
+      "event_mean_ms": 4054.0453491210938,
+      "event_median_ms": 4058.03466796875,
+      "per_request_step_mean_ms": [
+        4037.9472045898438,
+        4058.7608642578125,
+        4065.427978515625
+      ],
+      "resources_pass": true,
+      "n_requests": 3,
+      "n_prompt_seed_pairs": 1
+    },
+    {
+      "rate": 1.0,
+      "tokens": 73923,
+      "hw": [
+        48,
+        84
+      ],
+      "event_mean_ms": 7503.78662109375,
+      "event_median_ms": 7515.65380859375,
+      "per_request_step_mean_ms": [
+        7466.8289794921875,
+        7515.491455078125,
+        7529.0394287109375
+      ],
+      "resources_pass": true,
+      "n_requests": 3,
+      "n_prompt_seed_pairs": 1
+    }
+  ],
+  "linear_fit": {
+    "fixed_cost_a_ms": -191.2518124862417,
+    "token_coefficient_b_ms": 0.10281495182433897,
+    "r2": 0.9986024777719135,
+    "note": "Empirical completion latency fit, not physical transfer time."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "comparisons": [
+    {
+      "comparison": "LLHH050_BUMP010_vs_HHH",
+      "counts": {
+        "A": 48,
+        "B": 48,
+        "side_by_side_silent": 48
+      },
+      "gsb_rows": 48,
+      "orientation_key_separate": true,
+      "representative_independent_av_and_silent_pair_streams_verified": true
+    },
+    {
+      "comparison": "LLHH050_BUMP010_vs_HHHH",
+      "counts": {
+        "A": 48,
+        "B": 48,
+        "side_by_side_silent": 48
+      },
+      "gsb_rows": 48,
+      "orientation_key_separate": true,
+      "representative_independent_av_and_silent_pair_streams_verified": true
+    },
+    {
+      "comparison": "LLHH050_vs_HHH",
+      "counts": {
+        "A": 48,
+        "B": 48,
+        "side_by_side_silent": 48
+      },
+      "gsb_rows": 48,
+      "orientation_key_separate": true,
+      "representative_independent_av_and_silent_pair_streams_verified": true
+    },
+    {
+      "comparison": "LLHH050_vs_HHHH",
+      "counts": {
+        "A": 48,
+        "B": 48,
+        "side_by_side_silent": 48
+      },
+      "gsb_rows": 48,
+      "orientation_key_separate": true,
+      "representative_independent_av_and_silent_pair_streams_verified": true
+    },
+    {
+      "comparison": "LLLH050_vs_HH",
+      "counts": {
+        "A": 48,
+        "B": 48,
+        "side_by_side_silent": 48
+      },
+      "gsb_rows": 48,
+      "orientation_key_separate": true,
+      "representative_independent_av_and_silent_pair_streams_verified": true
+    },
+    {
+      "comparison": "LLLH050_vs_HHHH",
+      "counts": {
+        "A": 48,
+        "B": 48,
+        "side_by_side_silent": 48
+      },
+      "gsb_rows": 48,
+      "orientation_key_separate": true,
+      "representative_independent_av_and_silent_pair_streams_verified": true
+    }
+  ],
+  "total_pairs": 288,
+  "review_human_completed": false
+}

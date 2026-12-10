@@ -1,0 +1,81 @@
+[
+  {
+    "id": "T04_TEXT",
+    "task": "t2av",
+    "categories": [
+      "text",
+      "environment"
+    ],
+    "prompt": "A steady nighttime street shot of a small cafe with a glowing sign that reads \"MOON CAFE\". Rain beads on the window, reflections shimmer on the pavement and a small hanging sign moves gently in the wind. Keep the letters readable. Rain and light street ambience, no speech or music.",
+    "num_frames": 243,
+    "size": [
+      768,
+      1344
+    ],
+    "inputs": {},
+    "source": "authored for evaluation",
+    "archived_inputs": {}
+  },
+  {
+    "id": "I02_FACE",
+    "task": "i2av",
+    "categories": [
+      "face_speech",
+      "texture"
+    ],
+    "prompt": "The adult woman in the reference image looks toward the camera and says, \"Welcome back. It is a beautiful day.\" Preserve her identity, clothing and background. Natural blinking and lip motion, subtle hair movement, locked camera, no cuts. Clear speech with quiet room tone, no music.",
+    "num_frames": 192,
+    "size": [
+      768,
+      1344
+    ],
+    "inputs": {
+      "image_path": {
+        "path": "assets/inputs/imgs/woman.jpeg",
+        "sha256": "acf0a6de9f7fb5551702fa8065ab423811e2011c36338f49636f84b033715df8"
+      }
+    },
+    "source": "authored for evaluation",
+    "archived_inputs": {
+      "image_path": {
+        "path": "inputs/I02_FACE/woman.jpeg",
+        "sha256": "acf0a6de9f7fb5551702fa8065ab423811e2011c36338f49636f84b033715df8"
+      }
+    }
+  },
+  {
+    "id": "F01_CLAP",
+    "task": "fl2av",
+    "categories": [
+      "motion",
+      "environment"
+    ],
+    "prompt": "A realistic locked-off close-up framed from the neck to the waist of a single adult man wearing a plain dark blue short-sleeved T-shirt, standing against a plain warm gray wall in a quiet room. His head stays outside the image; his forearms and both hands remain fully visible. He starts with his hands separated at chest height, then slowly claps his hands several times, visibly bringing his palms together and separating them fully between claps. Each palm contact produces one crisp, dry handclap at the same moment, with quiet gaps between claps. He finishes with his hands separated at chest height, matching the reference pose. Natural soft indoor lighting, steady framing, no camera motion, no cuts, no other people, no speech, no music, and no other prominent sounds.",
+    "num_frames": 124,
+    "size": [
+      768,
+      1344
+    ],
+    "inputs": {
+      "image_path": {
+        "path": "/mnt/afs_1/charles/experiments/minimax_h3/consistent_20261022/MiniMax_H3_consistent_inputs_20261022/inputs/first_frame.png",
+        "sha256": "58dfd69a6871e90c3dc493cd6d49a4005ce68b7d8fddc24b6b6bf884db0eb63a"
+      },
+      "last_frame_path": {
+        "path": "/mnt/afs_1/charles/experiments/minimax_h3/consistent_20261022/MiniMax_H3_consistent_inputs_20261022/inputs/last_frame.png",
+        "sha256": "58dfd69a6871e90c3dc493cd6d49a4005ce68b7d8fddc24b6b6bf884db0eb63a"
+      }
+    },
+    "source": "fixed previous FL2AV clap references; evaluation seeds are now 0,1,2",
+    "archived_inputs": {
+      "image_path": {
+        "path": "inputs/F01_CLAP/first_frame.png",
+        "sha256": "58dfd69a6871e90c3dc493cd6d49a4005ce68b7d8fddc24b6b6bf884db0eb63a"
+      },
+      "last_frame_path": {
+        "path": "inputs/F01_CLAP/last_frame.png",
+        "sha256": "58dfd69a6871e90c3dc493cd6d49a4005ce68b7d8fddc24b6b6bf884db0eb63a"
+      }
+    }
+  }
+]

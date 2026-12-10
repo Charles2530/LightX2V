@@ -1,0 +1,191 @@
+[
+  {
+    "scene": "T04_TEXT",
+    "method": "dense",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/dense/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/jobs/T04_TEXT/dense/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "T04_TEXT",
+    "method": "freeze",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/freeze/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/jobs/T04_TEXT/freeze/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "T04_TEXT",
+    "method": "B",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/B/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/jobs/T04_TEXT/B/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "T04_TEXT",
+    "method": "C",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/C/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/jobs/T04_TEXT/C/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "T04_TEXT",
+    "method": "A_matched",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/A_matched/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/jobs/T04_TEXT/A_matched/video.mp4",
+    "class": "controlled real inference"
+  },
+  {
+    "scene": "T04_TEXT",
+    "method": "B_matched",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/B_matched/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/jobs/T04_TEXT/B_matched/video.mp4",
+    "class": "controlled real inference"
+  },
+  {
+    "scene": "T04_TEXT",
+    "method": "C_matched",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/T04_TEXT/C_matched/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/jobs/T04_TEXT/C_matched/video.mp4",
+    "class": "controlled real inference"
+  },
+  {
+    "scene": "I02_FACE",
+    "method": "dense",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/dense/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/I02_FACE/dense/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "I02_FACE",
+    "method": "freeze",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/freeze/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/I02_FACE/freeze/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "I02_FACE",
+    "method": "B",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/B/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/I02_FACE/B/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "I02_FACE",
+    "method": "C",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/C/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/I02_FACE/C/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "I02_FACE",
+    "method": "A_matched",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/A_matched/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/I02_FACE/A_matched/video.mp4",
+    "class": "controlled real inference"
+  },
+  {
+    "scene": "I02_FACE",
+    "method": "B_matched",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/B_matched/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/I02_FACE/B_matched/video.mp4",
+    "class": "controlled real inference"
+  },
+  {
+    "scene": "I02_FACE",
+    "method": "C_matched",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/I02_FACE/C_matched/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/I02_FACE/C_matched/video.mp4",
+    "class": "controlled real inference"
+  },
+  {
+    "scene": "F01_CLAP",
+    "method": "dense",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/dense/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/F01_CLAP/dense/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "F01_CLAP",
+    "method": "freeze",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/freeze/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/F01_CLAP/freeze/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "F01_CLAP",
+    "method": "B",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/B/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/F01_CLAP/B/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "F01_CLAP",
+    "method": "C",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/C/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/F01_CLAP/C/video.mp4",
+    "class": "real inference"
+  },
+  {
+    "scene": "F01_CLAP",
+    "method": "A_matched",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/A_matched/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/F01_CLAP/A_matched/video.mp4",
+    "class": "controlled real inference"
+  },
+  {
+    "scene": "F01_CLAP",
+    "method": "B_matched",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/B_matched/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/F01_CLAP/B_matched/video.mp4",
+    "class": "controlled real inference"
+  },
+  {
+    "scene": "F01_CLAP",
+    "method": "C_matched",
+    "seed": 0,
+    "gpus": 1,
+    "video": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/jobs/F01_CLAP/C_matched/video.mp4",
+    "physical_path": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/causal_v2/aligned_reference/jobs/F01_CLAP/C_matched/video.mp4",
+    "class": "controlled real inference"
+  }
+]

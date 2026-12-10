@@ -1,0 +1,10 @@
+scene,k,adjacent_pairs,accepted_phase_matches,failed_or_unreliable_matches,acceptance_fraction,fallback
+T04_TEXT,1,142,142,0,1.0,uncompensated same-position temporal mean
+T04_TEXT,2,142,142,0,1.0,uncompensated same-position temporal mean
+T04_TEXT,3,142,142,0,1.0,uncompensated same-position temporal mean
+I02_FACE,1,112,112,0,1.0,uncompensated same-position temporal mean
+I02_FACE,2,112,112,0,1.0,uncompensated same-position temporal mean
+I02_FACE,3,112,112,0,1.0,uncompensated same-position temporal mean
+F01_CLAP,1,72,72,0,1.0,uncompensated same-position temporal mean
+F01_CLAP,2,72,72,0,1.0,uncompensated same-position temporal mean
+F01_CLAP,3,72,72,0,1.0,uncompensated same-position temporal mean

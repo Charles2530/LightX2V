@@ -1,0 +1,290 @@
+{
+  "policy_checks": [
+    {
+      "scene": "T04_TEXT",
+      "budget": 30,
+      "curve": [
+        0.0,
+        0.15343914926052094,
+        0.2945326268672943,
+        0.2945326268672943
+      ],
+      "commits_immutable": true,
+      "A_D_first_selection_equal": true,
+      "B_C_first_probe_means_equal": true,
+      "online_risk_identity_max_error": 2.2351741790771484e-08
+    },
+    {
+      "scene": "T04_TEXT",
+      "budget": 50,
+      "curve": [
+        0.0,
+        0.28042328357696533,
+        0.4920634627342224,
+        0.4920634627342224
+      ],
+      "commits_immutable": true,
+      "A_D_first_selection_equal": true,
+      "B_C_first_probe_means_equal": true,
+      "online_risk_identity_max_error": 2.2351741790771484e-08
+    },
+    {
+      "scene": "I02_FACE",
+      "budget": 30,
+      "curve": [
+        0.0,
+        0.16235032677650452,
+        0.2871066629886627,
+        0.2871066629886627
+      ],
+      "commits_immutable": true,
+      "A_D_first_selection_equal": true,
+      "B_C_first_probe_means_equal": true,
+      "online_risk_identity_max_error": 2.7939677238464355e-09
+    },
+    {
+      "scene": "I02_FACE",
+      "budget": 50,
+      "curve": [
+        0.0,
+        0.2871066629886627,
+        0.4831523597240448,
+        0.4831523597240448
+      ],
+      "commits_immutable": true,
+      "A_D_first_selection_equal": true,
+      "B_C_first_probe_means_equal": true,
+      "online_risk_identity_max_error": 3.725290298461914e-09
+    },
+    {
+      "scene": "F01_CLAP",
+      "budget": 30,
+      "curve": [
+        0.0,
+        0.14886315166950226,
+        0.28614330291748047,
+        0.28614330291748047
+      ],
+      "commits_immutable": true,
+      "A_D_first_selection_equal": true,
+      "B_C_first_probe_means_equal": true,
+      "online_risk_identity_max_error": 5.587935447692871e-09
+    },
+    {
+      "scene": "F01_CLAP",
+      "budget": 50,
+      "curve": [
+        0.0,
+        0.28614330291748047,
+        0.47833549976348877,
+        0.47833549976348877
+      ],
+      "commits_immutable": true,
+      "A_D_first_selection_equal": true,
+      "B_C_first_probe_means_equal": true,
+      "online_risk_identity_max_error": 7.450580596923828e-09
+    }
+  ],
+  "tracked_source_changes": [],
+  "media": [
+    {
+      "path": "online/F01_CLAP/A_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/A_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/B_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/B_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/C_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/C_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/D_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/D_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/dense_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/dense_seed1/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/F01_CLAP/dense_seed2/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/A_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/A_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/B_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/B_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/C_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/C_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/D_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/D_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/dense_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/dense_seed1/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/I02_FACE/dense_seed2/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/A_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/A_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/B_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/B_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/C_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/C_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/D_30_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/D_50_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/dense_seed0/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/dense_seed1/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "online/T04_TEXT/dense_seed2/video.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "assets/F01_CLAP_30_local_video_grid.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "assets/F01_CLAP_50_local_video_grid.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "assets/I02_FACE_30_local_video_grid.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "assets/I02_FACE_50_local_video_grid.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "assets/T04_TEXT_30_local_video_grid.mp4",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "path": "assets/T04_TEXT_50_local_video_grid.mp4",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "media_count": 39,
+  "quality_count": 33,
+  "sync_count": 11,
+  "passed": true
+}

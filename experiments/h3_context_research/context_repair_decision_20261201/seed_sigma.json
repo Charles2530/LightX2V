@@ -1,0 +1,20 @@
+{
+  "T04_TEXT": {
+    "musiq_full": 4.873303450354189,
+    "musiq_local": 6.9880960859551955,
+    "laplacian_full": 0.0001292731889561214,
+    "laplacian_local": 0.0003895700432126922
+  },
+  "I02_FACE": {
+    "musiq_full": 0.353856262469182,
+    "musiq_local": 0.6193459503443653,
+    "laplacian_full": 1.531403226108052e-05,
+    "laplacian_local": 0.00011645111641098758
+  },
+  "F01_CLAP": {
+    "musiq_full": 0.3756040425071223,
+    "musiq_local": 1.5849812832543764,
+    "laplacian_full": 1.1737613604767846e-05,
+    "laplacian_local": 4.441452838836459e-05
+  }
+}

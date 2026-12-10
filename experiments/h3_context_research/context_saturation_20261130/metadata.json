@@ -1,0 +1,10 @@
+{
+  "head": "71b4e9dc03ac842ab6fa0743abb0410f7506a439",
+  "branch": "spec-h3",
+  "seed": 0,
+  "N": 8,
+  "insert_after": "doxcnZglOw6aHy6Xzckm7JPNWRe",
+  "definition": "trace covariance across branch-final latent vectors / median dense-final token L2 norm squared; unbiased N-1 variance",
+  "stochastic_gate": "check complete videos before collecting labels; fallback to one-transition renoise if clearly degraded",
+  "correlation_gate": "stop if r>.95 and no structured disagreements"
+}

@@ -1,0 +1,132 @@
+{
+  "HLLH050_B000": {
+    "infer_steps": 4,
+    "cr_stage5_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cr_grid_rates": [
+      1,
+      0.5,
+      0.5,
+      1
+    ],
+    "cr_hlh_bump": 0
+  },
+  "HLLH050_B005": {
+    "infer_steps": 4,
+    "cr_stage5_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cr_grid_rates": [
+      1,
+      0.5,
+      0.5,
+      1
+    ],
+    "cr_hlh_bump": 0.05
+  },
+  "HLLH050_B010": {
+    "infer_steps": 4,
+    "cr_stage5_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cr_grid_rates": [
+      1,
+      0.5,
+      0.5,
+      1
+    ],
+    "cr_hlh_bump": 0.1
+  },
+  "HMLH_B000": {
+    "infer_steps": 4,
+    "cr_stage5_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cr_grid_rates": [
+      1,
+      0.75,
+      0.5,
+      1
+    ],
+    "cr_hlh_bump": 0
+  },
+  "HMMH075_B000": {
+    "infer_steps": 4,
+    "cr_stage5_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cr_grid_rates": [
+      1,
+      0.75,
+      0.75,
+      1
+    ],
+    "cr_hlh_bump": 0
+  },
+  "HLH050_B000": {
+    "infer_steps": 3,
+    "cr_stage5_indices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "cr_grid_rates": [
+      1,
+      0.5,
+      1
+    ],
+    "cr_hlh_bump": 0
+  },
+  "HLH050_B005": {
+    "infer_steps": 3,
+    "cr_stage5_indices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "cr_grid_rates": [
+      1,
+      0.5,
+      1
+    ],
+    "cr_hlh_bump": 0.05
+  },
+  "HLH050_B010": {
+    "infer_steps": 3,
+    "cr_stage5_indices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "cr_grid_rates": [
+      1,
+      0.5,
+      1
+    ],
+    "cr_hlh_bump": 0.1
+  }
+}

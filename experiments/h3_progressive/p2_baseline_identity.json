@@ -1,0 +1,16 @@
+{
+  "video": {
+    "decoded_hashes": [
+      "SHA256=cbe4f1effaa5a12cdf8a8d47e5cba136a091de1ddfb88639dafbd95aaf282080",
+      "SHA256=cbe4f1effaa5a12cdf8a8d47e5cba136a091de1ddfb88639dafbd95aaf282080"
+    ],
+    "equal": true
+  },
+  "audio": {
+    "decoded_hashes": [
+      "SHA256=53e8fae566c237fc7f34e59152989c54cfd01785324c9adf0fc78876c23ac673",
+      "SHA256=53e8fae566c237fc7f34e59152989c54cfd01785324c9adf0fc78876c23ac673"
+    ],
+    "equal": true
+  }
+}

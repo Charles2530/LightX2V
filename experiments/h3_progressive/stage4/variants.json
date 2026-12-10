@@ -1,0 +1,129 @@
+{
+  "HH": {
+    "infer_steps": 2
+  },
+  "BUMP_MATCH": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_stage4_control": true,
+    "cr_extended_adaln_cache": true,
+    "cr_lift_sigma": 0.9463684558868408
+  },
+  "CTRL_SUFFIX": {
+    "infer_steps": 4,
+    "cr_stage4_control": true,
+    "cr_suffix_only": true,
+    "cr_extended_adaln_cache": true
+  },
+  "CTRL_ZERO": {
+    "infer_steps": 4,
+    "cr_stage4_control": true,
+    "cr_suffix_only": true,
+    "cr_suffix_scaled_noise": true,
+    "cr_extended_adaln_cache": true
+  },
+  "SIGNAL_ZERO": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_stage4_control": true,
+    "cr_extended_adaln_cache": true,
+    "cr_lift_sigma": 0.9463684558868408,
+    "cr_signal_zero": true
+  },
+  "SIGMA900": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_stage4_control": true,
+    "cr_extended_adaln_cache": true,
+    "cr_lift_sigma": 0.9
+  },
+  "SIGMA930": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_stage4_control": true,
+    "cr_extended_adaln_cache": true,
+    "cr_lift_sigma": 0.93
+  },
+  "SIGMA946": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_stage4_control": true,
+    "cr_extended_adaln_cache": true,
+    "cr_lift_sigma": 0.946
+  },
+  "SIGMA970": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_stage4_control": true,
+    "cr_extended_adaln_cache": true,
+    "cr_lift_sigma": 0.97
+  },
+  "SIGMA990": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_stage4_control": true,
+    "cr_extended_adaln_cache": true,
+    "cr_lift_sigma": 0.99
+  },
+  "MOTION_ONLY2": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_stage4_control": true,
+    "cr_extended_adaln_cache": true,
+    "cr_signal_lowpass": 2,
+    "cr_lift_sigma": 0.8571428656578064
+  },
+  "MOTION_ONLY4": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_stage4_control": true,
+    "cr_extended_adaln_cache": true,
+    "cr_signal_lowpass": 4,
+    "cr_lift_sigma": 0.8571428656578064
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "tied_rank_metrics": {
+    "tied": {
+      "auroc": 0.65625,
+      "pr_auc_ap": 0.6916666666666667,
+      "ci95": [
+        [
+          0.205625,
+          1.0
+        ],
+        [
+          0.25,
+          1.0
+        ]
+      ]
+    }
+  },
+  "files": [
+    {
+      "file": "F01_CLAP_k1.npz",
+      "positive_fraction": 0.25,
+      "tokens": 37296
+    },
+    {
+      "file": "F01_CLAP_k2.npz",
+      "positive_fraction": 0.25,
+      "tokens": 37296
+    },
+    {
+      "file": "F01_CLAP_k3.npz",
+      "positive_fraction": 0.25,
+      "tokens": 37296
+    },
+    {
+      "file": "I02_FACE_k1.npz",
+      "positive_fraction": 0.25,
+      "tokens": 57456
+    },
+    {
+      "file": "I02_FACE_k2.npz",
+      "positive_fraction": 0.25,
+      "tokens": 57456
+    },
+    {
+      "file": "I02_FACE_k3.npz",
+      "positive_fraction": 0.25,
+      "tokens": 57456
+    },
+    {
+      "file": "T04_TEXT_k1.npz",
+      "positive_fraction": 0.25,
+      "tokens": 72576
+    },
+    {
+      "file": "T04_TEXT_k2.npz",
+      "positive_fraction": 0.25,
+      "tokens": 72576
+    },
+    {
+      "file": "T04_TEXT_k3.npz",
+      "positive_fraction": 0.25,
+      "tokens": 72576
+    }
+  ],
+  "weighted_bootstrap_matches_explicit_sklearn": true,
+  "bootstrap_tie_test": {
+    "tied": {
+      "auroc": 0.65625,
+      "pr_auc_ap": 0.6916666666666667,
+      "ci95": [
+        [
+          0.205625,
+          1.0
+        ],
+        [
+          0.25,
+          1.0
+        ]
+      ]
+    }
+  }
+}

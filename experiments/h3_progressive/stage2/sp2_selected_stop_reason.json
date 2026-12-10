@@ -1,0 +1,4 @@
+{
+  "reason": "Capture scheduler warmup=1 activates before non-target remainder of request, so limiting call count alone does not limit global trace volume. Use warmup=0 after explicit same-process model warmup and export immediately at selected infer completion.",
+  "root_pid": 371471
+}

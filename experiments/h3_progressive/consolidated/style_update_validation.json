@@ -1,0 +1,39 @@
+{
+  "status": "succeeded",
+  "skill": "/mnt/afs_1/charles/initial/codex/skills/feishu-docs/SKILL.md",
+  "reference_revision": 1106,
+  "source_revision": 502,
+  "characters": 8677,
+  "top_level_bullets": 58,
+  "tables": 8,
+  "figures": 3,
+  "videos": 15,
+  "all_tables_figures_have_observation": true,
+  "user_removed_reproduction_section_preserved": true,
+  "remote_result": {
+    "status": "succeeded",
+    "document_url": "https://oi1te0vzc7x.feishu.cn/wiki/QKpXwQmPAiCj4vkmi7Rc7Kfhnzj",
+    "revision": 529,
+    "old_roots_deleted": 75,
+    "verified_new_media": {
+      "root_blocks": 82,
+      "descendant_blocks": 550,
+      "file_blocks": 15,
+      "image_blocks": 3
+    },
+    "batches": 8
+  },
+  "remote_block_types": {
+    "1": 1,
+    "5": 7,
+    "2": 209,
+    "12": 67,
+    "31": 8,
+    "32": 222,
+    "6": 4,
+    "33": 15,
+    "23": 15,
+    "27": 3
+  },
+  "remote_text_fact_checks": true
+}

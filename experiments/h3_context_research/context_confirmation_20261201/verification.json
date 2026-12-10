@@ -1,0 +1,984 @@
+{
+  "source_files_unchanged": 75,
+  "repository_tracked_files_unchanged": 3881,
+  "steps": [
+    {
+      "scene": "T04_TEXT",
+      "k": 1,
+      "tokens": 72576,
+      "branches": 8,
+      "R_V_B_max_error": 1.6653345369377348e-16,
+      "metrics_recomputed": true,
+      "bootstrap_repeats": 1000
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 2,
+      "tokens": 72576,
+      "branches": 8,
+      "R_V_B_max_error": 1.1102230246251565e-16,
+      "metrics_recomputed": true,
+      "bootstrap_repeats": 1000
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 3,
+      "tokens": 72576,
+      "branches": 8,
+      "R_V_B_max_error": 3.469446951953614e-17,
+      "metrics_recomputed": true,
+      "bootstrap_repeats": 1000
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 1,
+      "tokens": 57456,
+      "branches": 8,
+      "R_V_B_max_error": 2.220446049250313e-16,
+      "metrics_recomputed": true,
+      "bootstrap_repeats": 1000
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 2,
+      "tokens": 57456,
+      "branches": 8,
+      "R_V_B_max_error": 1.1102230246251565e-16,
+      "metrics_recomputed": true,
+      "bootstrap_repeats": 1000
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 3,
+      "tokens": 57456,
+      "branches": 8,
+      "R_V_B_max_error": 3.469446951953614e-17,
+      "metrics_recomputed": true,
+      "bootstrap_repeats": 1000
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 1,
+      "tokens": 37296,
+      "branches": 8,
+      "R_V_B_max_error": 2.220446049250313e-16,
+      "metrics_recomputed": true,
+      "bootstrap_repeats": 1000
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 2,
+      "tokens": 37296,
+      "branches": 8,
+      "R_V_B_max_error": 1.1102230246251565e-16,
+      "metrics_recomputed": true,
+      "bootstrap_repeats": 1000
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 3,
+      "tokens": 37296,
+      "branches": 8,
+      "R_V_B_max_error": 3.8163916471489756e-17,
+      "metrics_recomputed": true,
+      "bootstrap_repeats": 1000
+    }
+  ],
+  "jobs_by_phase": {
+    "submission": 126,
+    "baseline": 3,
+    "sigma_reference": 6,
+    "replay": 30
+  },
+  "phase5": {
+    "any_stop_suffices": true,
+    "gate1_AUROC_all_differences_under002": false,
+    "gate1_explanation": "Independent causal S comparison shows R gains exceeding0.02; forward-looking S3 is identically L3 and excluded from evidence of superiority.",
+    "gate2_local_quality_difference_under1sigma": true,
+    "gate2_metric_scope": "primary target: fixed-region local MUSIQ and native local Laplacian across all3scenes x2budgets",
+    "gate2_full_image_exception": [
+      [
+        "T04_TEXT",
+        0.5,
+        1.0827042680258574
+      ]
+    ],
+    "gate3_no_oracle_local_improvement": false,
+    "gate3_explanation": "Oracle mean reduces selected-region latent and pixel errors in several scenes; no>1sigma local MUSIQ improvement in sequential replay. Do not describe this as zero benefit.",
+    "gate4_only_one_setting_without_spatial_pattern": false,
+    "gate4_explanation": "Some localized pixel-error reductions have interpretable sign/hand regions; the main stop is insufficient local quality gain.",
+    "enter_phase5": false,
+    "reason": "Gate2 triggers on all6 local-quality comparisons. Full-image T04_50 gain1.08sigma is retained as an exception, insufficient for the requested local-quality objective.",
+    "risk_head_trained": false,
+    "repair_head_trained": false,
+    "real_inference_run": false,
+    "new_denoising_branches": 0,
+    "decoded_jobs": 165,
+    "max_absolute_RminusS_local_musiq_sigma": 0.35989603562029454,
+    "max_absolute_RminusS_local_laplacian_sigma": 0.5169579973688883
+  },
+  "branch_mean_pixel_pairs": 126,
+  "decoder_reference": [
+    {
+      "scene": "T04_TEXT",
+      "mean_abs_uint8": 0.01055908203125,
+      "max_abs_uint8": 1,
+      "representation": "unencoded same middle frame"
+    },
+    {
+      "scene": "I02_FACE",
+      "mean_abs_uint8": 0.007123351727843915,
+      "max_abs_uint8": 1,
+      "representation": "unencoded same middle frame"
+    },
+    {
+      "scene": "F01_CLAP",
+      "mean_abs_uint8": 0.009295428240740741,
+      "max_abs_uint8": 1,
+      "representation": "unencoded same middle frame"
+    }
+  ],
+  "videos": [
+    {
+      "path": "jobs/F01_CLAP/commit_k1_R_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3035967
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_R_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3176059
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_R_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3004880
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_R_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3523614
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_R_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3346977
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_high_V_low_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3016091
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_high_V_low_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3022755
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_high_V_low_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3011592
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_high_V_low_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3020657
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_high_V_low_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3012057
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3027262
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3110136
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3009392
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3472885
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k1_S_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3306174
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_R_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3023891
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_R_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3211714
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_R_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3002560
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_R_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3530958
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_R_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3349983
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_high_V_low_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3014394
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_high_V_low_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3045598
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_high_V_low_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3006984
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_high_V_low_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3040371
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_high_V_low_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3039444
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3016785
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3190578
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3006363
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3595246
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k2_S_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3341279
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_R_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3009280
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_R_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3230767
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_R_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3002514
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_R_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3583269
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_R_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3421576
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_high_V_low_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3004366
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_high_V_low_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3046578
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_high_V_low_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3007388
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_high_V_low_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3049705
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_high_V_low_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3045029
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3008004
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3302403
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3005915
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3659290
+    },
+    {
+      "path": "jobs/F01_CLAP/commit_k3_S_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3438817
+    },
+    {
+      "path": "jobs/F01_CLAP/dense/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3007191
+    },
+    {
+      "path": "jobs/F01_CLAP/dense_seed1/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 2974994
+    },
+    {
+      "path": "jobs/F01_CLAP/dense_seed2/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 2976414
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_A_S/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3014387
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_B_V/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3008042
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_C_R/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3009196
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_D_S_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3004314
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_30_E_R_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3000438
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_A_S/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3018205
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_B_V/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3004162
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_C_R/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3009268
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_D_S_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 3002625
+    },
+    {
+      "path": "jobs/F01_CLAP/replay_50_E_R_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 2991393
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_R_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4143692
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_R_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4137821
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_R_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4081952
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_R_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4714635
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_R_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4546442
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_high_V_low_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4096688
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_high_V_low_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4095851
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_high_V_low_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4096431
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_high_V_low_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4104765
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_high_V_low_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4095762
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4152167
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4192992
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4086361
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4747673
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k1_S_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4573861
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_R_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4111641
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_R_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4211884
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_R_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4093837
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_R_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4848329
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_R_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4630001
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_high_V_low_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4110148
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_high_V_low_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4134582
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_high_V_low_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4099808
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_high_V_low_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4147509
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_high_V_low_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4125722
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4111980
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4203497
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4090091
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4814641
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k2_S_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4582743
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_R_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4099921
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_R_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4330941
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_R_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4091622
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_R_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5043628
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_R_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4898893
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_high_V_low_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4099618
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_high_V_low_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4132225
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_high_V_low_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4097289
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_high_V_low_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4164350
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_high_V_low_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4142002
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4107456
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4430476
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4096730
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_low30_reference/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5187372
+    },
+    {
+      "path": "jobs/I02_FACE/commit_k3_S_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4946831
+    },
+    {
+      "path": "jobs/I02_FACE/dense/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4094409
+    },
+    {
+      "path": "jobs/I02_FACE/dense_seed1/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4206246
+    },
+    {
+      "path": "jobs/I02_FACE/dense_seed2/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4119546
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_A_S/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4122041
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_B_V/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4127234
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_C_R/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4125134
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_D_S_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4086328
+    },
+    {
+      "path": "jobs/I02_FACE/replay_30_E_R_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4090382
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_A_S/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4118448
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_B_V/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4144109
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_C_R/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4125278
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_D_S_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4074155
+    },
+    {
+      "path": "jobs/I02_FACE/replay_50_E_R_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4075641
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_R_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6141870
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_R_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6061105
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_R_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5895618
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_R_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6393287
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_S_high_V_low_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5416347
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_S_high_V_low_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5417663
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_S_high_V_low_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5391358
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_S_high_V_low_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5433860
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_S_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6007388
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_S_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5862783
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_S_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5888938
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k1_S_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6448965
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_R_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5673006
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_R_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5965683
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_R_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5531666
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_R_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6555767
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_S_high_V_low_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5365993
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_S_high_V_low_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5395811
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_S_high_V_low_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5303065
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_S_high_V_low_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5516308
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_S_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5711132
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_S_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6226725
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_S_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5695545
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k2_S_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6638758
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_R_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5414142
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_R_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6009014
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_R_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5246468
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_R_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6689243
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_S_high_V_low_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5252602
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_S_high_V_low_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5377116
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_S_high_V_low_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5237574
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_S_high_V_low_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5370949
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_S_low30_draft/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5468441
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_S_low30_neighbors/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 6622436
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_S_low30_oracle_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5366824
+    },
+    {
+      "path": "jobs/T04_TEXT/commit_k3_S_low30_temporal/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 7060113
+    },
+    {
+      "path": "jobs/T04_TEXT/dense/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5212335
+    },
+    {
+      "path": "jobs/T04_TEXT/dense_seed1/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4883468
+    },
+    {
+      "path": "jobs/T04_TEXT/dense_seed2/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5203377
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_A_S/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5501321
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_B_V/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5514293
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_C_R/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5472806
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_D_S_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5429105
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_30_E_R_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5324725
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_A_S/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5639314
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_B_V/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5706340
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_C_R/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5679091
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_D_S_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5463984
+    },
+    {
+      "path": "jobs/T04_TEXT/replay_50_E_R_mean/video.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 5381940
+    },
+    {
+      "path": "assets/F01_CLAP_replay50_local.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 2558626
+    },
+    {
+      "path": "assets/I02_FACE_replay50_local.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 2546189
+    },
+    {
+      "path": "assets/T04_TEXT_replay50_local.mp4",
+      "full_video_audio_decode": "pass",
+      "bytes": 4617634
+    }
+  ],
+  "all_passed": true
+}

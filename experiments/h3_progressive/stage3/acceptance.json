@@ -1,0 +1,93 @@
+{
+  "screen": {
+    "LLHH050": {
+      "n": 7,
+      "boundary_pass": 7
+    },
+    "LLHH050FRESH": {
+      "n": 7,
+      "boundary_pass": 7
+    },
+    "LLLH050": {
+      "n": 7,
+      "boundary_pass": 7
+    },
+    "L0375L050HH": {
+      "n": 7,
+      "boundary_pass": 7
+    },
+    "LLHH0375": {
+      "n": 7,
+      "boundary_pass": 7
+    },
+    "HHH": {
+      "n": 7,
+      "boundary_pass": 7
+    },
+    "HH": {
+      "n": 7,
+      "boundary_pass": 7
+    }
+  },
+  "full": {
+    "LLHH050": {
+      "n": 48,
+      "n_quality": 48,
+      "n_flow": 48,
+      "boundary_pass": 48,
+      "reused_screen_pairs": 0
+    },
+    "LLHH050_BUMP010": {
+      "n": 48,
+      "n_quality": 48,
+      "n_flow": 48,
+      "boundary_pass": 48,
+      "reused_screen_pairs": 0
+    },
+    "LLLH050": {
+      "n": 48,
+      "n_quality": 48,
+      "n_flow": 48,
+      "boundary_pass": 48,
+      "reused_screen_pairs": 0
+    },
+    "HHH": {
+      "n": 48,
+      "n_quality": 48,
+      "n_flow": 48,
+      "boundary_pass": 48,
+      "reused_screen_pairs": 0
+    },
+    "HH": {
+      "n": 48,
+      "n_quality": 48,
+      "n_flow": 48,
+      "boundary_pass": 48,
+      "reused_screen_pairs": 0
+    }
+  },
+  "gsb_collected": false,
+  "missing_metrics": [
+    "CLAP",
+    "Synchformer DeSync",
+    "face identity"
+  ],
+  "repair_training_started": false,
+  "selection_reuses_subset": true,
+  "hhhh_regression": {
+    "video": {
+      "equal": true,
+      "max_abs_diff": 0.0
+    },
+    "audio": {
+      "equal": true,
+      "max_abs_diff": 0.0
+    }
+  },
+  "audio_replay": {
+    "n": 7,
+    "skip_B_C_D": true,
+    "unrestored_over_half_sigma": 3
+  },
+  "automatic_deliverables_complete": true
+}

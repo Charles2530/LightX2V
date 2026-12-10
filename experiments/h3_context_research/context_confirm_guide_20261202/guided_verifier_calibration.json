@@ -1,0 +1,23 @@
+[
+  {
+    "tolerance": 0.004678554367274046,
+    "threshold": -1000000000.0,
+    "coverage": 0.0,
+    "accepted": 0,
+    "precision": null
+  },
+  {
+    "tolerance": 0.006974639371037483,
+    "threshold": -1000000000.0,
+    "coverage": 0.0,
+    "accepted": 0,
+    "precision": null
+  },
+  {
+    "tolerance": 0.010986789129674435,
+    "threshold": -1000000000.0,
+    "coverage": 0.0,
+    "accepted": 0,
+    "precision": null
+  }
+]

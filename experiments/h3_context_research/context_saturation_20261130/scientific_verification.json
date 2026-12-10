@@ -1,0 +1,178 @@
+{
+  "scenes": [
+    {
+      "id": "T04_TEXT",
+      "branch_count": 24,
+      "intervention_count": 32,
+      "native_source_capture": {
+        "mean_abs": 0.0,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "equal": true
+      },
+      "layers": [
+        {
+          "gram_vs_literal_max_absolute": 3.5762786865234375e-06,
+          "gram_vs_literal_max_relative": 1.0172667543884018e-06,
+          "softmax_max_sum_error": 3.5762786865234375e-07,
+          "query_count": 4096,
+          "key_count": 73446,
+          "heads": 56,
+          "seconds": 19.303221859037876,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        },
+        {
+          "gram_vs_literal_max_absolute": 5.7220458984375e-06,
+          "gram_vs_literal_max_relative": 1.6100785842354526e-06,
+          "softmax_max_sum_error": 4.76837158203125e-07,
+          "query_count": 4096,
+          "key_count": 73446,
+          "heads": 56,
+          "seconds": 17.669785626232624,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        },
+        {
+          "gram_vs_literal_max_absolute": 0.0006103515625,
+          "gram_vs_literal_max_relative": 9.793930075829849e-07,
+          "softmax_max_sum_error": 9.5367431640625e-07,
+          "query_count": 4096,
+          "key_count": 73446,
+          "heads": 56,
+          "seconds": 17.772107049822807,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        },
+        {
+          "gram_vs_literal_max_absolute": 0.00048828125,
+          "gram_vs_literal_max_relative": 6.464896955549193e-07,
+          "softmax_max_sum_error": 8.344650268554688e-07,
+          "query_count": 4096,
+          "key_count": 73446,
+          "heads": 56,
+          "seconds": 17.725575387477875,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        }
+      ]
+    },
+    {
+      "id": "I02_FACE",
+      "branch_count": 24,
+      "intervention_count": 40,
+      "native_source_capture": {
+        "mean_abs": 0.0,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "equal": true
+      },
+      "layers": [
+        {
+          "gram_vs_literal_max_absolute": 2.384185791015625e-06,
+          "gram_vs_literal_max_relative": 1.0606655678202515e-06,
+          "softmax_max_sum_error": 2.384185791015625e-07,
+          "query_count": 4096,
+          "key_count": 60178,
+          "heads": 56,
+          "seconds": 14.586979307234287,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        },
+        {
+          "gram_vs_literal_max_absolute": 8.381903171539307e-09,
+          "gram_vs_literal_max_relative": 1.3104282743370277e-06,
+          "softmax_max_sum_error": 4.76837158203125e-07,
+          "query_count": 4096,
+          "key_count": 60178,
+          "heads": 56,
+          "seconds": 14.505285277962685,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        },
+        {
+          "gram_vs_literal_max_absolute": 1.33514404296875e-05,
+          "gram_vs_literal_max_relative": 1.3837035339747672e-06,
+          "softmax_max_sum_error": 8.344650268554688e-07,
+          "query_count": 4096,
+          "key_count": 60178,
+          "heads": 56,
+          "seconds": 14.648388430476189,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        },
+        {
+          "gram_vs_literal_max_absolute": 0.0009765625,
+          "gram_vs_literal_max_relative": 1.1441259175626328e-06,
+          "softmax_max_sum_error": 7.152557373046875e-07,
+          "query_count": 4096,
+          "key_count": 60178,
+          "heads": 56,
+          "seconds": 14.392276167869568,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        }
+      ]
+    },
+    {
+      "id": "F01_CLAP",
+      "branch_count": 24,
+      "intervention_count": 40,
+      "native_source_capture": {
+        "mean_abs": 0.0,
+        "max_abs": 0.0,
+        "relative_l2": 0.0,
+        "equal": true
+      },
+      "layers": [
+        {
+          "gram_vs_literal_max_absolute": 4.76837158203125e-06,
+          "gram_vs_literal_max_relative": 1.1785199376390665e-06,
+          "softmax_max_sum_error": 2.384185791015625e-07,
+          "query_count": 4096,
+          "key_count": 41918,
+          "heads": 56,
+          "seconds": 9.998216986656189,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        },
+        {
+          "gram_vs_literal_max_absolute": 3.725290298461914e-08,
+          "gram_vs_literal_max_relative": 1.13283613245585e-06,
+          "softmax_max_sum_error": 4.76837158203125e-07,
+          "query_count": 4096,
+          "key_count": 41918,
+          "heads": 56,
+          "seconds": 9.968868680298328,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        },
+        {
+          "gram_vs_literal_max_absolute": 4.76837158203125e-06,
+          "gram_vs_literal_max_relative": 7.452758268300386e-07,
+          "softmax_max_sum_error": 7.152557373046875e-07,
+          "query_count": 4096,
+          "key_count": 41918,
+          "heads": 56,
+          "seconds": 10.014543876051903,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        },
+        {
+          "gram_vs_literal_max_absolute": 0.0008544921875,
+          "gram_vs_literal_max_relative": 6.586549261555774e-07,
+          "softmax_max_sum_error": 5.960464477539062e-07,
+          "query_count": 4096,
+          "key_count": 41918,
+          "heads": 56,
+          "seconds": 9.97347891330719,
+          "source_partition_max_sum_error": 1.1920928955078125e-07,
+          "tf32": false
+        }
+      ]
+    }
+  ],
+  "total_dense_branches": 72,
+  "total_intervention_branches": 112,
+  "changed_tracked_files": []
+}

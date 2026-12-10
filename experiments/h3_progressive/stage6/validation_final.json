@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "A_summary_rows": 3,
+  "B_candidates": 8,
+  "B_screen_samples": 56,
+  "B_full_selected": [],
+  "SP4": "not available:2 physical GPUs",
+  "quality": 56,
+  "flow": 56,
+  "sharpness": 56,
+  "decoded_MP4": 131,
+  "all_decode_ok": true,
+  "communication_rank_variants": 6,
+  "expected_alltoall_counts": [
+    22400,
+    16800,
+    11200
+  ],
+  "communication_unassigned_counts": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "regression_tests": "101 passed in28.30s",
+  "precommit": "11 hooks passed",
+  "report_characters": 5785,
+  "video_assets": 9,
+  "remote_upload_status": "succeeded",
+  "remote_revision": 34,
+  "remote_new_roots": 45,
+  "remote_new_descendant_blocks": 570,
+  "remote_video_count": 9,
+  "remote_existing_content_preserved": true,
+  "all_required_remote_values_present": true
+}

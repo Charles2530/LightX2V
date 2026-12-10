@@ -1,0 +1,4 @@
+pillow-heif==1.8.1
+pytest==8.4.2
+ruff==0.11.0
+pre-commit==4.7.0

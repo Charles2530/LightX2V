@@ -1,0 +1,80 @@
+[
+  {
+    "scene": "T04_TEXT",
+    "requested_budget": 0.3,
+    "p": 0.16666666666666716,
+    "frozen_after_forward2": 0.15343915343915343,
+    "frozen_after_forward3": 0.2945326278659612,
+    "frozen_counts": [
+      0,
+      11136,
+      21376,
+      21376
+    ]
+  },
+  {
+    "scene": "T04_TEXT",
+    "requested_budget": 0.5,
+    "p": 0.2941176470588243,
+    "frozen_after_forward2": 0.2804232804232804,
+    "frozen_after_forward3": 0.49206349206349204,
+    "frozen_counts": [
+      0,
+      20352,
+      35712,
+      35712
+    ]
+  },
+  {
+    "scene": "I02_FACE",
+    "requested_budget": 0.3,
+    "p": 0.16235032024505788,
+    "frozen_after_forward2": 0.16235032024505708,
+    "frozen_after_forward3": 0.28710665552770814,
+    "frozen_counts": [
+      0,
+      9328,
+      16496,
+      16496
+    ]
+  },
+  {
+    "scene": "I02_FACE",
+    "requested_budget": 0.5,
+    "p": 0.28710665552770825,
+    "frozen_after_forward2": 0.28710665552770814,
+    "frozen_after_forward3": 0.4831523252575884,
+    "frozen_counts": [
+      0,
+      16496,
+      27760,
+      27760
+    ]
+  },
+  {
+    "scene": "F01_CLAP",
+    "requested_budget": 0.3,
+    "p": 0.16129032258064557,
+    "frozen_after_forward2": 0.14886314886314886,
+    "frozen_after_forward3": 0.28614328614328616,
+    "frozen_counts": [
+      0,
+      5552,
+      10672,
+      10672
+    ]
+  },
+  {
+    "scene": "F01_CLAP",
+    "requested_budget": 0.5,
+    "p": 0.2861432861432878,
+    "frozen_after_forward2": 0.28614328614328616,
+    "frozen_after_forward3": 0.47833547833547835,
+    "frozen_counts": [
+      0,
+      10672,
+      17840,
+      17840
+    ]
+  }
+]

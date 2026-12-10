@@ -1,0 +1,75 @@
+{
+  "protocol": "two warmup copies + five measured 1 GiB copies, serial GPUs",
+  "devices": [
+    {
+      "device": 0,
+      "uuid": "GPU-a744b96f-a2a0-8a25-ca2d-4ee6774bc117",
+      "name": "NVIDIA GeForce RTX 5090",
+      "pci": "00000000:98:00.0",
+      "pcie_gen_current": "1",
+      "pcie_gen_max": "5",
+      "pcie_width_current": "16x",
+      "pcie_width_max": "16x",
+      "bytes": 1073741824,
+      "pinned": true,
+      "h2d": [
+        {
+          "elapsed_ms": 19.05638313293457,
+          "gib_s": 52.47585509926751
+        },
+        {
+          "elapsed_ms": 19.048288345336914,
+          "gib_s": 52.49815531298398
+        },
+        {
+          "elapsed_ms": 19.02444839477539,
+          "gib_s": 52.56394189461105
+        },
+        {
+          "elapsed_ms": 19.05779266357422,
+          "gib_s": 52.47197394015796
+        },
+        {
+          "elapsed_ms": 19.058303833007812,
+          "gib_s": 52.470566570990506
+        }
+      ],
+      "copied_value_verified": true
+    },
+    {
+      "device": 1,
+      "uuid": "GPU-9abc7d75-45fc-3dd8-5580-38d6688eacf8",
+      "name": "NVIDIA GeForce RTX 5090",
+      "pci": "00000000:D8:00.0",
+      "pcie_gen_current": "1",
+      "pcie_gen_max": "5",
+      "pcie_width_current": "16x",
+      "pcie_width_max": "16x",
+      "bytes": 1073741824,
+      "pinned": true,
+      "h2d": [
+        {
+          "elapsed_ms": 19.026432037353516,
+          "gib_s": 52.55846172507576
+        },
+        {
+          "elapsed_ms": 19.05766487121582,
+          "gib_s": 52.47232579424633
+        },
+        {
+          "elapsed_ms": 19.055328369140625,
+          "gib_s": 52.478759779309904
+        },
+        {
+          "elapsed_ms": 19.061119079589844,
+          "gib_s": 52.462816890471785
+        },
+        {
+          "elapsed_ms": 19.05619239807129,
+          "gib_s": 52.47638033404888
+        }
+      ],
+      "copied_value_verified": true
+    }
+  ]
+}

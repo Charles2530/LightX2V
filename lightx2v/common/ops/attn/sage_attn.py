@@ -201,7 +201,7 @@ class SparseSageAttn2Weight(AttnWeightTemplate):
     sparsity_ratio = 0.8
     sparse_mode = "sla_mode"
 
-    def __init__(self):
+    def __init__(self, config=None):
         from .utils.sla_util import get_block_map, get_cuda_arch
         from .utils.sparge_util import block_map_incremental_lut_triton, get_block_map_meansim, sage2_block_sparse_attn
 
@@ -209,7 +209,11 @@ class SparseSageAttn2Weight(AttnWeightTemplate):
         self._get_block_map = get_block_map
         self._get_block_map_meansim = get_block_map_meansim
         self._sage2_block_sparse_attn = sage2_block_sparse_attn
-        self.config = {}
+        self.config = dict(config or {})
+        self.sparsity_ratio = float(self.config.get("sparsity_ratio", type(self).sparsity_ratio))
+        self.sparse_mode = str(self.config.get("sparse_mode", type(self).sparse_mode))
+        if not 0.0 <= self.sparsity_ratio < 1.0:
+            raise ValueError(f"spas_sage_attn2 sparsity_ratio must be in [0, 1), got {self.sparsity_ratio}")
         self.topk = 1 - self.sparsity_ratio
 
         self.arch = get_cuda_arch(torch.cuda.current_device())

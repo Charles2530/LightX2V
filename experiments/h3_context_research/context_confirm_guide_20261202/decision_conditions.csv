@@ -1,0 +1,6 @@
+condition,evidence,pass_rule
+first_step_reference_increment,test_coverage.csv;texture_coverage.csv;commit_precision.csv,correct reference improves calibrated heldout coverage beyond A1/A3 and misplaced control with safe nonanchor textured background commits
+later_guidance_increment,pilot_metrics.csv;closed_draft_effect.csv;row_budget_attribution.csv,net helped-minus-harmed positive across prompts and actual skip4 independent rows exceeds no-guide control
+context_over_self,test_candidate_metrics.csv;mechanism_comparison.csv,context candidate improves self-only on same targets without future inputs and correct source beats shifted source
+same_budget_quality,quality_all.csv;per_prompt_results.csv,quality improvement on identical masks/actual row budgets with local structures preserved
+same_quality_speed,per_prompt_results.csv;paired_latency.csv,full request improvement beyond repeat variation under heldout quality tolerances and all extra work included

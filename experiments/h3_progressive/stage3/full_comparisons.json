@@ -1,0 +1,1874 @@
+[
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "subject_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.07147871827085812,
+    "ci95": [
+      -0.08558507285391291,
+      -0.05656878435984255
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.041666666666666664,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -8.712531190491907,
+      -5.758682930428864
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "background_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.03791000321507454,
+    "ci95": [
+      -0.04629212813451886,
+      -0.029015266926338285
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.10416666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.116761748468552,
+      -1.95354324205678
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "musiq",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -5.265676046411197,
+    "ci95": [
+      -7.112607587625583,
+      -3.4902663737535478
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.20833333333333334,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -2.2754701473464616,
+      -1.1166083383512908
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "aesthetic",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.030731457596023876,
+    "ci95": [
+      -0.04301109590257208,
+      -0.018005567866687975
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.25,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -2.30487080117835,
+      -0.9648791030242622
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "raft_warp_rgb_mae",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.01650672687360684,
+    "ci95": [
+      0.013909843417644703,
+      0.019272022061934582
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -7.050548968615806,
+      -5.088829384208243
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "highpass_temporal_mad",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.0023080436755359792,
+    "ci95": [
+      0.00174920401404961,
+      0.002903060640407299
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.125,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.3146721310638165,
+      -2.5997534140058254
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "first_psnr_db",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": -1.1835712975933703,
+    "ci95": [
+      -1.3572373000113562,
+      -1.0129976163692656
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -7.1711525083508985,
+      -5.352314143974055
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "last_psnr_db",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": -1.5546130261174491,
+    "ci95": [
+      -1.9485063423865403,
+      -1.1993028790606104
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -5.724831095896723,
+      -3.523625387349458
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "first_lpips_256x448",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": 0.008075989224016667,
+    "ci95": [
+      0.0040154001753156384,
+      0.01379624186704556
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.06666666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -13.033026476399176,
+      -3.793266115697172
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "last_lpips_256x448",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": 0.016389150793353718,
+    "ci95": [
+      0.012389173715685806,
+      0.02093882810634871
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -13.861734047458985,
+      -8.201768993104977
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "wall_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -9.01198122013981,
+    "ci95": [
+      -9.691338592790999,
+      -8.32625565775282
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "dit_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -9.018286336263023,
+    "ci95": [
+      -9.695168316904702,
+      -8.336010660680136
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "lufs_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 4.029482905580225,
+    "ci95": [
+      2.936797545555494,
+      5.275014950949375
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -1.1270774544840179,
+      -0.6274860512734429
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "true_peak_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 1.9299840984180987,
+    "ci95": [
+      1.1808589873216713,
+      2.897329060101399
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.7963741982010741,
+      -0.32457674282392923
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHHH",
+    "metric": "lpips_deviation_from_same_seed_hhhh",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.3634676709469942,
+    "ci95": [
+      0.34209178334771867,
+      0.38495635257134114
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "subject_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.07216581950585048,
+    "ci95": [
+      -0.08585586274663608,
+      -0.05798902483657003
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0625,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -8.740097509100384,
+      -5.9032629259686065
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "background_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.04069810981551806,
+    "ci95": [
+      -0.0493322088693579,
+      -0.031796767345319187
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.08333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.3214446552268835,
+      -2.1408164234503237
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "musiq",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -3.7113097657759986,
+    "ci95": [
+      -5.534114845842123,
+      -1.8845927363882473
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.2916666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -1.7704777001347924,
+      -0.602920160957315
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "aesthetic",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.029570968200763065,
+    "ci95": [
+      -0.042763493830959,
+      -0.0161473749515911
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.2916666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -2.2916023463018464,
+      -0.8653025983319661
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "raft_warp_rgb_mae",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.018087684503925894,
+    "ci95": [
+      0.015540596429218484,
+      0.020855937779002326
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -7.630014646345801,
+      -5.685430193758398
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "highpass_temporal_mad",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.0027304322720738128,
+    "ci95": [
+      0.0021490788420730194,
+      0.003337671971530653
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.10416666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.960612960594471,
+      -3.1940671366928157
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "first_psnr_db",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": -1.1263560208424244,
+    "ci95": [
+      -1.3155508646255816,
+      -0.9441645296747113
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.03333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -6.950896414830329,
+      -4.9886249333230825
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "last_psnr_db",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": -1.699648859520133,
+    "ci95": [
+      -2.1802579158174593,
+      -1.2852761331652693
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -6.405731427211693,
+      -3.7762200788868507
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "first_lpips_256x448",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": 0.007991066575050354,
+    "ci95": [
+      0.00390020709640036,
+      0.01373676392249763
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.06666666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -12.976838883174487,
+      -3.6844455787807466
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "last_lpips_256x448",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": 0.017425328120589258,
+    "ci95": [
+      0.013782723067949216,
+      0.021656989563877384
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -14.337164815448316,
+      -9.12431396099777
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "wall_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -2.9728910309883454,
+    "ci95": [
+      -3.2393544595610972,
+      -2.703678516484797
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "dit_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -3.0304076843261725,
+    "ci95": [
+      -3.3005966666539512,
+      -2.7619656701405844
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "lufs_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 2.1037625770080886,
+    "ci95": [
+      0.8293258938520536,
+      3.401110653729165
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.3333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.7266927532278629,
+      -0.177196562677463
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "true_peak_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.6665417327077988,
+    "ci95": [
+      0.0023654856131358373,
+      1.4921184744639535
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.4166666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.41013106522344894,
+      -0.0006501890774019642
+    ],
+    "noninferiority_automatic": true,
+    "two_sided_equivalent": true
+  },
+  {
+    "variant": "LLHH050",
+    "opponent": "HHH",
+    "metric": "lpips_deviation_from_same_seed_hhhh",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.24033398458483943,
+    "ci95": [
+      0.2287104059006121,
+      0.25296588236922685
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "subject_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.035529068360726036,
+    "ci95": [
+      -0.04720330315952499,
+      -0.023741515725851065
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.08333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.805280142409835,
+      -2.4168781935151964
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "background_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.013180162757635117,
+    "ci95": [
+      -0.021037097927182915,
+      -0.005386839124063653
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.2916666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -1.4163881584294384,
+      -0.36268572657207204
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "musiq",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -1.1675694932540257,
+    "ci95": [
+      -2.728296642874678,
+      0.42500005774199945
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.3333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.8728384755497783,
+      0.13596630098009987
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "aesthetic",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.006341722483436267,
+    "ci95": [
+      -0.00657792386288444,
+      0.018937140811855595
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.5625,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.3524965901422195,
+      1.0148000649394913
+    ],
+    "noninferiority_automatic": true,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "raft_warp_rgb_mae",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.007477935092525635,
+    "ci95": [
+      0.005276469474272914,
+      0.009919021286590996
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.10416666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.6288120196782367,
+      -1.9303634195836548
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "highpass_temporal_mad",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.0018915299782141422,
+    "ci95": [
+      0.0013769037611685538,
+      0.0024280662499222673
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.16666666666666666,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.6087120038410267,
+      -2.046422387042319
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "first_psnr_db",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": -0.6712203204837874,
+    "ci95": [
+      -0.9167896793574055,
+      -0.4560132566538483
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.13333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.843986094914327,
+      -2.4094096214914993
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "last_psnr_db",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": -0.3721792238323623,
+    "ci95": [
+      -0.5849426667267745,
+      -0.15884229382314494
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.2,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -1.718597417390333,
+      -0.46668839779527393
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "first_lpips_256x448",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": 0.0026330330098668733,
+    "ci95": [
+      0.0015360590163618327,
+      0.0038073471436897914
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.3,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.5967226877255474,
+      -1.4510834198532778
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "last_lpips_256x448",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": 0.004264920825759569,
+    "ci95": [
+      0.002839057625581821,
+      0.005668593595425288
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.13333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.752671183116023,
+      -1.8794873118660003
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "wall_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -9.065218492876738,
+    "ci95": [
+      -9.740880009908384,
+      -8.384102482220623
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "dit_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -9.022349810282389,
+    "ci95": [
+      -9.696073544947305,
+      -8.342997105153401
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "lufs_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 3.992358458886707,
+    "ci95": [
+      2.949892425365974,
+      5.14965732456771
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -1.1002931219738366,
+      -0.6302839473819486
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "true_peak_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 2.3443477053964634,
+    "ci95": [
+      1.464447719320592,
+      3.423746766594625
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.9410679731334664,
+      -0.4025253445808163
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHHH",
+    "metric": "lpips_deviation_from_same_seed_hhhh",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.33852558399992877,
+    "ci95": [
+      0.30989890604630677,
+      0.36616419385347054
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "subject_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.036216169595718384,
+    "ci95": [
+      -0.04754958500464757,
+      -0.024869726008425158
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.14583333333333334,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.840531515993185,
+      -2.531729615014116
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "background_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.01596826935807864,
+    "ci95": [
+      -0.0230643459285299,
+      -0.008902807347476484
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.25,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -1.5528789459537669,
+      -0.5994092411126061
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "musiq",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.3867967873811722,
+    "ci95": [
+      -1.0471285216510295,
+      1.8605183292180296
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.5208333333333334,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.334998052696926,
+      0.5952182606126087
+    ],
+    "noninferiority_automatic": true,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "aesthetic",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.007502211878697078,
+    "ci95": [
+      -0.005326062937577565,
+      0.02011689501814544
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.625,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.285412094076092,
+      1.0780205192335237
+    ],
+    "noninferiority_automatic": true,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "raft_warp_rgb_mae",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.009058892722844688,
+    "ci95": [
+      0.0067950813218950875,
+      0.011502328774688307
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.041666666666666664,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.208055180636179,
+      -2.48593808432672
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "highpass_temporal_mad",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.0023139185747519755,
+    "ci95": [
+      0.0017861230589915067,
+      0.0028723696758485556
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.125,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.269057703444248,
+      -2.6546243223496293
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "first_psnr_db",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": -0.6140050437328415,
+    "ci95": [
+      -0.8512166536080638,
+      -0.4087959927296516
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.13333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.497521870803617,
+      -2.1599306242486174
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "last_psnr_db",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": -0.517215057235046,
+    "ci95": [
+      -0.7054534830974044,
+      -0.3171945155583232
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.06666666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -2.0726655843460966,
+      -0.9319369337500232
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "first_lpips_256x448",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": 0.002548110360900561,
+    "ci95": [
+      0.0014641552651301027,
+      0.003770842255714039
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.26666666666666666,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.562237269443456,
+      -1.3831574221368983
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "last_lpips_256x448",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": 0.005301098152995109,
+    "ci95": [
+      0.00406148253629605,
+      0.006570611583689849
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.349816992606489,
+      -2.6887460210566876
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "wall_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -3.0261283037252724,
+    "ci95": [
+      -3.289446749088044,
+      -2.7617318483496396
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "dit_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -3.0344711583455406,
+    "ci95": [
+      -3.3022156747817992,
+      -2.7662517757415768
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "lufs_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 2.0666381303145696,
+    "ci95": [
+      0.8688832743731267,
+      3.2540647863012806
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.25,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.695274438115185,
+      -0.18564852578246285
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "true_peak_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 1.0809053396861634,
+    "ci95": [
+      0.25813716593394986,
+      2.0095490472736786
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.3541666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.5523545921333147,
+      -0.07095285840240474
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLHH050_BUMP010",
+    "opponent": "HHH",
+    "metric": "lpips_deviation_from_same_seed_hhhh",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.21539189763777392,
+    "ci95": [
+      0.20053288517989748,
+      0.230122573343494
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "subject_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.0921022097269694,
+    "ci95": [
+      -0.10922383818154534,
+      -0.07418651973518234
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.08333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -11.118949428556189,
+      -7.55216237544242
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "background_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.042429796109596886,
+    "ci95": [
+      -0.05431129938612382,
+      -0.030440015811473133
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.14583333333333334,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.6566774364834163,
+      -2.0494688995132204
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "musiq",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -13.965247112015883,
+    "ci95": [
+      -16.2331702525417,
+      -11.677656889955204
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -5.193326617753473,
+      -3.7359237546406563
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "aesthetic",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.12882663682103157,
+    "ci95": [
+      -0.14399091581193108,
+      -0.1140222088744243
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -7.716159063736001,
+      -6.1102014353650445
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "raft_warp_rgb_mae",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.016642045686902883,
+    "ci95": [
+      0.014222516065451897,
+      0.019062259143525943
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.020833333333333332,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -6.973808514329951,
+      -5.2032187205958165
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "highpass_temporal_mad",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.0013960404079019402,
+    "ci95": [
+      0.000860746643593302,
+      0.0019578723494002286
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.1875,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -2.9098866019389837,
+      -1.2792841814346974
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "first_psnr_db",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": -1.4883276702781845,
+    "ci95": [
+      -1.7246790511003618,
+      -1.2576988904434625
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -9.112582231047675,
+      -6.645227443187947
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "last_psnr_db",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": -4.8791439560157945,
+    "ci95": [
+      -6.492894103511303,
+      -3.401536306535299
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -19.076520952258793,
+      -9.993922215117898
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "first_lpips_256x448",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": 0.007559998395542304,
+    "ci95": [
+      0.005984506116559108,
+      0.00928376137278974
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -8.770178787685433,
+      -5.653440075705952
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "last_lpips_256x448",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": 0.07919647097587586,
+    "ci95": [
+      0.05117175817179183,
+      0.11008548214100301
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -72.87779756223317,
+      -33.87626561121602
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "wall_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -13.56000829131032,
+    "ci95": [
+      -14.56859605453598,
+      -12.53807413566004
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "dit_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -13.532907803853353,
+    "ci95": [
+      -14.542862364133201,
+      -12.515581315231325
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "lufs_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 5.504398903525174,
+    "ci95": [
+      4.1351729295865605,
+      7.047209936665128
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -1.5057306018064471,
+      -0.8835349705484404
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "true_peak_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 2.8477691321549687,
+    "ci95": [
+      1.5326897872848908,
+      4.706967780477651
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -1.2937804489507971,
+      -0.42128269696686166
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HHHH",
+    "metric": "lpips_deviation_from_same_seed_hhhh",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.3738582345635845,
+    "ci95": [
+      0.34652400291452695,
+      0.40109877679081457
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "subject_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.08870083217819531,
+    "ci95": [
+      -0.10529285181934635,
+      -0.07145315888337792
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.10416666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -10.718776359258028,
+      -7.27390717413103
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "background_consistency",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.046685622384150825,
+    "ci95": [
+      -0.058500242264320455,
+      -0.03501661360884706
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.125,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.938711066290717,
+      -2.357602604482037
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "musiq",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -9.29213540504376,
+    "ci95": [
+      -11.628706213397285,
+      -6.938086109049621
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.14583333333333334,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -3.7202634216576103,
+      -2.219637119912013
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "aesthetic",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -0.11686598819990952,
+    "ci95": [
+      -0.13450805254591008,
+      -0.09950284746785959
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.020833333333333332,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -7.207993108073581,
+      -5.332140531417104
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "raft_warp_rgb_mae",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.01939773217769027,
+    "ci95": [
+      0.016669596745788808,
+      0.022029504170612856
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.041666666666666664,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -8.059356584902154,
+      -6.098467911958414
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "highpass_temporal_mad",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.0023419351588624218,
+    "ci95": [
+      0.0017814072965848025,
+      0.002903890115097359
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.10416666666666667,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -4.3159049373231175,
+      -2.6476155233084664
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "first_psnr_db",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": -1.2353122716391283,
+    "ci95": [
+      -1.4881542123526825,
+      -0.9705606485769124
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.1,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -7.862870267886539,
+      -5.128092507839833
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "last_psnr_db",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": -5.076817075914141,
+    "ci95": [
+      -6.743031537998089,
+      -3.498193223818129
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": true,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -19.811440070583995,
+      -10.27790616408289
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "first_lpips_256x448",
+    "n_pairs": 30,
+    "mean_delta_candidate_minus_baseline": 0.007306830771267414,
+    "ci95": [
+      0.005553181661913793,
+      0.009298596666194496
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -8.784193384819394,
+      -5.2459767178230665
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "last_lpips_256x448",
+    "n_pairs": 15,
+    "mean_delta_candidate_minus_baseline": 0.07986126765608788,
+    "ci95": [
+      0.051806497937068346,
+      0.11078194994479418
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -73.33886689332166,
+      -34.29647030323228
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "wall_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -1.5598700682943065,
+    "ci95": [
+      -1.7417939749274713,
+      -1.3752610661593887
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "dit_s",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": -1.5885508295694983,
+    "ci95": [
+      -1.7776125059127803,
+      -1.3973591126759848
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "lufs_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 2.7698586196141926,
+    "ci95": [
+      1.4901492294834424,
+      4.1537081987774975
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.25,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.8874952785688258,
+      -0.31839030144649105
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "true_peak_abs_delta",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 1.2624935537836406,
+    "ci95": [
+      0.06114667051179282,
+      2.9548339149738028
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.3333333333333333,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+    "direction_adjusted_ci_sigma": [
+      -0.8121802670809677,
+      -0.016807076342163926
+    ],
+    "noninferiority_automatic": false,
+    "two_sided_equivalent": false
+  },
+  {
+    "variant": "LLLH050",
+    "opponent": "HH",
+    "metric": "lpips_deviation_from_same_seed_hhhh",
+    "n_pairs": 48,
+    "mean_delta_candidate_minus_baseline": 0.22864116223005704,
+    "ci95": [
+      0.21532582357794108,
+      0.24234234706921798
+    ],
+    "bootstrap_resamples": 10000,
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "higher_is_better": false,
+    "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt"
+  }
+]

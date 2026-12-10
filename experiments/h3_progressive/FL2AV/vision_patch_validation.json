@@ -1,0 +1,14 @@
+{
+  "operation": "Conv3d whole-patch projection -> linear",
+  "shape": [
+    8064,
+    1536
+  ],
+  "validation_patches": 64,
+  "dtype": "torch.bfloat16",
+  "relative_l2": 0.004957146942615509,
+  "max_abs": 0.03125,
+  "finite": true,
+  "original_weights_unchanged": true,
+  "phase": "excluded native startup warmup"
+}

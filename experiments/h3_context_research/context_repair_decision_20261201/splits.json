@@ -1,0 +1,41 @@
+[
+  {
+    "train": [
+      "I02_FACE",
+      "F01_CLAP"
+    ],
+    "test": [
+      "T04_TEXT"
+    ],
+    "validation": [],
+    "alpha": "fixed covariance regularizer0.01; not tuned using test",
+    "split_unit": "entire scene/video",
+    "audio": false
+  },
+  {
+    "train": [
+      "T04_TEXT",
+      "F01_CLAP"
+    ],
+    "test": [
+      "I02_FACE"
+    ],
+    "validation": [],
+    "alpha": "fixed covariance regularizer0.01; not tuned using test",
+    "split_unit": "entire scene/video",
+    "audio": false
+  },
+  {
+    "train": [
+      "T04_TEXT",
+      "I02_FACE"
+    ],
+    "test": [
+      "F01_CLAP"
+    ],
+    "validation": [],
+    "alpha": "fixed covariance regularizer0.01; not tuned using test",
+    "split_unit": "entire scene/video",
+    "audio": false
+  }
+]

@@ -1,0 +1,245 @@
+{
+  "sha": "f112184d8b888456b66e2f68e2b79c698cb5de39",
+  "node_id": "C_kwDOHa8MBdoAKGYxMTIxODRkOGI4ODg0NTZiNjZlMmY2OGUyYjc5YzY5OGNiNWRlMzk",
+  "commit": {
+    "author": {
+      "name": "Sayak Paul",
+      "email": "spsayakpaul@gmail.com",
+      "date": "2026-11-24T04:23:00Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-11-24T04:23:00Z"
+    },
+    "message": "ci: modular test to device fix (#15381)\n\n* fix test_to_device test for none case cases\n\n* fix mp inference test\n\n* propagate to others.",
+    "tree": {
+      "sha": "17bf42b441655fbbb6a22c3dd7349fd690d17212",
+      "url": "https://api.github.com/repos/huggingface/diffusers/git/trees/17bf42b441655fbbb6a22c3dd7349fd690d17212"
+    },
+    "url": "https://api.github.com/repos/huggingface/diffusers/git/commits/f112184d8b888456b66e2f68e2b79c698cb5de39",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBREkCRC1aQ7uu5UhlAAAJQYQAGp3rJyI8wJ4mhVErfVKlVa9\nx14eUXbfRzGg5ezJJujbKR5fZuJQJZVgkjxGKcj6ntcvvXrSqMrEEQLjt2yRtCTp\nAwy/IrvZjDTwwtMNDKphhhIjK5nQ6qVWAFMry6T/P+3Z0co47puUqmlf+yI1xs28\n32BYWld8YNyY434CLXv7ebZlX/b/tKjIJgKEppJEOzeThM0NQt8pDjyUWYpDV9hW\nvSYTYit3u4/G/4Tdan+K5CHe5TycihRnufLtAZBFe+xn2X2JObvtlsyTZzwWhhpg\nBbkzQwDVuKN6YSt1k22lb7hqGbwf8AfWIe6MlXpWl/73soAMUT68+uui0cukK6He\nZJG0gofEMXHXpp6FjsWDMrju6d4RbDU16SZ398ubHITt/eJxcTuRgPoQWyxrcnIM\n7a4iOgp+2ft6LtAuiyDmomoCG9sWVkY4Z7ZSQnYkjY53SlJqeRyqopITE9OJ5w0+\n3VRi9gy3At906JDEBXpfzTlyx17dTjX1JidW9l76KDHvt15Z3wLHFdjaq/4ZUnWU\n/CGkaRuqpxCgKpPzSeWWZBGbcyKtTkEPxU05iHjdld94dxiuD++FHt6YZ0kD6jNY\n1qMaxaNo8phCLZm9mzPq7uY57hB5rn9nsqg1tJ2EIgP7BwmjomYfenmwqeW7r/So\nUPQsI+ojGs1SFL1Z/zo6\n=Y/F/\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 17bf42b441655fbbb6a22c3dd7349fd690d17212\nparent aa974d5c837e748b8b75ed6192088db3910c489e\nauthor Sayak Paul <spsayakpaul@gmail.com> 1795494180 +0530\ncommitter GitHub <noreply@github.com> 1795494180 +0530\n\nci: modular test to device fix (#15381)\n\n* fix test_to_device test for none case cases\n\n* fix mp inference test\n\n* propagate to others.",
+      "verified_at": "2026-11-24T04:23:00Z"
+    }
+  },
+  "url": "https://api.github.com/repos/huggingface/diffusers/commits/f112184d8b888456b66e2f68e2b79c698cb5de39",
+  "html_url": "https://github.com/huggingface/diffusers/commit/f112184d8b888456b66e2f68e2b79c698cb5de39",
+  "comments_url": "https://api.github.com/repos/huggingface/diffusers/commits/f112184d8b888456b66e2f68e2b79c698cb5de39/comments",
+  "author": {
+    "login": "sayakpaul",
+    "id": 22957388,
+    "node_id": "MDQ6VXNlcjIyOTU3Mzg4",
+    "avatar_url": "https://avatars.githubusercontent.com/u/22957388?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/sayakpaul",
+    "html_url": "https://github.com/sayakpaul",
+    "followers_url": "https://api.github.com/users/sayakpaul/followers",
+    "following_url": "https://api.github.com/users/sayakpaul/following{/other_user}",
+    "gists_url": "https://api.github.com/users/sayakpaul/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/sayakpaul/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/sayakpaul/subscriptions",
+    "organizations_url": "https://api.github.com/users/sayakpaul/orgs",
+    "repos_url": "https://api.github.com/users/sayakpaul/repos",
+    "events_url": "https://api.github.com/users/sayakpaul/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/sayakpaul/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "aa974d5c837e748b8b75ed6192088db3910c489e",
+      "url": "https://api.github.com/repos/huggingface/diffusers/commits/aa974d5c837e748b8b75ed6192088db3910c489e",
+      "html_url": "https://github.com/huggingface/diffusers/commit/aa974d5c837e748b8b75ed6192088db3910c489e"
+    }
+  ],
+  "stats": {
+    "total": 151,
+    "additions": 49,
+    "deletions": 102
+  },
+  "files": [
+    {
+      "sha": "42f021128058f039dddff1ea98949fd2de96bdfa",
+      "filename": "tests/modular_pipelines/cosmos/test_modular_pipeline_cosmos3.py",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 3,
+      "changes": 9,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fcosmos%2Ftest_modular_pipeline_cosmos3.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fcosmos%2Ftest_modular_pipeline_cosmos3.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fcosmos%2Ftest_modular_pipeline_cosmos3.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -171,9 +171,12 @@ def test_inference_batch_single_identical(self):\n     def test_num_images_per_prompt(self):\n         pass\n \n-    @pytest.mark.skip(reason=\"Cosmos3 checkpoints support bfloat16, not float16, inference.\")\n-    def test_float16_inference(self):\n-        pass\n+    @pytest.mark.skipif(torch_device not in [\"cuda\", \"xpu\"], reason=\"half-precision inference requires CUDA or XPU\")\n+    @pytest.mark.parametrize(\"dtype\", [torch.float16, torch.bfloat16], ids=str)\n+    def test_half_precision_inference_no_nan(self, dtype):\n+        if dtype == torch.float16:\n+            pytest.skip(\"Cosmos3 checkpoints support bfloat16, not float16, inference.\")\n+        super().test_half_precision_inference_no_nan(dtype)\n \n     def test_transformer_cache_contexts_receive_exact_scheduler_info(self):\n         pipe = self.get_pipeline().to(torch_device)"
+    },
+    {
+      "sha": "67959a548a74eb3ae985acf45e5b2f0b95a074f5",
+      "filename": "tests/modular_pipelines/cosmos/test_modular_pipeline_cosmos3_distilled.py",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 3,
+      "changes": 9,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fcosmos%2Ftest_modular_pipeline_cosmos3_distilled.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fcosmos%2Ftest_modular_pipeline_cosmos3_distilled.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fcosmos%2Ftest_modular_pipeline_cosmos3_distilled.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -108,9 +108,12 @@ def test_inference_batch_single_identical(self):\n     def test_num_images_per_prompt(self):\n         pass\n \n-    @pytest.mark.skip(reason=\"Cosmos3 checkpoints support bfloat16, not float16, inference.\")\n-    def test_float16_inference(self):\n-        pass\n+    @pytest.mark.skipif(torch_device not in [\"cuda\", \"xpu\"], reason=\"half-precision inference requires CUDA or XPU\")\n+    @pytest.mark.parametrize(\"dtype\", [torch.float16, torch.bfloat16], ids=str)\n+    def test_half_precision_inference_no_nan(self, dtype):\n+        if dtype == torch.float16:\n+            pytest.skip(\"Cosmos3 checkpoints support bfloat16, not float16, inference.\")\n+        super().test_half_precision_inference_no_nan(dtype)\n \n     def test_declares_distilled_configs(self):\n         pipe = self.pipeline_class()"
+    },
+    {
+      "sha": "ad5d348350f767d6b77865444c90a6a3ea0eac82",
+      "filename": "tests/modular_pipelines/ernie_image/test_modular_pipeline_ernie_image.py",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 5,
+      "changes": 6,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fernie_image%2Ftest_modular_pipeline_ernie_image.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fernie_image%2Ftest_modular_pipeline_ernie_image.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fernie_image%2Ftest_modular_pipeline_ernie_image.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -13,8 +13,6 @@\n # See the License for the specific language governing permissions and\n # limitations under the License.\n \n-import pytest\n-\n from diffusers.modular_pipelines import ErnieImageAutoBlocks, ErnieImageModularPipeline\n \n from ..testing_utils import (\n@@ -61,9 +59,7 @@ def get_dummy_inputs(self, seed=0):\n \n \n class TestErnieImageModularPipelineFast(ErnieImageModularPipelineTesterConfig, ModularPipelineTesterMixin):\n-    @pytest.mark.skip(reason=\"PE generation is non-deterministic on CPU\")\n-    def test_float16_inference(self):\n-        pass\n+    pass\n \n \n class TestErnieImageModularPipelineLoading(ErnieImageModularPipelineTesterConfig, ModularLoadingTesterMixin):"
+    },
+    {
+      "sha": "0f7d4f00cf05fc044b68ddd86501084fff0e81e1",
+      "filename": "tests/modular_pipelines/flux/test_modular_pipeline_flux.py",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 7,
+      "changes": 9,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fflux%2Ftest_modular_pipeline_flux.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fflux%2Ftest_modular_pipeline_flux.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fflux%2Ftest_modular_pipeline_flux.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -93,9 +93,6 @@ def test_decode_accepts_packed_latents_with_deprecation(self):\n \n         assert images.shape == (1, 3, 8, 8)\n \n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n-\n \n class TestFluxModularPipelineLoading(FluxModularPipelineTesterConfig, ModularLoadingTesterMixin):\n     pass\n@@ -173,8 +170,7 @@ def get_dummy_inputs(self, seed=0):\n \n \n class TestFluxImg2ImgModularPipelineFast(FluxImg2ImgModularPipelineTesterConfig, ModularPipelineTesterMixin):\n-    def test_float16_inference(self):\n-        super().test_float16_inference(8e-2)\n+    pass\n \n \n class TestFluxImg2ImgModularPipelineLoading(FluxImg2ImgModularPipelineTesterConfig, ModularLoadingTesterMixin):\n@@ -263,8 +259,7 @@ def get_dummy_inputs(self, seed=0):\n \n \n class TestFluxKontextModularPipelineFast(FluxKontextModularPipelineTesterConfig, ModularPipelineTesterMixin):\n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n+    pass\n \n \n class TestFluxKontextModularPipelineLoading(FluxKontextModularPipelineTesterConfig, ModularLoadingTesterMixin):"
+    },
+    {
+      "sha": "7b9ffad6be8212410aa8ef0949d0cfb57bd1f56a",
+      "filename": "tests/modular_pipelines/flux2/test_modular_pipeline_flux2.py",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 5,
+      "changes": 6,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fflux2%2Ftest_modular_pipeline_flux2.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fflux2%2Ftest_modular_pipeline_flux2.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fflux2%2Ftest_modular_pipeline_flux2.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -76,8 +76,7 @@ def get_dummy_inputs(self, seed=0):\n \n \n class TestFlux2ModularPipelineFast(Flux2ModularPipelineTesterConfig, ModularPipelineTesterMixin):\n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n+    pass\n \n \n class TestFlux2ModularPipelineLoading(Flux2ModularPipelineTesterConfig, ModularLoadingTesterMixin):\n@@ -144,9 +143,6 @@ def get_dummy_inputs(self, seed=0):\n class TestFlux2ImageConditionedModularPipelineFast(\n     Flux2ImageConditionedModularPipelineTesterConfig, ModularPipelineTesterMixin\n ):\n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n-\n     @pytest.mark.skip(reason=\"batched inference is currently not supported\")\n     def test_inference_batch_single_identical(self, batch_size=2, expected_max_diff=0.0001):\n         return"
+    },
+    {
+      "sha": "30fc95980c27c750c342a554b3cb010c40592589",
+      "filename": "tests/modular_pipelines/flux2/test_modular_pipeline_flux2_klein.py",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 5,
+      "changes": 6,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fflux2%2Ftest_modular_pipeline_flux2_klein.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fflux2%2Ftest_modular_pipeline_flux2_klein.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fflux2%2Ftest_modular_pipeline_flux2_klein.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -75,8 +75,7 @@ def get_dummy_inputs(self, seed=0):\n \n \n class TestFlux2KleinModularPipelineFast(Flux2KleinModularPipelineTesterConfig, ModularPipelineTesterMixin):\n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n+    pass\n \n \n class TestFlux2KleinModularPipelineLoading(Flux2KleinModularPipelineTesterConfig, ModularLoadingTesterMixin):\n@@ -142,9 +141,6 @@ def get_dummy_inputs(self, seed=0):\n class TestFlux2KleinImageConditionedModularPipelineFast(\n     Flux2KleinImageConditionedModularPipelineTesterConfig, ModularPipelineTesterMixin\n ):\n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n-\n     @pytest.mark.skip(reason=\"batched inference is currently not supported\")\n     def test_inference_batch_single_identical(self, batch_size=2, expected_max_diff=0.0001):\n         return"
+    },
+    {
+      "sha": "32e9639b4d87f69dd32a98da278f25a30f256b72",
+      "filename": "tests/modular_pipelines/flux2/test_modular_pipeline_flux2_klein_base.py",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 5,
+      "changes": 6,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fflux2%2Ftest_modular_pipeline_flux2_klein_base.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fflux2%2Ftest_modular_pipeline_flux2_klein_base.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fflux2%2Ftest_modular_pipeline_flux2_klein_base.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -74,8 +74,7 @@ def get_dummy_inputs(self, seed=0):\n \n \n class TestFlux2KleinBaseModularPipelineFast(Flux2KleinBaseModularPipelineTesterConfig, ModularPipelineTesterMixin):\n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n+    pass\n \n \n class TestFlux2KleinBaseModularPipelineLoading(Flux2KleinBaseModularPipelineTesterConfig, ModularLoadingTesterMixin):\n@@ -140,9 +139,6 @@ def get_dummy_inputs(self, seed=0):\n class TestFlux2KleinBaseImageConditionedModularPipelineFast(\n     Flux2KleinBaseImageConditionedModularPipelineTesterConfig, ModularPipelineTesterMixin\n ):\n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n-\n     @pytest.mark.skip(reason=\"batched inference is currently not supported\")\n     def test_inference_batch_single_identical(self, batch_size=2, expected_max_diff=0.0001):\n         return"
+    },
+    {
+      "sha": "86ed1699e826dc7c26af53f9fb82bb9770c0433e",
+      "filename": "tests/modular_pipelines/hunyuan_video1_5/test_modular_pipeline_hunyuan_video1_5.py",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 3,
+      "changes": 3,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fhunyuan_video1_5%2Ftest_modular_pipeline_hunyuan_video1_5.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fhunyuan_video1_5%2Ftest_modular_pipeline_hunyuan_video1_5.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fhunyuan_video1_5%2Ftest_modular_pipeline_hunyuan_video1_5.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -87,9 +87,6 @@ def test_inference_batch_consistent(self):\n     def test_inference_batch_single_identical(self):\n         pass\n \n-    def test_float16_inference(self):\n-        super().test_float16_inference(expected_max_diff=0.1)\n-\n \n class TestHunyuanVideo15ModularPipelineLoading(HunyuanVideo15ModularPipelineTesterConfig, ModularLoadingTesterMixin):\n     pass"
+    },
+    {
+      "sha": "66ee09f297a8aacbebce4a43227f6c3c44312421",
+      "filename": "tests/modular_pipelines/kandinsky_s2v/test_modular_pipeline_kandinsky_s2v.py",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 22,
+      "changes": 22,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fkandinsky_s2v%2Ftest_modular_pipeline_kandinsky_s2v.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fkandinsky_s2v%2Ftest_modular_pipeline_kandinsky_s2v.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fkandinsky_s2v%2Ftest_modular_pipeline_kandinsky_s2v.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -28,7 +28,6 @@\n from diffusers.modular_pipelines.kandinsky_s2v.encoders import KandinskyS2VTextAudioEncoderStep\n from diffusers.modular_pipelines.kandinsky_s2v.modular_pipeline import DEFAULT_PROMPT\n \n-from ...testing_utils import numpy_cosine_similarity_distance, require_accelerator, torch_device\n from ..testing_utils import (\n     BaseModularPipelineTesterConfig,\n     ModularGuiderTesterMixin,\n@@ -53,19 +52,6 @@ def dummy_waveform(seconds: int = 1) -> torch.Tensor:\n     return 0.25 * torch.sin(torch.arange(seconds * AUDIO_SAMPLE_RATE) / 24)\n \n \n-def check_float16_inference(tester, expected_max_diff=5e-2):\n-    \"\"\"The mixin's fp16 check, with the pipeline loaded in fp16 rather than cast to it after loading.\n-\n-    Loading in a dtype keeps `_keep_in_fp32_modules` in fp32; `.to(torch.float16)` would cast them too.\n-    \"\"\"\n-    outputs = []\n-    for dtype in (torch.float32, torch.float16):\n-        pipe = tester.get_pipeline(dtype=dtype).to(torch_device)\n-        outputs.append(pipe(**tester.get_dummy_inputs(), output=tester.output_name).float().cpu())\n-    max_diff = numpy_cosine_similarity_distance(outputs[0].flatten().numpy(), outputs[1].flatten().numpy())\n-    assert max_diff < expected_max_diff, f\"FP16 inference is different from FP32 inference (max_diff: {max_diff})\"\n-\n-\n class KandinskyS2VModularPipelineTesterConfig(BaseModularPipelineTesterConfig):\n     pipeline_class = KandinskyS2VModularPipeline\n     pipeline_blocks_class = KandinskyS2VAutoBlocks\n@@ -138,10 +124,6 @@ def test_inference_batch_single_identical(self):\n     def test_num_images_per_prompt(self):\n         pass\n \n-    @require_accelerator\n-    def test_float16_inference(self):\n-        check_float16_inference(self)\n-\n     def test_two_chunks_carry_memory(self):\n         \"\"\"Two chunks end to end: the second is conditioned on the FramePack memory rolled from the first.\"\"\"\n         pipe = self.get_pipeline()\n@@ -270,10 +252,6 @@ def test_inference_batch_single_identical(self):\n     def test_num_images_per_prompt(self):\n         pass\n \n-    @require_accelerator\n-    def test_float16_inference(self):\n-        check_float16_inference(self)\n-\n \n class TestKandinskyS2VDistilledModularPipelineLoading(\n     KandinskyS2VDistilledModularPipelineTesterConfig, ModularLoadingTesterMixin"
+    },
+    {
+      "sha": "a0d48904fc0e6f503f03f431a09531fc0b36e179",
+      "filename": "tests/modular_pipelines/minimax_music3/test_modular_pipeline_minimax_music3.py",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 4,
+      "changes": 4,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fminimax_music3%2Ftest_modular_pipeline_minimax_music3.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fminimax_music3%2Ftest_modular_pipeline_minimax_music3.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fminimax_music3%2Ftest_modular_pipeline_minimax_music3.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -111,10 +111,6 @@ def get_dummy_inputs(self, seed=0):\n \n \n class TestMiniMaxMusic3ModularPipelineFast(MiniMaxMusic3ModularPipelineTesterConfig, ModularPipelineTesterMixin):\n-    @pytest.mark.skip(reason=_SAMPLING_SKIP)\n-    def test_float16_inference(self):\n-        pass\n-\n     @pytest.mark.skip(reason=\"The pipeline generates a single waveform per call; there is no num_images_per_prompt.\")\n     def test_num_images_per_prompt(self):\n         pass"
+    },
+    {
+      "sha": "85ebdd76577cad7b5e810de23f267819099e384e",
+      "filename": "tests/modular_pipelines/qwen/test_modular_pipeline_qwenimage.py",
+      "status": "modified",
+      "additions": 20,
+      "deletions": 1,
+      "changes": 21,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fqwen%2Ftest_modular_pipeline_qwenimage.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fqwen%2Ftest_modular_pipeline_qwenimage.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fqwen%2Ftest_modular_pipeline_qwenimage.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -16,6 +16,7 @@\n \n import PIL\n import pytest\n+import torch\n \n from diffusers.modular_pipelines import (\n     QwenImageAutoBlocks,\n@@ -26,7 +27,7 @@\n     QwenImageModularPipeline,\n )\n \n-from ...testing_utils import torch_device\n+from ...testing_utils import require_accelerator_memory, torch_device\n from ..testing_utils import (\n     BaseModularPipelineTesterConfig,\n     ModularGuiderTesterMixin,\n@@ -242,6 +243,15 @@ def get_dummy_inputs(self):\n \n \n class TestQwenImageEditModularPipelineFast(QwenImageEditModularPipelineTesterConfig, ModularPipelineTesterMixin):\n+    # The condition image is always resized to ~1 megapixel before it is encoded, so the VAE attention runs over\n+    # 65k tokens no matter how small the dummy inputs are. On GPUs without bf16 SDPA support that attention falls\n+    # back to the math backend, which materializes the full attention matrix (~16GB).\n+    @require_accelerator_memory(24)\n+    @pytest.mark.skipif(torch_device not in [\"cuda\", \"xpu\"], reason=\"half-precision inference requires CUDA or XPU\")\n+    @pytest.mark.parametrize(\"dtype\", [torch.float16, torch.bfloat16], ids=str)\n+    def test_half_precision_inference_no_nan(self, dtype):\n+        super().test_half_precision_inference_no_nan(dtype)\n+\n     def test_num_images_per_prompt(self):\n         # `QwenImageEditResizeStep` blows the conditioning image up to a ~1024x1024 area before the VL encoder\n         # regardless of how tiny the test image is, so every forward here is expensive — the default four\n@@ -293,6 +303,15 @@ def get_dummy_inputs(self):\n class TestQwenImageEditPlusModularPipelineFast(\n     QwenImageEditPlusModularPipelineTesterConfig, ModularPipelineTesterMixin\n ):\n+    # The condition image is always resized to ~1 megapixel before it is encoded, so the VAE attention runs over\n+    # 65k tokens no matter how small the dummy inputs are. On GPUs without bf16 SDPA support that attention falls\n+    # back to the math backend, which materializes the full attention matrix (~16GB).\n+    @require_accelerator_memory(24)\n+    @pytest.mark.skipif(torch_device not in [\"cuda\", \"xpu\"], reason=\"half-precision inference requires CUDA or XPU\")\n+    @pytest.mark.parametrize(\"dtype\", [torch.float16, torch.bfloat16], ids=str)\n+    def test_half_precision_inference_no_nan(self, dtype):\n+        super().test_half_precision_inference_no_nan(dtype)\n+\n     def test_multi_images_as_input(self):\n         inputs = self.get_dummy_inputs()\n         image = inputs.pop(\"image\")"
+    },
+    {
+      "sha": "701c6ea6533f39aa8b432e2ea2d13224ab698014",
+      "filename": "tests/modular_pipelines/stable_diffusion_3/test_modular_pipeline_stable_diffusion_3.py",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 6,
+      "changes": 6,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fstable_diffusion_3%2Ftest_modular_pipeline_stable_diffusion_3.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Fstable_diffusion_3%2Ftest_modular_pipeline_stable_diffusion_3.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Fstable_diffusion_3%2Ftest_modular_pipeline_stable_diffusion_3.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -75,9 +75,6 @@ def test_pipeline_call_signature(self):\n         # (guidance_scale) which are intentionally omitted from pipeline inputs.\n         pass\n \n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n-\n \n class TestStableDiffusion3ModularPipelineLoading(\n     StableDiffusion3ModularPipelineTesterConfig, ModularLoadingTesterMixin\n@@ -181,9 +178,6 @@ def test_pipeline_call_signature(self):\n         # (guidance_scale) which are intentionally omitted from pipeline inputs.\n         pass\n \n-    def test_float16_inference(self):\n-        super().test_float16_inference(9e-2)\n-\n \n class TestStableDiffusion3Img2ImgModularPipelineLoading(\n     StableDiffusion3Img2ImgModularPipelineTesterConfig, ModularLoadingTesterMixin"
+    },
+    {
+      "sha": "38c4631cb9155c556144c338744a7ce3b11d45b7",
+      "filename": "tests/modular_pipelines/testing_utils/common.py",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 33,
+      "changes": 44,
+      "blob_url": "https://github.com/huggingface/diffusers/blob/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Ftesting_utils%2Fcommon.py",
+      "raw_url": "https://github.com/huggingface/diffusers/raw/f112184d8b888456b66e2f68e2b79c698cb5de39/tests%2Fmodular_pipelines%2Ftesting_utils%2Fcommon.py",
+      "contents_url": "https://api.github.com/repos/huggingface/diffusers/contents/tests%2Fmodular_pipelines%2Ftesting_utils%2Fcommon.py?ref=f112184d8b888456b66e2f68e2b79c698cb5de39",
+      "patch": "@@ -23,10 +23,10 @@\n from diffusers import ModularPipeline, ModularPipelineBlocks\n from diffusers.utils import logging\n \n+from ...pipelines.testing_utils.common import cast_pipeline_to_dtype\n from ...testing_utils import (\n     CaptureLogger,\n     backend_empty_cache,\n-    numpy_cosine_similarity_distance,\n     require_accelerator,\n     torch_device,\n )\n@@ -312,57 +312,35 @@ def test_inference_batch_single_identical(\n         max_diff = torch.abs(output_batch - output).max()\n         assert max_diff < expected_max_diff, \"Batch inference results different from single inference results\"\n \n+    @pytest.mark.skipif(torch_device not in [\"cuda\", \"xpu\"], reason=\"half-precision inference requires CUDA or XPU\")\n     @require_accelerator\n-    def test_float16_inference(self, expected_max_diff=5e-2):\n-        pipe = self.get_pipeline()\n-        pipe.to(torch_device, torch.float32)\n-\n-        pipe_fp16 = self.get_pipeline()\n-        pipe_fp16.to(torch_device, torch.float16)\n+    @pytest.mark.parametrize(\"dtype\", [torch.float16, torch.bfloat16], ids=str)\n+    def test_half_precision_inference_no_nan(self, dtype):\n+        # Models are usually run in half precision (fp16/bf16), so rather than comparing against an fp32 reference\n+        # (which carries little signal) we just run half-precision inference and check the output has no NaNs.\n+        pipe = cast_pipeline_to_dtype(self.get_pipeline().to(torch_device), dtype)\n \n         inputs = self.get_dummy_inputs()\n-        # Reset generator in case it is used inside dummy inputs\n         if \"generator\" in inputs:\n             inputs[\"generator\"] = self.get_generator(0)\n-\n         output = pipe(**inputs, output=self.output_name)\n \n-        fp16_inputs = self.get_dummy_inputs()\n-        # Reset generator in case it is used inside dummy inputs\n-        if \"generator\" in fp16_inputs:\n-            fp16_inputs[\"generator\"] = self.get_generator(0)\n-\n-        output_fp16 = pipe_fp16(**fp16_inputs, output=self.output_name)\n-\n-        output_tensor = output.float().cpu()\n-        output_fp16_tensor = output_fp16.float().cpu()\n-\n-        # Check for NaNs in outputs (can happen with tiny models in FP16)\n-        if torch.isnan(output_tensor).any() or torch.isnan(output_fp16_tensor).any():\n-            pytest.skip(\"FP16 inference produces NaN values - this is a known issue with tiny models\")\n-\n-        max_diff = numpy_cosine_similarity_distance(\n-            output_tensor.flatten().numpy(), output_fp16_tensor.flatten().numpy()\n+        assert not torch.isnan(output).any(), (\n+            f\"`{self.pipeline_class.__name__}` produced NaNs during {dtype} inference.\"\n         )\n \n-        # Check if cosine similarity is NaN (which can happen if vectors are zero or very small)\n-        if torch.isnan(torch.tensor(max_diff)):\n-            pytest.skip(\"Cosine similarity is NaN - outputs may be too small for reliable comparison\")\n-\n-        assert max_diff < expected_max_diff, f\"FP16 inference is different from FP32 inference (max_diff: {max_diff})\"\n-\n     @require_accelerator\n     def test_to_device(self):\n         pipe = self.get_pipeline().to(\"cpu\")\n \n         model_devices = [\n-            component.device.type for component in pipe.components.values() if hasattr(component, \"device\")\n+            component.device.type for component in pipe.components.values() if getattr(component, \"device\", None)\n         ]\n         assert all(device == \"cpu\" for device in model_devices), \"All pipeline components are not on CPU\"\n \n         pipe.to(torch_device)\n         model_devices = [\n-            component.device.type for component in pipe.components.values() if hasattr(component, \"device\")\n+            component.device.type for component in pipe.components.values() if getattr(component, \"device\", None)\n         ]\n         assert all(device == torch_device for device in model_devices), (\n             \"All pipeline components are not on accelerator device\""
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+scene,tag,phase,classification,seed,path
+F01_CLAP,dense,baseline,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/dense/video.mp4
+F01_CLAP,dense_seed1,sigma_reference,dense oracle analysis,1,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/dense_seed1/video.mp4
+F01_CLAP,dense_seed2,sigma_reference,dense oracle analysis,2,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/dense_seed2/video.mp4
+F01_CLAP,diagnostic_k2_analytic,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/diagnostic_k2_analytic/video.mp4
+F01_CLAP,diagnostic_k2_draft,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/diagnostic_k2_draft/video.mp4
+F01_CLAP,diagnostic_k2_mean,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/diagnostic_k2_mean/video.mp4
+F01_CLAP,diagnostic_k2_ridge,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/diagnostic_k2_ridge/video.mp4
+F01_CLAP,local_k1_best_analytic,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k1_best_analytic/video.mp4
+F01_CLAP,local_k1_direct,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k1_direct/video.mp4
+F01_CLAP,local_k1_oracle,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k1_oracle/video.mp4
+F01_CLAP,local_k1_ridge,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k1_ridge/video.mp4
+F01_CLAP,local_k2_best_analytic,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k2_best_analytic/video.mp4
+F01_CLAP,local_k2_direct,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k2_direct/video.mp4
+F01_CLAP,local_k2_oracle,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k2_oracle/video.mp4
+F01_CLAP,local_k2_ridge,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k2_ridge/video.mp4
+F01_CLAP,local_k3_best_analytic,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k3_best_analytic/video.mp4
+F01_CLAP,local_k3_direct,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k3_direct/video.mp4
+F01_CLAP,local_k3_oracle,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k3_oracle/video.mp4
+F01_CLAP,local_k3_ridge,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/local_k3_ridge/video.mp4
+F01_CLAP,replay_20_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_20_R_analytic/video.mp4
+F01_CLAP,replay_20_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_20_R_direct/video.mp4
+F01_CLAP,replay_20_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_20_R_oracle/video.mp4
+F01_CLAP,replay_20_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_20_R_ridge/video.mp4
+F01_CLAP,replay_20_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_20_S_direct/video.mp4
+F01_CLAP,replay_20_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_20_V_direct/video.mp4
+F01_CLAP,replay_20_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_20_three_oracle/video.mp4
+F01_CLAP,replay_30_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_30_R_analytic/video.mp4
+F01_CLAP,replay_30_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_30_R_direct/video.mp4
+F01_CLAP,replay_30_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_30_R_oracle/video.mp4
+F01_CLAP,replay_30_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_30_R_ridge/video.mp4
+F01_CLAP,replay_30_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_30_S_direct/video.mp4
+F01_CLAP,replay_30_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_30_V_direct/video.mp4
+F01_CLAP,replay_30_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_30_three_oracle/video.mp4
+F01_CLAP,replay_40_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_40_R_analytic/video.mp4
+F01_CLAP,replay_40_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_40_R_direct/video.mp4
+F01_CLAP,replay_40_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_40_R_oracle/video.mp4
+F01_CLAP,replay_40_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_40_R_ridge/video.mp4
+F01_CLAP,replay_40_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_40_S_direct/video.mp4
+F01_CLAP,replay_40_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_40_V_direct/video.mp4
+F01_CLAP,replay_40_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_40_three_oracle/video.mp4
+F01_CLAP,replay_50_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_50_R_analytic/video.mp4
+F01_CLAP,replay_50_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_50_R_direct/video.mp4
+F01_CLAP,replay_50_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_50_R_oracle/video.mp4
+F01_CLAP,replay_50_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_50_R_ridge/video.mp4
+F01_CLAP,replay_50_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_50_S_direct/video.mp4
+F01_CLAP,replay_50_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_50_V_direct/video.mp4
+F01_CLAP,replay_50_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/F01_CLAP/replay_50_three_oracle/video.mp4
+I02_FACE,dense,baseline,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/dense/video.mp4
+I02_FACE,dense_seed1,sigma_reference,dense oracle analysis,1,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/dense_seed1/video.mp4
+I02_FACE,dense_seed2,sigma_reference,dense oracle analysis,2,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/dense_seed2/video.mp4
+I02_FACE,diagnostic_k2_analytic,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/diagnostic_k2_analytic/video.mp4
+I02_FACE,diagnostic_k2_draft,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/diagnostic_k2_draft/video.mp4
+I02_FACE,diagnostic_k2_mean,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/diagnostic_k2_mean/video.mp4
+I02_FACE,diagnostic_k2_ridge,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/diagnostic_k2_ridge/video.mp4
+I02_FACE,local_k1_best_analytic,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k1_best_analytic/video.mp4
+I02_FACE,local_k1_direct,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k1_direct/video.mp4
+I02_FACE,local_k1_oracle,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k1_oracle/video.mp4
+I02_FACE,local_k1_ridge,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k1_ridge/video.mp4
+I02_FACE,local_k2_best_analytic,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k2_best_analytic/video.mp4
+I02_FACE,local_k2_direct,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k2_direct/video.mp4
+I02_FACE,local_k2_oracle,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k2_oracle/video.mp4
+I02_FACE,local_k2_ridge,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k2_ridge/video.mp4
+I02_FACE,local_k3_best_analytic,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k3_best_analytic/video.mp4
+I02_FACE,local_k3_direct,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k3_direct/video.mp4
+I02_FACE,local_k3_oracle,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k3_oracle/video.mp4
+I02_FACE,local_k3_ridge,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/local_k3_ridge/video.mp4
+I02_FACE,replay_20_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_20_R_analytic/video.mp4
+I02_FACE,replay_20_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_20_R_direct/video.mp4
+I02_FACE,replay_20_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_20_R_oracle/video.mp4
+I02_FACE,replay_20_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_20_R_ridge/video.mp4
+I02_FACE,replay_20_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_20_S_direct/video.mp4
+I02_FACE,replay_20_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_20_V_direct/video.mp4
+I02_FACE,replay_20_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_20_three_oracle/video.mp4
+I02_FACE,replay_30_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_30_R_analytic/video.mp4
+I02_FACE,replay_30_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_30_R_direct/video.mp4
+I02_FACE,replay_30_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_30_R_oracle/video.mp4
+I02_FACE,replay_30_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_30_R_ridge/video.mp4
+I02_FACE,replay_30_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_30_S_direct/video.mp4
+I02_FACE,replay_30_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_30_V_direct/video.mp4
+I02_FACE,replay_30_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_30_three_oracle/video.mp4
+I02_FACE,replay_40_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_40_R_analytic/video.mp4
+I02_FACE,replay_40_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_40_R_direct/video.mp4
+I02_FACE,replay_40_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_40_R_oracle/video.mp4
+I02_FACE,replay_40_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_40_R_ridge/video.mp4
+I02_FACE,replay_40_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_40_S_direct/video.mp4
+I02_FACE,replay_40_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_40_V_direct/video.mp4
+I02_FACE,replay_40_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_40_three_oracle/video.mp4
+I02_FACE,replay_50_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_50_R_analytic/video.mp4
+I02_FACE,replay_50_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_50_R_direct/video.mp4
+I02_FACE,replay_50_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_50_R_oracle/video.mp4
+I02_FACE,replay_50_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_50_R_ridge/video.mp4
+I02_FACE,replay_50_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_50_S_direct/video.mp4
+I02_FACE,replay_50_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_50_V_direct/video.mp4
+I02_FACE,replay_50_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/I02_FACE/replay_50_three_oracle/video.mp4
+T04_TEXT,dense,baseline,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/dense/video.mp4
+T04_TEXT,dense_seed1,sigma_reference,dense oracle analysis,1,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/dense_seed1/video.mp4
+T04_TEXT,dense_seed2,sigma_reference,dense oracle analysis,2,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/dense_seed2/video.mp4
+T04_TEXT,diagnostic_k2_analytic,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/diagnostic_k2_analytic/video.mp4
+T04_TEXT,diagnostic_k2_draft,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/diagnostic_k2_draft/video.mp4
+T04_TEXT,diagnostic_k2_mean,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/diagnostic_k2_mean/video.mp4
+T04_TEXT,diagnostic_k2_ridge,diagnostic,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/diagnostic_k2_ridge/video.mp4
+T04_TEXT,local_k1_best_analytic,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k1_best_analytic/video.mp4
+T04_TEXT,local_k1_direct,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k1_direct/video.mp4
+T04_TEXT,local_k1_oracle,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k1_oracle/video.mp4
+T04_TEXT,local_k1_ridge,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k1_ridge/video.mp4
+T04_TEXT,local_k2_best_analytic,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k2_best_analytic/video.mp4
+T04_TEXT,local_k2_direct,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k2_direct/video.mp4
+T04_TEXT,local_k2_oracle,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k2_oracle/video.mp4
+T04_TEXT,local_k2_ridge,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k2_ridge/video.mp4
+T04_TEXT,local_k3_best_analytic,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k3_best_analytic/video.mp4
+T04_TEXT,local_k3_direct,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k3_direct/video.mp4
+T04_TEXT,local_k3_oracle,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k3_oracle/video.mp4
+T04_TEXT,local_k3_ridge,submission,dense oracle analysis,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/local_k3_ridge/video.mp4
+T04_TEXT,replay_20_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_20_R_analytic/video.mp4
+T04_TEXT,replay_20_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_20_R_direct/video.mp4
+T04_TEXT,replay_20_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_20_R_oracle/video.mp4
+T04_TEXT,replay_20_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_20_R_ridge/video.mp4
+T04_TEXT,replay_20_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_20_S_direct/video.mp4
+T04_TEXT,replay_20_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_20_V_direct/video.mp4
+T04_TEXT,replay_20_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_20_three_oracle/video.mp4
+T04_TEXT,replay_30_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_30_R_analytic/video.mp4
+T04_TEXT,replay_30_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_30_R_direct/video.mp4
+T04_TEXT,replay_30_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_30_R_oracle/video.mp4
+T04_TEXT,replay_30_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_30_R_ridge/video.mp4
+T04_TEXT,replay_30_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_30_S_direct/video.mp4
+T04_TEXT,replay_30_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_30_V_direct/video.mp4
+T04_TEXT,replay_30_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_30_three_oracle/video.mp4
+T04_TEXT,replay_40_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_40_R_analytic/video.mp4
+T04_TEXT,replay_40_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_40_R_direct/video.mp4
+T04_TEXT,replay_40_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_40_R_oracle/video.mp4
+T04_TEXT,replay_40_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_40_R_ridge/video.mp4
+T04_TEXT,replay_40_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_40_S_direct/video.mp4
+T04_TEXT,replay_40_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_40_V_direct/video.mp4
+T04_TEXT,replay_40_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_40_three_oracle/video.mp4
+T04_TEXT,replay_50_R_analytic,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_50_R_analytic/video.mp4
+T04_TEXT,replay_50_R_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_50_R_direct/video.mp4
+T04_TEXT,replay_50_R_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_50_R_oracle/video.mp4
+T04_TEXT,replay_50_R_ridge,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_50_R_ridge/video.mp4
+T04_TEXT,replay_50_S_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_50_S_direct/video.mp4
+T04_TEXT,replay_50_V_direct,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_50_V_direct/video.mp4
+T04_TEXT,replay_50_three_oracle,replay,oracle replay,0,/mnt/afs_1/charles/experiments/context_repair_decision_20261201/jobs/T04_TEXT/replay_50_three_oracle/video.mp4

@@ -1,0 +1,182 @@
+{
+  "LLHH050_BUMP010_vs_HHH": {
+    "metrics": {
+      "画质 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "音频 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "同步 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      }
+    },
+    "invalid": [],
+    "all_48_filled_all_dimensions": false
+  },
+  "LLHH050_BUMP010_vs_HHHH": {
+    "metrics": {
+      "画质 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "音频 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "同步 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      }
+    },
+    "invalid": [],
+    "all_48_filled_all_dimensions": false
+  },
+  "LLHH050_vs_HHH": {
+    "metrics": {
+      "画质 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "音频 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "同步 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      }
+    },
+    "invalid": [],
+    "all_48_filled_all_dimensions": false
+  },
+  "LLHH050_vs_HHHH": {
+    "metrics": {
+      "画质 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "音频 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "同步 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      }
+    },
+    "invalid": [],
+    "all_48_filled_all_dimensions": false
+  },
+  "LLLH050_vs_HH": {
+    "metrics": {
+      "画质 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "音频 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "同步 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      }
+    },
+    "invalid": [],
+    "all_48_filled_all_dimensions": false
+  },
+  "LLLH050_vs_HHHH": {
+    "metrics": {
+      "画质 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "音频 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      },
+      "同步 G/S/B": {
+        "n_filled": 0,
+        "good": 0,
+        "same": 0,
+        "bad": 0,
+        "candidate_bad_rate": null,
+        "passes_bad_rate_threshold": null
+      }
+    },
+    "invalid": [],
+    "all_48_filled_all_dimensions": false
+  }
+}

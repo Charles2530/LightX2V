@@ -1,0 +1,41 @@
+[
+  {
+    "train": [
+      "I02_FACE"
+    ],
+    "validation": [
+      "F01_CLAP"
+    ],
+    "test": [
+      "T04_TEXT"
+    ],
+    "unit": "entire video/prompt",
+    "seed": 0
+  },
+  {
+    "train": [
+      "F01_CLAP"
+    ],
+    "validation": [
+      "T04_TEXT"
+    ],
+    "test": [
+      "I02_FACE"
+    ],
+    "unit": "entire video/prompt",
+    "seed": 0
+  },
+  {
+    "train": [
+      "T04_TEXT"
+    ],
+    "validation": [
+      "I02_FACE"
+    ],
+    "test": [
+      "F01_CLAP"
+    ],
+    "unit": "entire video/prompt",
+    "seed": 0
+  }
+]

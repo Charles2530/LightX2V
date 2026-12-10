@@ -1,0 +1,1 @@
+FULLCOND在无条件T2AV上重建RoPE，坐标舍入差改变数值。原任务正常退出，但不能作为单项条件消融。保留原产物，修复后完整重跑7条；默认HHHH未受影响。首次重试在移动前启动，已停止，保留task_fullcond_fixed.json；实际修复批次为task_fullcond_fixed_retry.json。

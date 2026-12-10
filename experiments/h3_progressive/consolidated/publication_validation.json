@@ -1,0 +1,255 @@
+{
+  "status": "remote_updated_to_current_skill",
+  "representative_videos": 15,
+  "figures": [
+    {
+      "file": "assets/frontier_screen.png",
+      "source": "stage5/frontier/screen_report/frontier_plot.csv",
+      "viewed": true,
+      "vector_formats": [
+        "svg",
+        "pdf"
+      ]
+    },
+    {
+      "file": "assets/vae_quality_ci.png",
+      "source": "stage5/vae_accept/quality_paired.json (category=all,10 actual CIs)",
+      "viewed": true,
+      "source_csv": "assets/vae_quality_ci.csv",
+      "vector_formats": [
+        "svg",
+        "pdf"
+      ]
+    },
+    {
+      "file": "assets/frontier_full_ci.png",
+      "source": "stage5/frontier/automatic_gate3.json primary_tests (six actual oriented CIs)",
+      "viewed": true,
+      "source_csv": "assets/frontier_full_ci.csv",
+      "source_script": "plot_frontier_full_ci.py",
+      "vector_formats": [
+        "svg",
+        "pdf"
+      ],
+      "orientation": "positive is better; LUFS absolute-deviation negated",
+      "ni_threshold_sigma": -0.5,
+      "png_dpi": 300,
+      "visual_validation": "No overlapping labels, clipped text or cropped intervals in actual rendered PNG; threshold and numeric column legible."
+    }
+  ],
+  "stage5_pending": [
+    "human GSB",
+    "mixed-request SP2 latent regression root cause",
+    "FP8 requantization merge equivalence"
+  ],
+  "remote_restructure_validation": "28 offline cases; real deletion283roots in76batches; exact final roots and all18media read back",
+  "E_full_generation": {
+    "n_pairs": 48,
+    "audit": "stage5/frontier/full_generation_audit.json",
+    "representatives_added": [
+      "T04_TEXT",
+      "I02_FACE",
+      "F01_CLAP"
+    ]
+  },
+  "offline_upload_parse": {
+    "asset_count": 18,
+    "videos": 15,
+    "figures": 3,
+    "credentials_read": false,
+    "network_used": false
+  },
+  "F_single_gpu_stack": {
+    "completed": true,
+    "configuration_rows": 18,
+    "encoded_av_pairs_equal": 10,
+    "full_rgb_pairs_equal": 6,
+    "classification": "可选",
+    "SP2_hardware_blocked": false
+  },
+  "editorial_validation": {
+    "configuration_labels_defined": true,
+    "sigma_index_mapping_source": "stage5/frontier/variants.json",
+    "manual_review_entries": [
+      {
+        "source": "stage4/review/priority_01/review_identity.json",
+        "n_pairs": 48,
+        "gsb_filled": false
+      },
+      {
+        "source": "stage5/frontier/review/review_identity.json",
+        "n_pairs": 48,
+        "gsb_filled": false
+      },
+      {
+        "source": "stage5/vae_accept/review_validation.json",
+        "n_pairs": 5,
+        "gsb_filled": false
+      }
+    ],
+    "duplicate_CI_table_removed": true,
+    "remaining_dynamic_section": null,
+    "markdown_characters": 8677,
+    "style": "lists matching current user-provided skill and experiment reference; engineering/debug prose removed",
+    "user_removed_reproduction_section_preserved": true
+  },
+  "hardware_recovery": {
+    "source": "stage5/hardware_recovery/recovery_record.json",
+    "fresh_context_probe_passed": true,
+    "PCI_reset_performed": false,
+    "original_SP2_performance_still_rejected": true,
+    "new_full_SP2_validation": "case-local18rows complete; bothGPUs idle after exit",
+    "root_cause_known": false,
+    "two_rank_collective_probe": {
+      "task_returncode": 0,
+      "resources_clear": true,
+      "resource_sample_count": 34,
+      "task_source": "stage5/vae_accept/task_collective_probe.json",
+      "resource_source": "stage5/vae_accept/resources_collective_probe.json"
+    },
+    "classification": "context recovered and communication probe passed; old SP2 stream ownership equality fails; no permanent hardware failure conclusion"
+  },
+  "G_data": {
+    "validated_trajectories": 50,
+    "total_bytes": 7970462554,
+    "timing_basis": "resource-accepted recovery batch n36 excluding first compile",
+    "steady_mean_seconds": 26.59593870283829,
+    "formal_training_steps": 0,
+    "independent_243_frame_sample": {
+      "complete": true,
+      "n": 1,
+      "bytes": 309991221,
+      "wall_s": 103.34892077744007,
+      "includes_new_shape_compile": true,
+      "steady_extrapolation": false
+    }
+  },
+  "G_lr0_dryrun": {
+    "formal_training_steps": 0,
+    "optimizer_dryrun_steps_per_rank": 11,
+    "lr0_steps": 1,
+    "small_lr_steps": 10,
+    "small_lr": 1e-06,
+    "objective": "one real student initial state, teacher final AV target plus first HHHH velocity preservation; fixed AdaLN time pair",
+    "loss_first": 1.1039385795593262,
+    "loss_final": 1.1578532457351685,
+    "all_losses_finite": true,
+    "loss_improved": false,
+    "lr0_local_parameters_bitwise_unchanged": true,
+    "max_elapsed_s": 739.6694719791412,
+    "peak_allocated_gib": 24.27911949157715,
+    "adapter_tensors": 416,
+    "adapter_bytes": 334025040,
+    "resources": {
+      "resources_clear": true,
+      "reason": "no_conflict_observed",
+      "foreign": [],
+      "sample_count": 1176,
+      "start": 33940670.955029175,
+      "end": 33941565.75633594
+    },
+    "quality_approved": false
+  },
+  "F_repaired_SP2_frozen_replay": {
+    "frames": 243,
+    "chunks": 15,
+    "all_float_equal": true,
+    "max_uint8_abs_diff": 0,
+    "complete_system_acceptance": true,
+    "system_scope": "adjacent same-case paired comparison; mixed-request issue unresolved"
+  },
+  "F_SP2_stack": {
+    "completed": true,
+    "configuration_rows": 18,
+    "encoded_av_pairs_equal": 10,
+    "full_rgb_pairs_equal": 6,
+    "resources_clear": true,
+    "sample_count": 1551,
+    "cleanup_returncode": 0,
+    "scope": "case-local adjacent paired requests only",
+    "classification": "可选"
+  },
+  "G_deployment": {
+    "separate_vs_consumer": {
+      "video": {
+        "equal": true,
+        "max_abs_diff": 0.0,
+        "relative_l2": 0.0,
+        "cosine": 0.9999999999996799
+      },
+      "audio": {
+        "equal": true,
+        "max_abs_diff": 0.0,
+        "relative_l2": 0.0,
+        "cosine": 1.0000000000000049
+      }
+    },
+    "merged_projections": 208,
+    "merged_fp8_vs_consumer": {
+      "video": {
+        "equal": false,
+        "max_abs_diff": 5.303725481033325,
+        "relative_l2": 0.2458370364697347,
+        "cosine": 0.9697311145345568
+      },
+      "audio": {
+        "equal": false,
+        "max_abs_diff": 0.6745051741600037,
+        "relative_l2": 0.23118003952659363,
+        "cosine": 0.9751527637337968
+      }
+    },
+    "adapter": "experiments/h3_progressive/stage5/train_prepare/dryrun_lora.safetensors",
+    "nonzero_adapter_projections": 208,
+    "source": "real frozen F01 seed0 124frame inference",
+    "n_prompt_seed_pairs": 1,
+    "student": "HH_c",
+    "consumer_load_succeeded": true,
+    "merged_checkpoint_exported": false,
+    "merge_scope": "Task-local in-memory dequantize+BF16 LoRA merge+qmax14 requantization; not an exactness assumption",
+    "quality_approved": false
+  },
+  "G_capacity_source": "stage5/train_prepare/capacity_matrix.json",
+  "fresh_checks": {
+    "pytest": "90 passed in 24.10s",
+    "pre_commit_all_files": "all 11 hooks passed",
+    "ruff": "33 task-local scripts passed (E402 bootstrap imports excluded)",
+    "ruff_format": "33 scripts formatted",
+    "formal_training_steps": 0,
+    "compileall": "passed"
+  },
+  "evidence_sources": {
+    "references": 120,
+    "all_present": true
+  },
+  "remote_result": {
+    "status": "succeeded",
+    "document_url": "https://oi1te0vzc7x.feishu.cn/wiki/QKpXwQmPAiCj4vkmi7Rc7Kfhnzj",
+    "revision": 529,
+    "old_roots_deleted": 75,
+    "verified_new_media": {
+      "root_blocks": 82,
+      "descendant_blocks": 550,
+      "file_blocks": 15,
+      "image_blocks": 3
+    },
+    "batches": 8
+  },
+  "remote_text_validation": {
+    "required_facts_present": [
+      "H3 加速实验汇总",
+      "23.862",
+      "20.692",
+      "12.098",
+      "50.08",
+      "739.7",
+      "24.6%",
+      "23.1%",
+      "正式训练步数为 0",
+      "混合请求状态问题"
+    ],
+    "characters": 10697,
+    "total_blocks": 591
+  },
+  "current_style_validation": "style_update_validation.json"
+}

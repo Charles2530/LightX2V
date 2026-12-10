@@ -1,0 +1,7 @@
+k,method,parameters,training_tokens,numerical_feature_rank,ridge_effective_df,matching,classification
+1,A3,9312,48000,64,31.737221975230895,"parameter-count and sample-budget matched; own extra features are redundant, effective rank not matched",posthoc model-capacity audit only; models unchanged
+1,A4,9312,48000,96,51.79767655880586,"parameter-count and sample-budget matched; own extra features are redundant, effective rank not matched",posthoc model-capacity audit only; models unchanged
+2,A3,9312,48000,64,43.345877339002456,"parameter-count and sample-budget matched; own extra features are redundant, effective rank not matched",posthoc model-capacity audit only; models unchanged
+2,A4,9312,48000,96,63.36202272018937,"parameter-count and sample-budget matched; own extra features are redundant, effective rank not matched",posthoc model-capacity audit only; models unchanged
+3,A3,9312,48000,64,47.57159325482672,"parameter-count and sample-budget matched; own extra features are redundant, effective rank not matched",posthoc model-capacity audit only; models unchanged
+3,A4,9312,48000,96,67.99604953973889,"parameter-count and sample-budget matched; own extra features are redundant, effective rank not matched",posthoc model-capacity audit only; models unchanged

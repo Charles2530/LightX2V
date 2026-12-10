@@ -1,0 +1,1396 @@
+{
+  "status": "automatic E/F/G experiments complete; human GSB and mixed-request/FP8-merge issues remain",
+  "document_url": "https://oi1te0vzc7x.feishu.cn/wiki/QKpXwQmPAiCj4vkmi7Rc7Kfhnzj",
+  "source_revision": 405,
+  "old_structure": {
+    "total_blocks": 4075,
+    "root_children": 283,
+    "heading_count": 41
+  },
+  "claims": [
+    {
+      "id": "protocol_frozen",
+      "claim": "16 prompt × 3 seed，6 T2AV、5 I2AV、5 FL2AV；1344×768/24fps",
+      "sources": [
+        "eval_set.json",
+        "stage1/eval_set_sha256.txt",
+        "stage1/noise_floor.json"
+      ],
+      "scope": "frozen set;48 pairs"
+    },
+    {
+      "id": "full_frontier",
+      "claim": "已有全集速度/质量前沿",
+      "sources": [
+        "stage3/full_report/paired_summary.json",
+        "stage3/full_report/per_sample_sigma.csv",
+        "stage3/full_comparisons.json",
+        "stage3/category_results.csv"
+      ],
+      "values": {
+        "HHHH": {
+          "n": 48,
+          "mean_wall_s": 29.867269954799365,
+          "mean_dit_s": 23.87967108662923
+        },
+        "HH": {
+          "n": 48,
+          "mean_wall_s": 17.86713173178335,
+          "mean_dit_s": 11.935314112345377,
+          "baseline_mean_wall_s": 29.867269954799365,
+          "abs_lufs_delta_mean": 2.7345402839109814,
+          "boundary_pass": 48
+        },
+        "HHH": {
+          "n": 48,
+          "mean_wall_s": 23.8281797656479,
+          "mean_dit_s": 17.891792434692384,
+          "baseline_mean_wall_s": 29.867269954799365,
+          "abs_lufs_delta_mean": 1.9257203285721367,
+          "boundary_pass": 48
+        },
+        "LLHH050": {
+          "n": 48,
+          "mean_wall_s": 20.855288734659553,
+          "mean_dit_s": 14.861384750366211,
+          "baseline_mean_wall_s": 29.867269954799365,
+          "abs_lufs_delta_mean": 4.029482905580226,
+          "boundary_pass": 48
+        },
+        "LLHH050_BUMP010": {
+          "n": 48,
+          "mean_wall_s": 20.802051461922627,
+          "mean_dit_s": 14.857321276346843,
+          "baseline_mean_wall_s": 29.867269954799365,
+          "abs_lufs_delta_mean": 3.9923584588867067,
+          "boundary_pass": 48
+        },
+        "LLLH050": {
+          "n": 48,
+          "mean_wall_s": 16.307261663489044,
+          "mean_dit_s": 10.346763282775878,
+          "baseline_mean_wall_s": 29.867269954799365,
+          "abs_lufs_delta_mean": 5.504398903525174,
+          "boundary_pass": 48
+        }
+      }
+    },
+    {
+      "id": "avoid_task_mixing",
+      "claim": "HHHH 37.2秒是243帧T2AV档，不是48条跨任务全集均值；全集均值29.867秒",
+      "sources": [
+        "stage1/feishu_baseline_report.md",
+        "stage1/baseline/*/seed_*/metrics.json",
+        "stage3/full_report/paired_summary.json"
+      ],
+      "value": 29.867269954799365
+    },
+    {
+      "id": "hh_blur",
+      "claim": "HH四项、清晰度/运动量成对统计及防模糊警示",
+      "sources": [
+        "stage4/paired_results_v2.json",
+        "stage4/anti_flags.json",
+        "stage4/anti_noise.json",
+        "stage4/decision_gate2.json"
+      ],
+      "statistics": [
+        {
+          "metric": "subject_consistency",
+          "mean_delta_sigma": -0.3462590729450811,
+          "ci95_sigma": [
+            -0.8001986073694711,
+            0.08512261043729631
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "background_consistency",
+          "mean_delta_sigma": 0.28653676284038027,
+          "ci95_sigma": [
+            -0.05681744679170446,
+            0.6450137943722712
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "musiq",
+          "mean_delta_sigma": -1.4950250036189812,
+          "ci95_sigma": [
+            -1.8732118703158085,
+            -1.1205660695139648
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "aesthetic",
+          "mean_delta_sigma": -0.640945067580334,
+          "ci95_sigma": [
+            -1.0259332729109087,
+            -0.26283583961636864
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "raft_warp_rgb_mae",
+          "mean_delta_sigma": -1.0081507006898471,
+          "ci95_sigma": [
+            -1.4060875395963315,
+            -0.662518545412696
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "highpass_temporal_mad",
+          "mean_delta_sigma": -1.4058355048057638,
+          "ci95_sigma": [
+            -1.751051774200876,
+            -1.0770772947112692
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "first_psnr_db",
+          "mean_delta_sigma": -1.3368421355548419,
+          "ci95_sigma": [
+            -1.7806740108693764,
+            -0.9039252508123394
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "last_psnr_db",
+          "mean_delta_sigma": 0.5807757455030571,
+          "ci95_sigma": [
+            0.03024691131520557,
+            1.1973363823970598
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "first_lpips_256x448",
+          "mean_delta_sigma": 0.23916225751472028,
+          "ci95_sigma": [
+            -0.34272327616922704,
+            0.7448894544284572
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "last_lpips_256x448",
+          "mean_delta_sigma": -0.44010269963191434,
+          "ci95_sigma": [
+            -0.9645295191931644,
+            0.045412771833481386
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "lufs_abs_delta",
+          "mean_delta_sigma": 0.5842710837852126,
+          "ci95_sigma": [
+            0.3877548031387854,
+            0.8452634798970483
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "true_peak_abs_delta",
+          "mean_delta_sigma": 0.435736687640522,
+          "ci95_sigma": [
+            0.2840355337984068,
+            0.6183460481847752
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "integrated_lufs",
+          "mean_delta_sigma": -0.05573900168755904,
+          "ci95_sigma": [
+            -0.3600539242735859,
+            0.1997785634828691
+          ],
+          "two_sided_equivalent": true
+        },
+        {
+          "metric": "true_peak_4x_dbtp",
+          "mean_delta_sigma": -0.08270580299311779,
+          "ci95_sigma": [
+            -0.30146866528948524,
+            0.12408322338702467
+          ],
+          "two_sided_equivalent": true
+        },
+        {
+          "metric": "lpips_deviation_from_same_seed_hhhh",
+          "mean_delta_sigma": null,
+          "ci95_sigma": null,
+          "two_sided_equivalent": null
+        },
+        {
+          "metric": "clap_similarity",
+          "mean_delta_sigma": null,
+          "ci95_sigma": null,
+          "two_sided_equivalent": null
+        },
+        {
+          "metric": "desync",
+          "mean_delta_sigma": null,
+          "ci95_sigma": null,
+          "two_sided_equivalent": null
+        },
+        {
+          "metric": "face_identity_cosine",
+          "mean_delta_sigma": null,
+          "ci95_sigma": null,
+          "two_sided_equivalent": null
+        },
+        {
+          "metric": "laplacian_log_mean",
+          "mean_delta_sigma": -1.3150810896854506,
+          "ci95_sigma": [
+            -1.641471919840784,
+            -1.0238466992919308
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "fft_high_energy_ratio",
+          "mean_delta_sigma": 0.2261968220165056,
+          "ci95_sigma": [
+            -0.24153884864496228,
+            0.8194049709345262
+          ],
+          "two_sided_equivalent": false
+        },
+        {
+          "metric": "raft_mean_flow_pixels",
+          "mean_delta_sigma": -0.3271312354066302,
+          "ci95_sigma": [
+            -0.5986754038195811,
+            -0.10176129982870875
+          ],
+          "two_sided_equivalent": false
+        }
+      ]
+    },
+    {
+      "id": "lowres_cost",
+      "claim": "P1五档网格实际步耗时；低网格0.5尚未接近最小成本；1GiB H2D带宽不是生产权重传输耗时",
+      "sources": [
+        "transfer_floor.md",
+        "stage1/transfer_floor_fit.json",
+        "stage1/hardware_transfer.json",
+        "stage1/floor/weight_transfer.json"
+      ]
+    },
+    {
+      "id": "profile_cost",
+      "claim": "低步H2D多数与计算重叠；SP2低步通信/空隙明显",
+      "sources": [
+        "breakdown.md",
+        "stage2/analysis_complete/breakdown_facts.json"
+      ],
+      "scope": "profiler diagnostic;not full request benchmark"
+    },
+    {
+      "id": "rank0_low",
+      "claim": "rank0低步调度P1请求17.645→16.485秒，输出数值不同",
+      "sources": [
+        "stage2/lowres_rank0_report.md",
+        "stage2/lowres_rank0/validation.json",
+        "stage2/lowres_rank0/LLHH050_rank0/metrics.json"
+      ],
+      "scope": "1prompt×1seed;3requests;SP2;default off"
+    },
+    {
+      "id": "audio_coupling",
+      "claim": "低步回放后切换处音频相等，仍3/7最终LUFS偏离>0.5sigma，停止B/C/D",
+      "sources": [
+        "audio_coupling.md",
+        "stage3/audio_replay_decision.json",
+        "stage3/audio_replay_report/paired_summary.json"
+      ]
+    },
+    {
+      "id": "low_signal_gate",
+      "claim": "CTRL_SUFFIX对BUMP一致性非劣未成立；扫描MUSIQ非单调，门2不满足",
+      "sources": [
+        "stage4/control_gate.json",
+        "stage4/control_comparisons.json",
+        "stage4/controls.md",
+        "decision_v2.md"
+      ],
+      "value": {
+        "n_prompt_seed_pairs": 7,
+        "complete_variants": [
+          "HH",
+          "BUMP_MATCH",
+          "CTRL_SUFFIX",
+          "CTRL_ZERO",
+          "SIGNAL_ZERO",
+          "SIGMA900",
+          "SIGMA930",
+          "SIGMA946",
+          "SIGMA970",
+          "SIGMA990",
+          "MOTION_ONLY2",
+          "MOTION_ONLY4"
+        ],
+        "suffix_noninferior_both_consistency": false,
+        "sigma_sweep_complete": true,
+        "monotonic": {
+          "subject_consistency": {
+            "values": [
+              0.87477993113654,
+              0.8922746011189052,
+              0.8987194044249398,
+              0.9156593254634312,
+              0.9398033278329032
+            ],
+            "tolerance": 0.000982321566289633,
+            "monotonic_with_tolerance": true
+          },
+          "background_consistency": {
+            "values": [
+              0.8989887918744769,
+              0.9190513747079032,
+              0.9260806015559605,
+              0.9333729914256504,
+              0.9448726092066083
+            ],
+            "tolerance": 0.0014852636123779725,
+            "monotonic_with_tolerance": true
+          },
+          "musiq": {
+            "values": [
+              65.52122858592442,
+              67.20704453332084,
+              68.77510271753583,
+              69.99689183916364,
+              67.25640181132725
+            ],
+            "tolerance": 0.31257749506931337,
+            "monotonic_with_tolerance": false
+          },
+          "lpips_deviation_from_same_seed_hhhh": {
+            "values": [
+              0.33164033408876137,
+              0.3139052860861228,
+              0.29337130707436715,
+              0.25853305041322244,
+              0.21349473051170512
+            ],
+            "tolerance": 0.0001,
+            "monotonic_with_tolerance": true
+          }
+        },
+        "subset_no_positive_signal_gate": false,
+        "full_confirmation_required": false,
+        "full_confirmation_complete": false,
+        "interpretation": "Subset control has noise and audio initialization differences. Signal-zero preserves low audio but still has joint-response changes. No subset result alone authorizes training or route closure."
+      }
+    },
+    {
+      "id": "sp2_merged_negative",
+      "claim": "通信聚合等值但更慢；五prompt单/双卡HH不等值",
+      "sources": [
+        "stage4/sp2/report.json",
+        "stage4/sp2/results.md"
+      ],
+      "scope": "P1×seed0,3requests;5prompt numeric followup"
+    },
+    {
+      "id": "vae_fp8",
+      "claim": "FP8核心块解码7条PSNR/LPIPS和P1单/SP2端到端比较",
+      "sources": [
+        "stage4/vae/decode_quality.json",
+        "stage4/vae/full_request_summary.json",
+        "stage4/vae/runtime_inventory.json",
+        "stage4/vae/lightvae_integration.json"
+      ],
+      "scope": "7prompt×seed0 replay;P1×seed0×3 requests;default off"
+    },
+    {
+      "id": "streaming",
+      "claim": "七条全RGB等值；P1完整请求HHHH37.121→36.699、HH21.929→21.456秒",
+      "sources": [
+        "stage4/vae/stream_followup/results.md",
+        "stage4/vae/stream_followup/media_validation.json",
+        "stage4/vae/stream_followup/resource_check_fp16.json",
+        "stage4/vae/stream_followup/resource_check_requests_scoped.json",
+        "stage4/vae/stream_followup/cleanup_requests_scoped.json",
+        "stage4/vae/stream_requests_sp1_scoped/report.json"
+      ],
+      "scope": "workload-scoped resource check accepted;interpreter teardown telemetry failure retained"
+    },
+    {
+      "id": "training_preflight",
+      "claim": "旧训练前置只核meta架构/312投影，BF16基座61.70GiB+rank128LoRA训练态7.73GiB",
+      "sources": [
+        "training_preflight.json",
+        "training_weight_inventory.json",
+        "training_record.md"
+      ],
+      "scope": "historical architecture/memory inventory; measured feasibility in stage5_g_feasibility"
+    },
+    {
+      "id": "exact_sigma",
+      "claim": "HH中间点video0.8571428657/audio0.75；BUMP切换按1e-3容差匹配而非精确训练点",
+      "sources": [
+        "sigma_audit.md",
+        "stage5/frontier/sigma_audit.csv",
+        "stage3/full/HH/T01_P1/seed_0/metrics.json",
+        "stage3/full/LLHH050_BUMP010/T01_P1/seed_0/metrics.json"
+      ]
+    },
+    {
+      "id": "stage5_decision",
+      "claim": "E速度门失败，F指定配对系统对照通过且保持可选，G可行性实测完成；人工GSB0，正式训练0",
+      "sources": [
+        "decision_v3.md",
+        "stage5/preregister.md",
+        "stage5/frontier/variants.json",
+        "stage5/vae_accept/preregister.md"
+      ],
+      "status": "automatic work complete; human GSB missing"
+    },
+    {
+      "id": "stage5_screen",
+      "claim": "八配置筛选均未过门，HHH_t反例全集48对六项主要指标对原HHH全部NI，但速度比1.00143>0.8，门3失败；GSB0，正式D1未启",
+      "sources": [
+        "stage5/frontier/selection.json",
+        "stage5/frontier/screen_report/summary.json",
+        "stage5/frontier/screen_report/metric_summary.csv",
+        "stage5/frontier/screen_report/per_sample_sigma.csv",
+        "stage5/frontier/screen_report/comparisons.csv",
+        "stage5/frontier/resources_screen.json",
+        "stage5/frontier/cleanup_screen.json",
+        "stage5/frontier/full_generation_audit.json",
+        "stage5/frontier/automatic_gate3.json",
+        "stage5/frontier/full_report/summary.json",
+        "stage5/frontier/full_report/comparisons.json",
+        "stage5/frontier/full_report/metric_summary.csv"
+      ],
+      "selected_for_full": [
+        "HHH_t"
+      ],
+      "selected_student_for_d1_data": "HH_c",
+      "counterexample_only": true,
+      "full_status": "complete automatic evaluation; all six primary NI vs HHH pass; speed gate fails; human GSB missing",
+      "full_generation": {
+        "n_pairs": 48,
+        "all_actual_sigmas_exact": true,
+        "mean_wall_s": 23.862180046737194,
+        "legacy_HHH_mean_wall_s": 23.8281797656479,
+        "speed_target_ratio_max": 0.8,
+        "speed_gate_pass": false,
+        "resources_clear": true,
+        "cleanup_returncode": 0
+      },
+      "full_gate3": {
+        "n_pairs": 48,
+        "mean_wall_s": 23.862180046737194,
+        "hhh_paired_mean_wall_s": 23.8281797656479,
+        "speed_ratio_vs_hhh": 1.001426893762918,
+        "speed_at_most_80_percent_hhh": false,
+        "six_primary_noninferiority": true,
+        "automatic_conditions_met": false,
+        "human_gsb_received": false,
+        "gate3_pass": false
+      },
+      "full_primary_tests": [
+        {
+          "candidate": "HHH_t",
+          "reference": "HHH",
+          "category": "all",
+          "metric": "subject_consistency",
+          "n_pairs": 48,
+          "mean_delta_candidate_minus_baseline": 0.0021536958714326224,
+          "ci95": [
+            0.0007346303823093574,
+            0.003620150033384561
+          ],
+          "bootstrap_resamples": 10000,
+          "win_rate": 0.6875,
+          "tie_rate": 0.0,
+          "higher_is_better": true,
+          "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+          "mean_delta_sigma": 0.21924550425655778,
+          "ci95_sigma": [
+            0.07478512205368348,
+            0.36853003717086025
+          ],
+          "oriented_ci_sigma": [
+            0.07478512205368348,
+            0.36853003717086025
+          ],
+          "noninferiority": true
+        },
+        {
+          "candidate": "HHH_t",
+          "reference": "HHH",
+          "category": "all",
+          "metric": "background_consistency",
+          "n_pairs": 48,
+          "mean_delta_candidate_minus_baseline": 0.002928557495276133,
+          "ci95": [
+            0.00011723746235171958,
+            0.00606918806831042
+          ],
+          "bootstrap_resamples": 10000,
+          "win_rate": 0.5208333333333334,
+          "tie_rate": 0.0,
+          "higher_is_better": true,
+          "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+          "mean_delta_sigma": 0.19717425720727003,
+          "ci95_sigma": [
+            0.00789337740281789,
+            0.4086269950822658
+          ],
+          "oriented_ci_sigma": [
+            0.00789337740281789,
+            0.4086269950822658
+          ],
+          "noninferiority": true
+        },
+        {
+          "candidate": "HHH_t",
+          "reference": "HHH",
+          "category": "all",
+          "metric": "musiq",
+          "n_pairs": 48,
+          "mean_delta_candidate_minus_baseline": 0.5244454542795817,
+          "ci95": [
+            0.06296145580708981,
+            0.9892523231605688
+          ],
+          "bootstrap_resamples": 10000,
+          "win_rate": 0.5625,
+          "tie_rate": 0.0,
+          "higher_is_better": true,
+          "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+          "mean_delta_sigma": 0.16778093834403757,
+          "ci95_sigma": [
+            0.02014267079372693,
+            0.3164822608042221
+          ],
+          "oriented_ci_sigma": [
+            0.02014267079372693,
+            0.3164822608042221
+          ],
+          "noninferiority": true
+        },
+        {
+          "candidate": "HHH_t",
+          "reference": "HHH",
+          "category": "all",
+          "metric": "aesthetic",
+          "n_pairs": 48,
+          "mean_delta_candidate_minus_baseline": 0.001431903491417567,
+          "ci95": [
+            -0.0023447798565030095,
+            0.005007091381897528
+          ],
+          "bootstrap_resamples": 10000,
+          "win_rate": 0.625,
+          "tie_rate": 0.0,
+          "higher_is_better": true,
+          "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+          "mean_delta_sigma": 0.07673258442308888,
+          "ci95_sigma": [
+            -0.1256516373981013,
+            0.26831910424019745
+          ],
+          "oriented_ci_sigma": [
+            -0.1256516373981013,
+            0.26831910424019745
+          ],
+          "noninferiority": true
+        },
+        {
+          "candidate": "HHH_t",
+          "reference": "HHH",
+          "category": "all",
+          "metric": "laplacian_log_mean",
+          "n_pairs": 48,
+          "mean_delta_candidate_minus_baseline": 4.5491921706688846e-05,
+          "ci95": [
+            2.3412038543241236e-05,
+            6.982106392156724e-05
+          ],
+          "bootstrap_resamples": 10000,
+          "win_rate": 0.75,
+          "tie_rate": 0.0,
+          "higher_is_better": true,
+          "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+          "mean_delta_sigma": 0.21340625726776805,
+          "ci95_sigma": [
+            0.10982775255649883,
+            0.3275362167820758
+          ],
+          "oriented_ci_sigma": [
+            0.10982775255649883,
+            0.3275362167820758
+          ],
+          "noninferiority": true
+        },
+        {
+          "candidate": "HHH_t",
+          "reference": "HHH",
+          "category": "all",
+          "metric": "lufs_abs_delta",
+          "n_pairs": 48,
+          "mean_delta_candidate_minus_baseline": 0.7024076846691111,
+          "ci95": [
+            0.02020118978130731,
+            1.4435884039052735
+          ],
+          "bootstrap_resamples": 10000,
+          "win_rate": 0.4375,
+          "tie_rate": 0.0,
+          "higher_is_better": false,
+          "bootstrap_unit": "prompt,seed pair; no independence claim across seeds of same prompt",
+          "mean_delta_sigma": 0.15007879079174805,
+          "ci95_sigma": [
+            0.004316254222590715,
+            0.30844195869120233
+          ],
+          "oriented_ci_sigma": [
+            -0.30844195869120233,
+            -0.004316254222590715
+          ],
+          "noninferiority": true
+        }
+      ]
+    },
+    {
+      "id": "stage5_vae_quality",
+      "claim": "96/96自动画质通过，单卡/SP2指定18行对照各6全帧RGB和10编码AV等值；SP2仅FP8比组合更快，混合请求状态未解决，分类可选",
+      "sources": [
+        "stage5/vae_accept/quality_gate.json",
+        "stage5/vae_accept/quality_paired.json",
+        "stage5/vae_accept/per_sample_quality.csv",
+        "stage5/vae_accept/worst_cases.json",
+        "stage5/vae_accept/resources_replay_HHHH.json",
+        "stage5/vae_accept/resources_replay_HH.json",
+        "stage5/vae_accept/cleanup_replay_HHHH.json",
+        "stage5/vae_accept/cleanup_replay_HH.json",
+        "stage5/vae_accept/review_validation.json",
+        "stage5/vae_accept/stacked_validation.json",
+        "stage5/vae_accept/speed_summary.csv",
+        "stage5/vae_accept/non_dit_breakdown.json",
+        "stage5/vae_accept/resources_requests_sp1.json",
+        "stage5/vae_accept/cleanup_requests_sp1.json",
+        "stage5/vae_accept/sp2_hardware_block.json",
+        "stage5/vae_accept/requests_sp1/report.json",
+        "stage5/hardware_recovery/recovery_record.json",
+        "stage5/vae_accept/sp2_decode_probe/tile_probe.json",
+        "stage5/vae_accept/sp2_decode_probe/stream_probe.json",
+        "stage5/vae_accept/sp2_decode_probe_fixed/tile_probe.json",
+        "stage5/vae_accept/sp2_decode_probe_fixed/stream_probe.json",
+        "stage5/vae_accept/sp2_decode_probe.py",
+        "stage5/vae_accept/resources_sp2_decode_probe_fixed.json",
+        "stage5/vae_accept/cleanup_sp2_decode_probe_fixed.json",
+        "stage5/vae_accept/requests_sp2_case_local/report.json",
+        "stage5/vae_accept/resources_requests_sp2_case_local.json",
+        "stage5/vae_accept/cleanup_requests_sp2_case_local.json",
+        "stage5/vae_accept/SP2_DIAGNOSIS.md"
+      ],
+      "values": {
+        "n_replay_pairs": 96,
+        "n_quality_pairs": 96,
+        "complete": true,
+        "worst_psnr_db": 50.077511243705395,
+        "min_required_psnr_db": 45,
+        "automatic_quality_pass": true,
+        "classification": "可选，自动画质与指定系统对照通过，混合请求及人工审查待核",
+        "manual_GSB_received": false,
+        "production_default_changed": false,
+        "replay_resources": [
+          {
+            "source": "HHHH",
+            "accepted": true
+          },
+          {
+            "source": "HH",
+            "accepted": true
+          }
+        ],
+        "system_acceptance_pass": true,
+        "system_acceptance_scope": "SP1 mode-major and SP2 adjacent same-case paired requests; mixed-request SP2 state regression remains unresolved",
+        "mixed_request_SP2_regression_resolved": false
+      },
+      "single_gpu_stack": {
+        "configuration_rows": 18,
+        "encoded_av_pairs": 10,
+        "encoded_av_all_equal": true,
+        "full_rgb_pairs": 6,
+        "full_rgb_all_equal": true,
+        "P1_HHHH": {
+          "fp16_s": 37.03092833608389,
+          "fp8_s": 34.537565261125565,
+          "fp8_stream_s": 33.915464639663696
+        },
+        "P1_HH": {
+          "fp16_s": 22.09141394495964,
+          "fp8_s": 19.295413613319397,
+          "fp8_stream_s": 18.743681624531746
+        },
+        "resources_clear": true,
+        "cleanup_returncode": 0
+      },
+      "SP2_stack": {
+        "performance_accepted": true,
+        "stream_numerical_verified": true,
+        "hardware_block": false,
+        "reset_supported": false,
+        "hardware_anomaly_occurred": true,
+        "fresh_context_recovery_probe_passed": true,
+        "full_retry_status": "requests_sp2_case_local complete18rows; strict numerical/resources/cleanup pass; mode-major state regression unresolved",
+        "diagnosis": {
+          "same_frozen_latent": true,
+          "projection_weight_scale_bias_hashes_match": true,
+          "quantized_linears_checked": 72,
+          "all_decoder_buffers_verified": true,
+          "same_rank_repeat_bitwise_equal": true,
+          "cross_rank_same_tile_raw_max_range": [
+            0.078369140625,
+            0.229736328125
+          ],
+          "tested_same_tiles": 4,
+          "stream_chunks": 15,
+          "chunk_uint8_max_range": [
+            6,
+            14
+          ],
+          "native_ownership": "global210 contiguous105 per rank",
+          "rejected_stream_ownership": "per-clip15 repartition changes execution rank",
+          "underlying_cross_rank_cause_uniquely_identified": false,
+          "repair": "preserve native global tile ownership",
+          "decoder_and_post_quant_parameter_buffer_hash_conflicts": [],
+          "post_quant_output_cross_rank_equal_hash": true,
+          "fixed_P1_frozen_replay": {
+            "frames": 243,
+            "chunks": 15,
+            "all_float_equal": true,
+            "max_uint8_abs_diff": 0,
+            "complete_request_acceptance": true
+          }
+        },
+        "historical_batches_performance_accepted": false,
+        "scope": "SP1 mode-major and SP2 adjacent same-case paired requests; mixed-request SP2 state regression remains unresolved",
+        "configuration_rows": 18,
+        "full_rgb_pairs_equal": 6,
+        "encoded_av_pairs_equal": 10,
+        "P1_HHHH": {
+          "fp16_s": 21.757532514631748,
+          "fp8_s": 20.299221262335777,
+          "fp8_stream_s": 20.692341901361942
+        },
+        "P1_HH": {
+          "fp16_s": 13.146585784852505,
+          "fp8_s": 11.683996714651585,
+          "fp8_stream_s": 12.09836595505476
+        },
+        "resources": {
+          "resources_clear": true,
+          "reason": "no_conflict_observed",
+          "foreign": [],
+          "sample_count": 1551,
+          "start": 33944207.5608193,
+          "end": 33945421.593078546
+        },
+        "cleanup_returncode": 0,
+        "historical_gpu1_no_process_but_busy": true,
+        "current_gpu1_no_process_but_busy": false
+      }
+    },
+    {
+      "id": "stage5_g_feasibility",
+      "claim": "50层/300投影、50+1条轨迹审计齐；124帧3档offload通过、r128全与243最低档反向OOM；11步干跑通过；consumer/separate等值，FP8重定量合并漂移",
+      "sources": [
+        "stage5/train_prepare/projection_124.json",
+        "stage5/train_prepare/block_124.json",
+        "stage5/train_prepare/resources_projection_124.json",
+        "stage5/train_prepare/resources_block_124_recovered.json",
+        "stage5/train_prepare/cpu_inventory.json",
+        "stage5/train_prepare/fsdp64attn124_summary.json",
+        "stage5/train_prepare/resources_fsdp64attn124.json",
+        "stage5/train_prepare/cleanup_fsdp64attn124.json",
+        "stage5/train_prepare/data_HH_c/report.json",
+        "stage5/train_prepare/data_HH_c/sample_000_validation.json",
+        "stage5/train_prepare/all_blocks124_gpu0_retry1.json",
+        "stage5/train_prepare/resources_all_blocks124_gpu0_retry1.json",
+        "stage5/train_prepare/cleanup_all_blocks124_gpu0_retry1.json",
+        "stage5/train_prepare/all_blocks124_summary.json",
+        "stage5/train_prepare/data_HH_c/validation_full.json",
+        "stage5/train_prepare/resources_data50_gpu0_resume1.json",
+        "stage5/train_prepare/cleanup_data50_gpu0_resume1.json",
+        "stage5/train_prepare/data_HH_c_243/validation.json",
+        "stage5/train_prepare/resources_data243_gpu0.json",
+        "stage5/train_prepare/cleanup_data243_gpu0.json",
+        "stage5/train_prepare/fsdp64attn124_offload_rank0.json",
+        "stage5/train_prepare/fsdp64attn124_offload_rank1.json",
+        "stage5/train_prepare/resources_fsdp64attn124_offload.json",
+        "stage5/train_prepare/cleanup_fsdp64attn124_offload.json",
+        "stage5/train_prepare/capacity_matrix.json",
+        "stage5/train_prepare/dryrun11_summary.json",
+        "stage5/train_prepare/adapter_validation/report.json"
+      ],
+      "formal_training_steps": 0,
+      "full_model_status": "capacity matrix, 11-step dryrun and deployment validation complete; no formal training",
+      "completed_trajectories": 50,
+      "all_layers_forward": {
+        "layers": 50,
+        "frames": 124,
+        "input_scope": "first block real capture; subsequent full-sequence layer inputs propagated by native dense",
+        "min_training_dense_vs_inference_dense_cosine": 0.9991735374599824,
+        "native_dense_vs_sage2_sla90_cosine_range": [
+          0.9607335928913922,
+          0.9999776474697875
+        ],
+        "projection_checks": 300,
+        "projection_input_scope": "first16 rows of each layer native-dense forward; not captured deployment Sage FFN activations",
+        "all_projection_forward_equal": true,
+        "all_projection_dx_relative_l2_zero": true,
+        "all50_backward_measured": false
+      },
+      "data_validation": {
+        "validated_trajectories": 50,
+        "training_steps": 0,
+        "teacher_steps_per_trajectory": 4,
+        "student_states_per_trajectory": 2,
+        "student": "HH_c",
+        "hardware_scope": "GPU0 RTX5090 during data generation; subsequent GPU1 recovery and two-rank work completed",
+        "cpu_scope": "concurrent E48 CPU evaluation",
+        "total_bytes": 7970462554,
+        "resource_accepted_trajectories": 38,
+        "interrupted_batch_content_only_trajectories": 12,
+        "resume1_new_count": 37,
+        "resume1_new_mean_seconds": 27.826593395423245,
+        "steady_excluding_first_compile_count": 36,
+        "steady_mean_seconds": 26.59593870283829,
+        "steady_median_seconds": 24.859507229179144,
+        "extrapolation_basis": "resource-accepted resume1 samples14..49 n36; excludes sample13 first compile and model loading; actual measured trajectory generation with CPU sharing, no hardware scaling",
+        "estimates": {
+          "500": {
+            "seconds": 13297.969351419144,
+            "bytes": 79704625540.0
+          },
+          "2000": {
+            "seconds": 53191.877405676576,
+            "bytes": 318818502160.0
+          }
+        },
+        "source_priority_note": "Use validated resource-accepted steady n36 estimates here; report.json raw mean includes interrupted/compile samples and is not the accepted timing estimate."
+      },
+      "independent_243_frame_data": {
+        "frames": 243,
+        "generated": 1,
+        "sha256_verified": true,
+        "teacher_student_initial_av_equal": true,
+        "all_trajectory_tensors_finite": true,
+        "student": "HH_c",
+        "video_rows": 72576,
+        "audio_rows": 810,
+        "prompt_rows": 22,
+        "packed_rows": 73408,
+        "bytes": 309991221,
+        "generation_wall_s": 103.34892077744007,
+        "timing_scope": "one real generation includes new-shape compilation, excludes model load; not steady inference benchmark",
+        "fsdp_capacity": "rank64 attention with CPU activation offload backward OOM; larger variants unrun"
+      },
+      "successful_minimum_capacity": {
+        "adapter_rank": 64,
+        "attention_only": true,
+        "num_frames": 124,
+        "activation_cpu_offload": true,
+        "n_ranks": 2,
+        "dryrun_optimizer_steps": 1,
+        "lr0_parameters_unchanged": true,
+        "loss": 1.1039385795593262,
+        "local_grad_norms": [
+          0.36971032418137156,
+          0.3811860170270193
+        ],
+        "max_forward_backward_optimizer_s": 80.5452353283763,
+        "peak_allocated_gib_each_rank": [
+          23.655601024627686,
+          23.655601024627686
+        ],
+        "peak_reserved_gib_each_rank": [
+          29.4765625,
+          29.4765625
+        ],
+        "host_maxrss_gib_each_rank": [
+          22.135459899902344,
+          22.14340591430664
+        ],
+        "objective_scope": "real D1 trajectory first student state, teacher final AV x0 target, first HHHH state velocity preservation; not all trajectory states",
+        "frozen_adaln_scope": "Captured step0/time-pair only; this dry-run cannot change timesteps without replacing all tables"
+      },
+      "minimum_capacity_without_offload": {
+        "adapter_rank": 64,
+        "attention_only": true,
+        "frames": 124,
+        "real_input": true,
+        "peak_allocated_gib_per_rank": 25.146482944488525,
+        "peak_reserved_gib_per_rank": 30.2265625,
+        "allocated_after_load_gib_per_rank": 10.235294342041016,
+        "forward_complete": false,
+        "backward_complete": false,
+        "dryrun_optimizer_steps": 0,
+        "resources_clear": true
+      },
+      "capacity_matrix": {
+        "formal_training_steps": 0,
+        "measurements": [
+          {
+            "label": "fsdp64attn124",
+            "ranks": [
+              {
+                "adapter_rank": 64,
+                "attention_only": true,
+                "num_frames": 124,
+                "activation_cpu_offload": false,
+                "status": "oom",
+                "dryrun_optimizer_steps": 0,
+                "lr0_parameters_unchanged": null,
+                "forward_backward_s": null,
+                "peak_allocated_gib": 25.146482944488525,
+                "peak_reserved_gib": 30.2265625,
+                "host_maxrss_gib": 11.252315521240234,
+                "last_phase": null,
+                "losses": null,
+                "device_rank": 0
+              },
+              {
+                "adapter_rank": 64,
+                "attention_only": true,
+                "num_frames": 124,
+                "activation_cpu_offload": false,
+                "status": "oom",
+                "dryrun_optimizer_steps": 0,
+                "lr0_parameters_unchanged": null,
+                "forward_backward_s": null,
+                "peak_allocated_gib": 25.146482944488525,
+                "peak_reserved_gib": 30.2265625,
+                "host_maxrss_gib": 11.256050109863281,
+                "last_phase": null,
+                "losses": null,
+                "device_rank": 1
+              }
+            ],
+            "resources": {
+              "resources_clear": true,
+              "reason": "no_conflict_observed",
+              "foreign": [],
+              "sample_count": 210,
+              "start": 33892943.51443605,
+              "end": 33893109.25121188
+            },
+            "cleanup_returncode": 0
+          },
+          {
+            "label": "fsdp64attn124_offload",
+            "ranks": [
+              {
+                "adapter_rank": 64,
+                "attention_only": true,
+                "num_frames": 124,
+                "activation_cpu_offload": true,
+                "status": "complete",
+                "dryrun_optimizer_steps": 1,
+                "lr0_parameters_unchanged": true,
+                "forward_backward_s": 80.54394316673279,
+                "peak_allocated_gib": 23.655601024627686,
+                "peak_reserved_gib": 29.4765625,
+                "host_maxrss_gib": 22.135459899902344,
+                "last_phase": "iteration_0_optimizer",
+                "losses": [
+                  {
+                    "iteration": 0,
+                    "lr": 0,
+                    "loss": 1.1039385795593262,
+                    "grad_norm_local": 0.36971032418137156,
+                    "video_x0_loss": 0.8393625020980835,
+                    "audio_x0_loss": 0.1907871663570404,
+                    "preserve_first_hhhh_state_loss": 0.7378891706466675
+                  }
+                ],
+                "device_rank": 0
+              },
+              {
+                "adapter_rank": 64,
+                "attention_only": true,
+                "num_frames": 124,
+                "activation_cpu_offload": true,
+                "status": "complete",
+                "dryrun_optimizer_steps": 1,
+                "lr0_parameters_unchanged": true,
+                "forward_backward_s": 80.5452353283763,
+                "peak_allocated_gib": 23.655601024627686,
+                "peak_reserved_gib": 29.4765625,
+                "host_maxrss_gib": 22.14340591430664,
+                "last_phase": "iteration_0_optimizer",
+                "losses": [
+                  {
+                    "iteration": 0,
+                    "lr": 0,
+                    "loss": 1.1039385795593262,
+                    "grad_norm_local": 0.3811860170270193,
+                    "video_x0_loss": 0.8393625020980835,
+                    "audio_x0_loss": 0.1907871663570404,
+                    "preserve_first_hhhh_state_loss": 0.7378891706466675
+                  }
+                ],
+                "device_rank": 1
+              }
+            ],
+            "resources": {
+              "resources_clear": true,
+              "reason": "no_conflict_observed",
+              "foreign": [],
+              "sample_count": 297,
+              "start": 33902864.212985694,
+              "end": 33903093.753443845
+            },
+            "cleanup_returncode": 0
+          },
+          {
+            "label": "fsdp64all124_offload",
+            "ranks": [
+              {
+                "adapter_rank": 64,
+                "attention_only": false,
+                "num_frames": 124,
+                "activation_cpu_offload": true,
+                "status": "complete",
+                "dryrun_optimizer_steps": 1,
+                "lr0_parameters_unchanged": true,
+                "forward_backward_s": 80.83176677674055,
+                "peak_allocated_gib": 26.966673851013184,
+                "peak_reserved_gib": 30.55078125,
+                "host_maxrss_gib": 22.06722640991211,
+                "last_phase": "iteration_0_optimizer",
+                "losses": [
+                  {
+                    "iteration": 0,
+                    "lr": 0,
+                    "loss": 1.1039385795593262,
+                    "grad_norm_local": 0.45569278636569277,
+                    "video_x0_loss": 0.8393625020980835,
+                    "audio_x0_loss": 0.1907871663570404,
+                    "preserve_first_hhhh_state_loss": 0.7378891706466675
+                  }
+                ],
+                "device_rank": 0
+              },
+              {
+                "adapter_rank": 64,
+                "attention_only": false,
+                "num_frames": 124,
+                "activation_cpu_offload": true,
+                "status": "complete",
+                "dryrun_optimizer_steps": 1,
+                "lr0_parameters_unchanged": true,
+                "forward_backward_s": 80.83104176074266,
+                "peak_allocated_gib": 26.966673851013184,
+                "peak_reserved_gib": 30.55078125,
+                "host_maxrss_gib": 22.068248748779297,
+                "last_phase": "iteration_0_optimizer",
+                "losses": [
+                  {
+                    "iteration": 0,
+                    "lr": 0,
+                    "loss": 1.1039385795593262,
+                    "grad_norm_local": 0.4562161752503551,
+                    "video_x0_loss": 0.8393625020980835,
+                    "audio_x0_loss": 0.1907871663570404,
+                    "preserve_first_hhhh_state_loss": 0.7378891706466675
+                  }
+                ],
+                "device_rank": 1
+              }
+            ],
+            "resources": {
+              "resources_clear": true,
+              "reason": "no_conflict_observed",
+              "foreign": [],
+              "sample_count": 301,
+              "start": 33903388.69788721,
+              "end": 33903620.02159375
+            },
+            "cleanup_returncode": 0
+          },
+          {
+            "label": "fsdp128attn124_offload",
+            "ranks": [
+              {
+                "adapter_rank": 128,
+                "attention_only": true,
+                "num_frames": 124,
+                "activation_cpu_offload": true,
+                "status": "complete",
+                "dryrun_optimizer_steps": 1,
+                "lr0_parameters_unchanged": true,
+                "forward_backward_s": 84.12376565486193,
+                "peak_allocated_gib": 24.155640602111816,
+                "peak_reserved_gib": 29.404296875,
+                "host_maxrss_gib": 22.247905731201172,
+                "last_phase": "iteration_0_optimizer",
+                "losses": [
+                  {
+                    "iteration": 0,
+                    "lr": 0,
+                    "loss": 1.1039385795593262,
+                    "grad_norm_local": 0.5207446501844514,
+                    "video_x0_loss": 0.8393625020980835,
+                    "audio_x0_loss": 0.1907871663570404,
+                    "preserve_first_hhhh_state_loss": 0.7378891706466675
+                  }
+                ],
+                "device_rank": 0
+              },
+              {
+                "adapter_rank": 128,
+                "attention_only": true,
+                "num_frames": 124,
+                "activation_cpu_offload": true,
+                "status": "complete",
+                "dryrun_optimizer_steps": 1,
+                "lr0_parameters_unchanged": true,
+                "forward_backward_s": 84.12450529634953,
+                "peak_allocated_gib": 24.155640602111816,
+                "peak_reserved_gib": 29.404296875,
+                "host_maxrss_gib": 22.191871643066406,
+                "last_phase": "iteration_0_optimizer",
+                "losses": [
+                  {
+                    "iteration": 0,
+                    "lr": 0,
+                    "loss": 1.1039385795593262,
+                    "grad_norm_local": 0.539358698278804,
+                    "video_x0_loss": 0.8393625020980835,
+                    "audio_x0_loss": 0.1907871663570404,
+                    "preserve_first_hhhh_state_loss": 0.7378891706466675
+                  }
+                ],
+                "device_rank": 1
+              }
+            ],
+            "resources": {
+              "resources_clear": true,
+              "reason": "no_conflict_observed",
+              "foreign": [],
+              "sample_count": 303,
+              "start": 33903901.564091265,
+              "end": 33904133.86858827
+            },
+            "cleanup_returncode": 0
+          },
+          {
+            "label": "fsdp128all124_offload",
+            "ranks": [
+              {
+                "adapter_rank": 128,
+                "attention_only": false,
+                "num_frames": 124,
+                "activation_cpu_offload": true,
+                "status": "oom",
+                "dryrun_optimizer_steps": 0,
+                "lr0_parameters_unchanged": null,
+                "forward_backward_s": null,
+                "peak_allocated_gib": 24.958052158355713,
+                "peak_reserved_gib": 30.23828125,
+                "host_maxrss_gib": 22.2923583984375,
+                "last_phase": "iteration_0_backward",
+                "losses": null,
+                "device_rank": 0
+              },
+              {
+                "adapter_rank": 128,
+                "attention_only": false,
+                "num_frames": 124,
+                "activation_cpu_offload": true,
+                "status": "oom",
+                "dryrun_optimizer_steps": 0,
+                "lr0_parameters_unchanged": null,
+                "forward_backward_s": null,
+                "peak_allocated_gib": 24.958052158355713,
+                "peak_reserved_gib": 30.23828125,
+                "host_maxrss_gib": 22.289764404296875,
+                "last_phase": "iteration_0_backward",
+                "losses": null,
+                "device_rank": 1
+              }
+            ],
+            "resources": {
+              "resources_clear": true,
+              "reason": "no_conflict_observed",
+              "foreign": [],
+              "sample_count": 244,
+              "start": 33904184.83645612,
+              "end": 33904372.26993001
+            },
+            "cleanup_returncode": 0
+          },
+          {
+            "label": "fsdp64attn243_offload",
+            "ranks": [
+              {
+                "adapter_rank": 64,
+                "attention_only": true,
+                "num_frames": 243,
+                "activation_cpu_offload": true,
+                "status": "oom",
+                "dryrun_optimizer_steps": 0,
+                "lr0_parameters_unchanged": null,
+                "forward_backward_s": null,
+                "peak_allocated_gib": 26.280034065246582,
+                "peak_reserved_gib": 30.27734375,
+                "host_maxrss_gib": 40.55063247680664,
+                "last_phase": "iteration_0_backward",
+                "losses": null,
+                "device_rank": 0
+              },
+              {
+                "adapter_rank": 64,
+                "attention_only": true,
+                "num_frames": 243,
+                "activation_cpu_offload": true,
+                "status": "oom",
+                "dryrun_optimizer_steps": 0,
+                "lr0_parameters_unchanged": null,
+                "forward_backward_s": null,
+                "peak_allocated_gib": 26.280034065246582,
+                "peak_reserved_gib": 30.27734375,
+                "host_maxrss_gib": 40.50655746459961,
+                "last_phase": "iteration_0_backward",
+                "losses": null,
+                "device_rank": 1
+              }
+            ],
+            "resources": {
+              "resources_clear": true,
+              "reason": "no_conflict_observed",
+              "foreign": [],
+              "sample_count": 289,
+              "start": 33904432.57350159,
+              "end": 33904653.50444571
+            },
+            "cleanup_returncode": 0
+          }
+        ],
+        "243_larger_adapters": "Not attempted after smallest rank64 attention failed in backward; single-projection transient allocation dominates. This is a measured lower-configuration failure, not a measured failure of unrun variants.",
+        "pending": [],
+        "dryrun_summary": "dryrun11_summary.json",
+        "adapter_validation": "adapter_validation/report.json"
+      },
+      "dryrun11": {
+        "formal_training_steps": 0,
+        "optimizer_dryrun_steps_per_rank": 11,
+        "lr0_steps": 1,
+        "small_lr_steps": 10,
+        "small_lr": 1e-06,
+        "objective": "one real student initial state, teacher final AV target plus first HHHH velocity preservation; fixed AdaLN time pair",
+        "loss_first": 1.1039385795593262,
+        "loss_final": 1.1578532457351685,
+        "all_losses_finite": true,
+        "loss_improved": false,
+        "lr0_local_parameters_bitwise_unchanged": true,
+        "max_elapsed_s": 739.6694719791412,
+        "peak_allocated_gib": 24.27911949157715,
+        "adapter_tensors": 416,
+        "adapter_bytes": 334025040,
+        "resources": {
+          "resources_clear": true,
+          "reason": "no_conflict_observed",
+          "foreign": [],
+          "sample_count": 1176,
+          "start": 33940670.955029175,
+          "end": 33941565.75633594
+        },
+        "quality_approved": false
+      },
+      "deployment": {
+        "separate_vs_consumer": {
+          "video": {
+            "equal": true,
+            "max_abs_diff": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 0.9999999999996799
+          },
+          "audio": {
+            "equal": true,
+            "max_abs_diff": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 1.0000000000000049
+          }
+        },
+        "merged_projections": 208,
+        "merged_fp8_vs_consumer": {
+          "video": {
+            "equal": false,
+            "max_abs_diff": 5.303725481033325,
+            "relative_l2": 0.2458370364697347,
+            "cosine": 0.9697311145345568
+          },
+          "audio": {
+            "equal": false,
+            "max_abs_diff": 0.6745051741600037,
+            "relative_l2": 0.23118003952659363,
+            "cosine": 0.9751527637337968
+          }
+        },
+        "adapter": "experiments/h3_progressive/stage5/train_prepare/dryrun_lora.safetensors",
+        "nonzero_adapter_projections": 208,
+        "source": "real frozen F01 seed0 124frame inference",
+        "n_prompt_seed_pairs": 1,
+        "student": "HH_c",
+        "consumer_load_succeeded": true,
+        "merged_checkpoint_exported": false,
+        "merge_scope": "Task-local in-memory dequantize+BF16 LoRA merge+qmax14 requantization; not an exactness assumption",
+        "quality_approved": false
+      }
+    }
+  ],
+  "tool_boundary": {
+    "source": "/root/initial/tools/feishu/feishu.py",
+    "upload": "append descendant index=-1 only",
+    "edit": "text replacement preserving block structure",
+    "delete_or_reorder_cli": false,
+    "followup": "Need task-local Docx API block restructuring;append alone does not clean old doc"
+  },
+  "noise_sigma": {
+    "subject_consistency": 0.00982321566289633,
+    "background_consistency": 0.014852636123779723,
+    "musiq": 3.1257749506931334,
+    "aesthetic": 0.01866095743005766,
+    "raft_warp_rgb_mae": 0.002733407305972963,
+    "highpass_temporal_mad": 0.0006728345867827335,
+    "integrated_lufs": 4.680259488789353,
+    "true_peak_4x_dbtp": 3.6381503401870146,
+    "first_psnr_db": 0.18926348288240086,
+    "last_psnr_db": 0.3403604944402873,
+    "first_lpips_256x448": 0.0010585601043647422,
+    "last_lpips_256x448": 0.0015105489713378997,
+    "clap_similarity": null,
+    "desync": null,
+    "face_identity_cosine": null
+  },
+  "publication": {
+    "status": "succeeded",
+    "document_url": "https://oi1te0vzc7x.feishu.cn/wiki/QKpXwQmPAiCj4vkmi7Rc7Kfhnzj",
+    "revision": 529,
+    "old_roots_deleted": 75,
+    "verified_new_media": {
+      "root_blocks": 82,
+      "descendant_blocks": 550,
+      "file_blocks": 15,
+      "image_blocks": 3
+    },
+    "batches": 8
+  }
+}

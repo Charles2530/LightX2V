@@ -1,0 +1,84 @@
+{
+  "LLHH050": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ]
+  },
+  "LLHH050_REPLAY": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_audio_mode": "replay"
+  },
+  "LLHH050_BUMP005": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_sigma_bump": 0.05,
+    "cr_extended_adaln_cache": true
+  },
+  "LLHH050_BUMP010": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_sigma_bump": 0.1,
+    "cr_extended_adaln_cache": true
+  },
+  "LLHH050_BLUR": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_upsample_blur": true
+  },
+  "LLHH050_FULLCOND": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_keep_full_condition": true
+  },
+  "LLHH050_AUDIO_RENOISE": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_audio_mode": "renoise"
+  },
+  "LLHH050_AUDIO_FREEZE": {
+    "infer_steps": 4,
+    "resolution_rate": [
+      0.5
+    ],
+    "changing_resolution_steps": [
+      2
+    ],
+    "cr_audio_mode": "freeze",
+    "cr_extended_adaln_cache": true
+  }
+}

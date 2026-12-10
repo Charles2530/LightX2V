@@ -1,0 +1,12 @@
+{
+  "report": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/第一步上下文确认与后续引导-1202-2254.md",
+  "main_table": "main_table.csv",
+  "per_prompt": "per_prompt_results.csv",
+  "decisions": "decision_table.csv",
+  "verification": "verification.json",
+  "videos": "videos/manifest.json",
+  "quality": "quality_all.csv",
+  "timings": "all_timings.json",
+  "coverage": "test_coverage.csv",
+  "split": "split.json"
+}

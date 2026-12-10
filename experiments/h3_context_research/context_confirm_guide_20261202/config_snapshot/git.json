@@ -1,0 +1,6 @@
+{
+  "commit": "71b4e9dc03ac842ab6fa0743abb0410f7506a439",
+  "branch": "spec-h3",
+  "status": " M lightx2v/common/ops/attn/__init__.py\n M lightx2v/common/ops/attn/dynamic_sparse_attn.py\n M lightx2v/common/ops/attn/sage_attn.py\n M lightx2v/models/networks/minimax_h3/infer/feature_caching/dpcache/schedule.py\n M lightx2v/models/networks/minimax_h3/weights/transformer_weights.py\n",
+  "utc": "2026-12-02 10:18:21.332185+00:00"
+}

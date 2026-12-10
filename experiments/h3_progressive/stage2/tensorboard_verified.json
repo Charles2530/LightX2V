@@ -1,0 +1,28 @@
+{
+  "plugin": "torch-tb-profiler 0.4.3",
+  "captures": [
+    {
+      "name": "sp1_low",
+      "trace": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp1_clean/rank_0/app-eeef188d8b9b4ff69322a0f82c809ce3-68d79945f9-j897d_367560.1795505856049100368.pt.trace.json.gz",
+      "plugin_has_kernel": true,
+      "operators": 151
+    },
+    {
+      "name": "sp1_high",
+      "trace": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/sp1_selected/clean/step_2_high/rank_0/app-eeef188d8b9b4ff69322a0f82c809ce3-68d79945f9-j897d_372547.1795507379738946476.pt.trace.json.gz",
+      "plugin_has_kernel": true,
+      "operators": 84
+    }
+  ],
+  "local_http_check": {
+    "status": 200,
+    "bytes": 205748,
+    "profiler_runs": [
+      "sp1_high"
+    ]
+  },
+  "server_stopped": true,
+  "logdir": "/mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/tensorboard_entry",
+  "external_browser_verified": false,
+  "command": "PYTHONPATH=/mnt/afs_1/charles/codes/5090/LightX2V-main/runtime/h3_eval/tensorboard /mnt/afs_1/charles/codes/5090/LightX2V-main/.venv_h3_runtime/bin/python -m tensorboard.main --logdir /mnt/afs_1/charles/codes/5090/LightX2V-main/experiments/h3_progressive/stage2/tensorboard_entry --host 127.0.0.1 --port 16066 --load_fast false"
+}

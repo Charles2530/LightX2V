@@ -1,0 +1,1827 @@
+[
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/STATUS.md",
+    "file": "experiments/h3_context_research/context_saturation_20261130/STATUS.md",
+    "bytes": 1688
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/SUMMARY_zh.md",
+    "file": "experiments/h3_context_research/context_saturation_20261130/SUMMARY_zh.md",
+    "bytes": 5769
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/analyze_context.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/analyze_context.py",
+    "bytes": 2602
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/analyze_sources.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/analyze_sources.py",
+    "bytes": 1411
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/analyze_uncertainty.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/analyze_uncertainty.py",
+    "bytes": 3857
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/blocks_after_experiment1.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/blocks_after_experiment1.json",
+    "bytes": 148898
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/blocks_after_experiment2.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/blocks_after_experiment2.json",
+    "bytes": 286291
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/blocks_after_experiment3.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/blocks_after_experiment3.json",
+    "bytes": 223696
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/blocks_before.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/blocks_before.json",
+    "bytes": 101381
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/bootstrap_context.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/bootstrap_context.py",
+    "bytes": 2697
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/build_context_report.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/build_context_report.py",
+    "bytes": 4330
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/build_source_report.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/build_source_report.py",
+    "bytes": 3912
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/capture_sources.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/capture_sources.py",
+    "bytes": 5932
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/config.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/config.json",
+    "bytes": 3061
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/experiment1.md",
+    "file": "experiments/h3_context_research/context_saturation_20261130/experiment1.md",
+    "bytes": 3179
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/experiment2.md",
+    "file": "experiments/h3_context_research/context_saturation_20261130/experiment2.md",
+    "bytes": 3885
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/experiment3.md",
+    "file": "experiments/h3_context_research/context_saturation_20261130/experiment3.md",
+    "bytes": 3000
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/experiment3_native.md",
+    "file": "experiments/h3_context_research/context_saturation_20261130/experiment3_native.md",
+    "bytes": 3351
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/figure_context.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/figure_context.py",
+    "bytes": 2517
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/figure_sources.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/figure_sources.py",
+    "bytes": 1548
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/figure_uncertainty.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/figure_uncertainty.py",
+    "bytes": 1861
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/insert_experiment1.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/insert_experiment1.json",
+    "bytes": 715
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/insert_experiment2.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/insert_experiment2.json",
+    "bytes": 932
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/insert_experiment3.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/insert_experiment3.json",
+    "bytes": 653
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/issues.md",
+    "file": "experiments/h3_context_research/context_saturation_20261130/issues.md",
+    "bytes": 507
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/metadata.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/metadata.json",
+    "bytes": 486
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/outline.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/outline.json",
+    "bytes": 12774
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/outline_preinsert.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/outline_preinsert.json",
+    "bytes": 12774
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/outline_preinsert2.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/outline_preinsert2.json",
+    "bytes": 17497
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/outline_preinsert3.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/outline_preinsert3.json",
+    "bytes": 15329
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/outline_source3_correction.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/outline_source3_correction.json",
+    "bytes": 21303
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/quality_check.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/quality_check.py",
+    "bytes": 2191
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/replay_sources.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/replay_sources.py",
+    "bytes": 4335
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/repository_readonly_manifest.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/repository_readonly_manifest.json",
+    "bytes": 489630
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/run_branches.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/run_branches.py",
+    "bytes": 7787
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/run_interventions.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/run_interventions.py",
+    "bytes": 9318
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/scientific_verification.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/scientific_verification.json",
+    "bytes": 5980
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/source3_correction_dryrun.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/source3_correction_dryrun.json",
+    "bytes": 2632
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/source_correction_notice.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/source_correction_notice.json",
+    "bytes": 416
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/verification.json",
+    "file": "experiments/h3_context_research/context_saturation_20261130/verification.json",
+    "bytes": 19725
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_saturation_20261130/verify_results.py",
+    "file": "experiments/h3_context_research/context_saturation_20261130/verify_results.py",
+    "bytes": 1452
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/README.md",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/README.md",
+    "bytes": 19797
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/STATUS.md",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/STATUS.md",
+    "bytes": 634
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/archive_sigma.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/archive_sigma.py",
+    "bytes": 1276
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/branch_mean_pixel_error.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/branch_mean_pixel_error.csv",
+    "bytes": 26835
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/branch_mean_pixels.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/branch_mean_pixels.py",
+    "bytes": 2703
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/common.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/common.py",
+    "bytes": 1977
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/config.json",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/config.json",
+    "bytes": 3061
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/decode.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/decode.py",
+    "bytes": 4977
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/decoder_reference_check.json",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/decoder_reference_check.json",
+    "bytes": 461
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/evaluate.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/evaluate.py",
+    "bytes": 7910
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/extra_regions.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/extra_regions.py",
+    "bytes": 3865
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/figures.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/figures.py",
+    "bytes": 5715
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/issues.md",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/issues.md",
+    "bytes": 1098
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/local_video_manifest.json",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/local_video_manifest.json",
+    "bytes": 1617
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/metadata.json",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/metadata.json",
+    "bytes": 1133
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/phase5_decision.json",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/phase5_decision.json",
+    "bytes": 1473
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/prepare.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/prepare.py",
+    "bytes": 9108
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/quality_all.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/quality_all.csv",
+    "bytes": 157349
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/replay_curves.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/replay_curves.csv",
+    "bytes": 6298
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/replay_figures.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/replay_figures.py",
+    "bytes": 6633
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/replay_latent.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/replay_latent.csv",
+    "bytes": 9811
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/replay_quality.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/replay_quality.csv",
+    "bytes": 18193
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/report.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/report.py",
+    "bytes": 22521
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/repository_manifest.json",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/repository_manifest.json",
+    "bytes": 489607
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/risk_statistics.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/risk_statistics.py",
+    "bytes": 10487
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/seed_sigma.json",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/seed_sigma.json",
+    "bytes": 755
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/source_files.json",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/source_files.json",
+    "bytes": 15762
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/spatial_figures.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/spatial_figures.py",
+    "bytes": 2858
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/submission_error_table.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/submission_error_table.csv",
+    "bytes": 23346
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/submissions.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/submissions.py",
+    "bytes": 14145
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/submissions_latent.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/submissions_latent.csv",
+    "bytes": 39356
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/submissions_latent_regions.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/submissions_latent_regions.csv",
+    "bytes": 84524
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/validation.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/validation.csv",
+    "bytes": 2479
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/verification.json",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/verification.json",
+    "bytes": 28341
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/verify.py",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/verify.py",
+    "bytes": 11752
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/video_manifest.csv",
+    "file": "experiments/h3_context_research/context_confirmation_20261201/video_manifest.csv",
+    "bytes": 30395
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/README.md",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/README.md",
+    "bytes": 18488
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/STATUS.md",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/STATUS.md",
+    "bytes": 916
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/action_curves.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/action_curves.csv",
+    "bytes": 75456
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/action_curves.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/action_curves.py",
+    "bytes": 1512
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/action_ratios.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/action_ratios.csv",
+    "bytes": 17392
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/add_head_replays.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/add_head_replays.py",
+    "bytes": 5507
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/analyze_predictors.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/analyze_predictors.py",
+    "bytes": 7968
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/archive_sigma.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/archive_sigma.py",
+    "bytes": 1276
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/capture_hidden.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/capture_hidden.py",
+    "bytes": 5634
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/code_manifest.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/code_manifest.json",
+    "bytes": 2040
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/common.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/common.py",
+    "bytes": 1977
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/config.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/config.json",
+    "bytes": 3061
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/decode.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/decode.py",
+    "bytes": 4977
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/diagnose_heads.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/diagnose_heads.py",
+    "bytes": 5586
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/environment_cpu.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/environment_cpu.json",
+    "bytes": 190
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/evaluate.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/evaluate.py",
+    "bytes": 7910
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/experiment_protocol.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/experiment_protocol.json",
+    "bytes": 1582
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/export_distances.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/export_distances.py",
+    "bytes": 1938
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/head_action_ratios.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/head_action_ratios.csv",
+    "bytes": 7824
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/head_feature_audit.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/head_feature_audit.json",
+    "bytes": 1025
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/head_features.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/head_features.py",
+    "bytes": 2659
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/head_metrics.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/head_metrics.csv",
+    "bytes": 91972
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/head_paired_gains.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/head_paired_gains.csv",
+    "bytes": 43919
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/head_replay_curves.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/head_replay_curves.csv",
+    "bytes": 7306
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/head_replay_latent.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/head_replay_latent.csv",
+    "bytes": 24431
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/identity_checks.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/identity_checks.csv",
+    "bytes": 1194
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/input_audit.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/input_audit.json",
+    "bytes": 1181
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/issues.md",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/issues.md",
+    "bytes": 1628
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/local_quality_table.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/local_quality_table.csv",
+    "bytes": 141428
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/local_video_manifest.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/local_video_manifest.json",
+    "bytes": 2073
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/local_videos.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/local_videos.py",
+    "bytes": 4851
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/make_replays.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/make_replays.py",
+    "bytes": 8977
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/make_report.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/make_report.py",
+    "bytes": 3907
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/metadata.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/metadata.json",
+    "bytes": 1133
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/oracle_gain.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/oracle_gain.json",
+    "bytes": 1399
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/oracle_gate.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/oracle_gate.json",
+    "bytes": 7668
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/oracle_gate.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/oracle_gate.py",
+    "bytes": 2019
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/oracle_targets.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/oracle_targets.json",
+    "bytes": 3140
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/plot_results.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/plot_results.py",
+    "bytes": 8099
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/predictor_errors.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/predictor_errors.csv",
+    "bytes": 417335
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/predictors.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/predictors.py",
+    "bytes": 4303
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/prepare.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/prepare.py",
+    "bytes": 9108
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/quadrant_statistics.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/quadrant_statistics.csv",
+    "bytes": 34159
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/quality_all.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/quality_all.csv",
+    "bytes": 304820
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/replay_core.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/replay_core.py",
+    "bytes": 4178
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/replay_curves.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/replay_curves.csv",
+    "bytes": 14502
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/replay_latent.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/replay_latent.csv",
+    "bytes": 42767
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/replay_results.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/replay_results.csv",
+    "bytes": 72119
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/repository_manifest.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/repository_manifest.json",
+    "bytes": 489607
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/risk_metrics.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/risk_metrics.csv",
+    "bytes": 27812
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/seed_sigma.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/seed_sigma.json",
+    "bytes": 709
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/setup_analysis.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/setup_analysis.py",
+    "bytes": 2607
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/source_files.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/source_files.json",
+    "bytes": 15762
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/splits.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/splits.json",
+    "bytes": 540
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/stage_decision.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/stage_decision.json",
+    "bytes": 38417
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/train_heads.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/train_heads.py",
+    "bytes": 12314
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/training_history.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/training_history.csv",
+    "bytes": 2250
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/validation.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/validation.csv",
+    "bytes": 2479
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/verification.json",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/verification.json",
+    "bytes": 45530
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/verify.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/verify.py",
+    "bytes": 9885
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/video_manifest.csv",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/video_manifest.csv",
+    "bytes": 53857
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/contextual_repair_20261201/write_readme.py",
+    "file": "experiments/h3_context_research/contextual_repair_20261201/write_readme.py",
+    "bytes": 20536
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/STATUS.md",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/STATUS.md",
+    "bytes": 765
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/aggregate.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/aggregate.py",
+    "bytes": 10602
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/audit.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/audit.json",
+    "bytes": 60756
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/audit.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/audit.py",
+    "bytes": 6466
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/commands.sh",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/commands.sh",
+    "bytes": 788
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/common.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/common.py",
+    "bytes": 1977
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/config.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/config.json",
+    "bytes": 3061
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/data_files.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/data_files.csv",
+    "bytes": 30738
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/decision.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/decision.json",
+    "bytes": 2289
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/decision_report.md",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/decision_report.md",
+    "bytes": 31090
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/decision_table.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/decision_table.csv",
+    "bytes": 1366
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/decode.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/decode.py",
+    "bytes": 4977
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/diagnostic_jobs.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/diagnostic_jobs.py",
+    "bytes": 1747
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/enrich.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/enrich.py",
+    "bytes": 1234
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/equal_quality_budget.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/equal_quality_budget.csv",
+    "bytes": 5504
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/error_intervals.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/error_intervals.py",
+    "bytes": 1666
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/evaluate.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/evaluate.py",
+    "bytes": 7910
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/failure_counts.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/failure_counts.json",
+    "bytes": 127
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/figures.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/figures.py",
+    "bytes": 8727
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/fit_predictors.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/fit_predictors.py",
+    "bytes": 4124
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/historical_head_feature_audit.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/historical_head_feature_audit.json",
+    "bytes": 1025
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/historical_head_metrics.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/historical_head_metrics.csv",
+    "bytes": 91972
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/historical_online_results.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/historical_online_results.csv",
+    "bytes": 11439
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/historical_training_history.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/historical_training_history.csv",
+    "bytes": 2250
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/identity_checks.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/identity_checks.json",
+    "bytes": 2891
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/issues.md",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/issues.md",
+    "bytes": 1518
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/large_low_union.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/large_low_union.json",
+    "bytes": 585
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/local_video.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/local_video.py",
+    "bytes": 3537
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/local_videos.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/local_videos.json",
+    "bytes": 1186
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/make_jobs.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/make_jobs.py",
+    "bytes": 10761
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/method_comparison.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/method_comparison.csv",
+    "bytes": 96483
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/method_predictors.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/method_predictors.py",
+    "bytes": 4796
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/metrics.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/metrics.csv",
+    "bytes": 1197699
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/predictor_choices.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/predictor_choices.json",
+    "bytes": 1071
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/predictor_metrics.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/predictor_metrics.csv",
+    "bytes": 1088476
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/predictors.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/predictors.py",
+    "bytes": 4303
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/quality_all.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/quality_all.csv",
+    "bytes": 172763
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/region_figures.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/region_figures.py",
+    "bytes": 2696
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/replay_core.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/replay_core.py",
+    "bytes": 4178
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/replay_curves.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/replay_curves.csv",
+    "bytes": 18305
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/replay_latent.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/replay_latent.csv",
+    "bytes": 44887
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/report.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/report.py",
+    "bytes": 23218
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/ridge_training.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/ridge_training.csv",
+    "bytes": 1833
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/risk.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/risk.py",
+    "bytes": 5904
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/risk_by_region.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/risk_by_region.csv",
+    "bytes": 30519
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/risk_metrics.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/risk_metrics.csv",
+    "bytes": 33421
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/risk_report.md",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/risk_report.md",
+    "bytes": 6338
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/score_predictors.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/score_predictors.py",
+    "bytes": 5307
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/seed_sigma.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/seed_sigma.json",
+    "bytes": 567
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/source_ranking.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/source_ranking.csv",
+    "bytes": 1872
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/splits.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/splits.json",
+    "bytes": 771
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/stage2_to_jobs.sh",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/stage2_to_jobs.sh",
+    "bytes": 303
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/supplement.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/supplement.py",
+    "bytes": 4224
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/sync_eval.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/sync_eval.py",
+    "bytes": 2777
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/sync_results.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/sync_results.csv",
+    "bytes": 11237
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/temporal_alignment.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/temporal_alignment.csv",
+    "bytes": 711
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/verification.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/verification.json",
+    "bytes": 23106
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/verify.py",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/verify.py",
+    "bytes": 9854
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/video_manifest.csv",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/video_manifest.csv",
+    "bytes": 23055
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_repair_decision_20261201/config_snapshot/git.json",
+    "file": "experiments/h3_context_research/context_repair_decision_20261201/config_snapshot/git.json",
+    "bytes": 784
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/ISSUES.md",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/ISSUES.md",
+    "bytes": 4685
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/PROTOCOL.md",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/PROTOCOL.md",
+    "bytes": 6239
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/README.md",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/README.md",
+    "bytes": 14919
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/active_curves.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/active_curves.csv",
+    "bytes": 4160
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/aggregate.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/aggregate.py",
+    "bytes": 23369
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/calibration_sensitivity.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/calibration_sensitivity.csv",
+    "bytes": 8606
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/calibration_sensitivity.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/calibration_sensitivity.py",
+    "bytes": 3844
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/commands.sh",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/commands.sh",
+    "bytes": 984
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/commit_coverage_by_region.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/commit_coverage_by_region.csv",
+    "bytes": 11102
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/common.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/common.py",
+    "bytes": 1949
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/config.json",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/config.json",
+    "bytes": 3061
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/coverage_by_region.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/coverage_by_region.py",
+    "bytes": 1956
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/decision_report.md",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/decision_report.md",
+    "bytes": 14919
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/decision_table.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/decision_table.csv",
+    "bytes": 760
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/decode.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/decode.py",
+    "bytes": 4765
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/evaluate.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/evaluate.py",
+    "bytes": 7615
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/extended_metrics.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/extended_metrics.py",
+    "bytes": 6047
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/extended_quality.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/extended_quality.csv",
+    "bytes": 13253
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/features.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/features.py",
+    "bytes": 3261
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/figures.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/figures.py",
+    "bytes": 8509
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/finalize.sh",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/finalize.sh",
+    "bytes": 2069
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/local_videos.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/local_videos.py",
+    "bytes": 2091
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/make_fixed_masks.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/make_fixed_masks.py",
+    "bytes": 2382
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/method_comparison.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/method_comparison.csv",
+    "bytes": 16574
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/offline.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/offline.py",
+    "bytes": 15427
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/offline_complete.json",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/offline_complete.json",
+    "bytes": 242
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/offline_metrics.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/offline_metrics.csv",
+    "bytes": 32829
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/online_scheduler.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/online_scheduler.py",
+    "bytes": 4922
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/paired_analysis.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/paired_analysis.py",
+    "bytes": 4854
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/paired_comparison.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/paired_comparison.csv",
+    "bytes": 21163
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/paired_latency.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/paired_latency.csv",
+    "bytes": 385
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/policy_profile.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/policy_profile.csv",
+    "bytes": 4235
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/profile_policy.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/profile_policy.py",
+    "bytes": 3132
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/quality_all.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/quality_all.csv",
+    "bytes": 48234
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/quality_comparisons.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/quality_comparisons.csv",
+    "bytes": 53524
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/quality_comparisons.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/quality_comparisons.py",
+    "bytes": 2486
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/quality_runner.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/quality_runner.py",
+    "bytes": 1691
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/real_timing_summary.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/real_timing_summary.csv",
+    "bytes": 12579
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/recompute_ci.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/recompute_ci.py",
+    "bytes": 1654
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/run_online.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/run_online.py",
+    "bytes": 7243
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/safe_coverage.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/safe_coverage.csv",
+    "bytes": 4915
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/shared_self_control.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/shared_self_control.py",
+    "bytes": 4512
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/sync_eval.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/sync_eval.py",
+    "bytes": 2639
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/sync_results.csv",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/sync_results.csv",
+    "bytes": 7265
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/verification.json",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/verification.json",
+    "bytes": 54063
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/verify.py",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/verify.py",
+    "bytes": 9665
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/video_manifest.json",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/video_manifest.json",
+    "bytes": 7770
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/config_snapshot/config.json",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/config_snapshot/config.json",
+    "bytes": 3061
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_vs_history_20261202/final/config_snapshot/git.json",
+    "file": "experiments/h3_context_research/context_vs_history_20261202/config_snapshot/git.json",
+    "bytes": 384
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/ISSUES.md",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/ISSUES.md",
+    "bytes": 1007
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/PROTOCOL.md",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/PROTOCOL.md",
+    "bytes": 4981
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/README.md",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/README.md",
+    "bytes": 2668
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/a1_native_development.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/a1_native_development.csv",
+    "bytes": 20189
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/a1_native_test.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/a1_native_test.csv",
+    "bytes": 9863
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/a1_native_thresholds.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/a1_native_thresholds.json",
+    "bytes": 344
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/active_curves.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/active_curves.csv",
+    "bytes": 19578
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/after_pilot.sh",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/after_pilot.sh",
+    "bytes": 3520
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/aggregate_results.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/aggregate_results.py",
+    "bytes": 12599
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/all_timings.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/all_timings.json",
+    "bytes": 925513
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/analyze_pilot.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/analyze_pilot.py",
+    "bytes": 6197
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/bootstrap.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/bootstrap.py",
+    "bytes": 3713
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/calibrate_guided.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/calibrate_guided.py",
+    "bytes": 2092
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/calibration_coverage.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/calibration_coverage.csv",
+    "bytes": 11600
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/candidate_metrics.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/candidate_metrics.csv",
+    "bytes": 186141
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/candidates.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/candidates.py",
+    "bytes": 7204
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/capacity_audit.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/capacity_audit.csv",
+    "bytes": 1281
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/capacity_audit.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/capacity_audit.py",
+    "bytes": 1465
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/closed_draft_effect.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/closed_draft_effect.csv",
+    "bytes": 36250
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/collect.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/collect.py",
+    "bytes": 5521
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/commit_precision.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/commit_precision.csv",
+    "bytes": 137558
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/common.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/common.py",
+    "bytes": 2835
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/compare_mechanisms.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/compare_mechanisms.py",
+    "bytes": 2760
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/conclusions.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/conclusions.py",
+    "bytes": 8265
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config.json",
+    "bytes": 3061
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/continue_closed.sh",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/continue_closed.sh",
+    "bytes": 1239
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/coverage.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/coverage.py",
+    "bytes": 7249
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/decision_conditions.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/decision_conditions.csv",
+    "bytes": 964
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/decision_table.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/decision_table.csv",
+    "bytes": 1225
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/decode.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/decode.py",
+    "bytes": 4773
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/delivery_verification.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/delivery_verification.json",
+    "bytes": 443
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/development_coverage.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/development_coverage.csv",
+    "bytes": 2339233
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/development_coverage_curves.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/development_coverage_curves.csv",
+    "bytes": 2187229
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/evaluate.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/evaluate.py",
+    "bytes": 7941
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/extend_calibration.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/extend_calibration.py",
+    "bytes": 5153
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/extended_metrics.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/extended_metrics.py",
+    "bytes": 6068
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/extended_quality.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/extended_quality.csv",
+    "bytes": 58151
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/figures.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/figures.py",
+    "bytes": 6403
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/final_evaluate.sh",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/final_evaluate.sh",
+    "bytes": 2268
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/final_recommendation.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/final_recommendation.json",
+    "bytes": 414
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/finalize_log.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/finalize_log.py",
+    "bytes": 325
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/finish_artifacts.sh",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/finish_artifacts.sh",
+    "bytes": 460
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/fit_candidates.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/fit_candidates.py",
+    "bytes": 7823
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/frozen_parameters.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/frozen_parameters.json",
+    "bytes": 5517
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/guide.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/guide.py",
+    "bytes": 5166
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/guide_numeric_validation.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/guide_numeric_validation.json",
+    "bytes": 397
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/guided_verifier_calibration.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/guided_verifier_calibration.json",
+    "bytes": 429
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/heldout_mechanism_comparison.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/heldout_mechanism_comparison.csv",
+    "bytes": 46104
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/heldout_mechanisms.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/heldout_mechanisms.py",
+    "bytes": 3898
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/heldout_predictor_intervals.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/heldout_predictor_intervals.csv",
+    "bytes": 21536
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/local_videos.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/local_videos.py",
+    "bytes": 2146
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/main_table.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/main_table.csv",
+    "bytes": 18147
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/mechanism_comparison.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/mechanism_comparison.csv",
+    "bytes": 25262
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/metric_notes.md",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/metric_notes.md",
+    "bytes": 3734
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/monitor.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/monitor.py",
+    "bytes": 748
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/musiq_backend_check.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/musiq_backend_check.json",
+    "bytes": 246
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/musiq_backend_check.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/musiq_backend_check.py",
+    "bytes": 1498
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/musiq_loader.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/musiq_loader.py",
+    "bytes": 710
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/musiq_reference_cpu.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/musiq_reference_cpu.json",
+    "bytes": 99
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/musiq_reference_cpu.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/musiq_reference_cpu.py",
+    "bytes": 859
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/paired_guidance_intervals.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/paired_guidance_intervals.csv",
+    "bytes": 13027
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/paired_intervals.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/paired_intervals.py",
+    "bytes": 2146
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/paired_latency.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/paired_latency.csv",
+    "bytes": 3218
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/paired_method_summary.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/paired_method_summary.csv",
+    "bytes": 4984
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/paired_verification.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/paired_verification.json",
+    "bytes": 3939
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/per_prompt_results.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/per_prompt_results.csv",
+    "bytes": 133511
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/pilot.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/pilot.py",
+    "bytes": 6720
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/pilot_metrics.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/pilot_metrics.csv",
+    "bytes": 479012
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/pilot_parameters.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/pilot_parameters.json",
+    "bytes": 4526
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/prepare_controls.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/prepare_controls.py",
+    "bytes": 1723
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/prepare_pilot_quality.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/prepare_pilot_quality.py",
+    "bytes": 1868
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/prepare_quality.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/prepare_quality.py",
+    "bytes": 5790
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/quality_all.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/quality_all.csv",
+    "bytes": 113535
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/quality_failures.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/quality_failures.csv",
+    "bytes": 15085
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/quality_frontier.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/quality_frontier.csv",
+    "bytes": 18098
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/quality_frontier.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/quality_frontier.py",
+    "bytes": 2425
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/quality_runner.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/quality_runner.py",
+    "bytes": 1774
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/reference_baseline.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/reference_baseline.py",
+    "bytes": 2836
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/report.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/report.py",
+    "bytes": 13670
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/report_path.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/report_path.json",
+    "bytes": 213
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/result_index.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/result_index.json",
+    "bytes": 446
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/reuse_test.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/reuse_test.py",
+    "bytes": 1189
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/row_budget_attribution.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/row_budget_attribution.csv",
+    "bytes": 12302
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/run_closed.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/run_closed.py",
+    "bytes": 8333
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/runtime.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/runtime.py",
+    "bytes": 901
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/same_budget_comparison.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/same_budget_comparison.csv",
+    "bytes": 8295
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/scheduler.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/scheduler.py",
+    "bytes": 9280
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/screened_parameters.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/screened_parameters.json",
+    "bytes": 5322
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/select_first.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/select_first.py",
+    "bytes": 1291
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/split.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/split.json",
+    "bytes": 17556
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/sync_eval.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/sync_eval.py",
+    "bytes": 2651
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/sync_results.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/sync_results.csv",
+    "bytes": 7238
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/test_candidate_metrics.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/test_candidate_metrics.csv",
+    "bytes": 90136
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/test_coverage.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/test_coverage.csv",
+    "bytes": 1435101
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/test_coverage_curves.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/test_coverage_curves.csv",
+    "bytes": 1074733
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/texture_coverage.csv",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/texture_coverage.csv",
+    "bytes": 31138
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/texture_coverage.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/texture_coverage.py",
+    "bytes": 2515
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/thresholds.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/thresholds.json",
+    "bytes": 3336
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/tolerances.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/tolerances.json",
+    "bytes": 541
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/trajectory_manifest.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/trajectory_manifest.json",
+    "bytes": 7711
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/verification.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/verification.json",
+    "bytes": 1195
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/verify_final.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/verify_final.py",
+    "bytes": 6137
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/verify_guide.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/verify_guide.py",
+    "bytes": 2441
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/verify_paired.py",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/verify_paired.py",
+    "bytes": 1085
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/video_manifest.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/video_manifest.json",
+    "bytes": 230798
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/visual_checks.md",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/visual_checks.md",
+    "bytes": 800
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/第一步上下文确认与后续引导-1202-2252.md",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/第一步上下文确认与后续引导-1202-2252.md",
+    "bytes": 20596
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/第一步上下文确认与后续引导-1202-2254.md",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/第一步上下文确认与后续引导-1202-2254.md",
+    "bytes": 22540
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config_snapshot/config.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config_snapshot/config.json",
+    "bytes": 3061
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config_snapshot/split.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config_snapshot/split.json",
+    "bytes": 17556
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config_snapshot/frozen_parameters.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config_snapshot/frozen_parameters.json",
+    "bytes": 5517
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config_snapshot/thresholds.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config_snapshot/thresholds.json",
+    "bytes": 3336
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config_snapshot/tolerances.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config_snapshot/tolerances.json",
+    "bytes": 541
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config_snapshot/dependency_versions.txt",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config_snapshot/dependency_versions.txt",
+    "bytes": 10405
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config_snapshot/versions.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config_snapshot/versions.json",
+    "bytes": 47
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config_snapshot/git.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config_snapshot/git.json",
+    "bytes": 431
+  },
+  {
+    "source": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/config_snapshot/document_versions.json",
+    "file": "experiments/h3_context_research/context_confirm_guide_20261202/config_snapshot/document_versions.json",
+    "bytes": 656
+  }
+]

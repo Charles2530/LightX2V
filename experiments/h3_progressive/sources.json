@@ -1,0 +1,15 @@
+{
+  "selflift": {
+    "url": "https://arxiv.org/html/2609.02036",
+    "retrieved": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "vllm": {
+    "url": "https://vllm.ai/blog/2026-09-01-minimax-h3-production-serving",
+    "retrieved": true
+  },
+  "turbo_sla": {
+    "url": "https://huggingface.co/lightx2v/Minimax-h3-Turbo-SLA/raw/main/README.md",
+    "retrieved": true
+  }
+}

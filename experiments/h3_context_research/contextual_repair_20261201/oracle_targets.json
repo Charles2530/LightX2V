@@ -1,0 +1,102 @@
+{
+  "format": "per-scene per-step compressed npz under data/<scene>/k<k>.npz",
+  "keys": [
+    "mean",
+    "V",
+    "B",
+    "R",
+    "L",
+    "S",
+    "*_raw",
+    "*_log1p",
+    "*_raw_log1p"
+  ],
+  "branch_count": 8,
+  "total_branches": 72,
+  "identity": [
+    {
+      "scene": "T04_TEXT",
+      "k": 1,
+      "max_abs_raw": 1.4210854715202004e-14,
+      "mean_abs_raw": 1.522285628925792e-15,
+      "max_relative": 4.4295487346486084e-16,
+      "mean_relative": 8.387527637112217e-17,
+      "max_abs_normalized": 1.3020952023586997e-16
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 2,
+      "max_abs_raw": 1.0658141036401503e-14,
+      "mean_abs_raw": 6.842864568629941e-16,
+      "max_relative": 4.635625418094901e-16,
+      "mean_relative": 8.252824758011863e-17,
+      "max_abs_normalized": 9.765714017690247e-17
+    },
+    {
+      "scene": "T04_TEXT",
+      "k": 3,
+      "max_abs_raw": 3.774758283725532e-15,
+      "mean_abs_raw": 2.4379748660791506e-16,
+      "max_relative": 4.633634773980548e-16,
+      "mean_relative": 8.268120661067249e-17,
+      "max_abs_normalized": 3.4586903812652955e-17
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 1,
+      "max_abs_raw": 1.4210854715202004e-14,
+      "mean_abs_raw": 7.30647557679508e-16,
+      "max_relative": 4.474493943541131e-16,
+      "mean_relative": 8.276134391863351e-17,
+      "max_abs_normalized": 1.2371384304027633e-16
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 2,
+      "max_abs_raw": 1.4210854715202004e-14,
+      "mean_abs_raw": 3.232324600124604e-16,
+      "max_relative": 4.703572346779353e-16,
+      "mean_relative": 8.253891919399697e-17,
+      "max_abs_normalized": 1.2371384304027633e-16
+    },
+    {
+      "scene": "I02_FACE",
+      "k": 3,
+      "max_abs_raw": 3.552713678800501e-15,
+      "mean_abs_raw": 1.733480764714777e-16,
+      "max_relative": 4.3411473568697725e-16,
+      "mean_relative": 8.323754071543458e-17,
+      "max_abs_normalized": 3.092846076006908e-17
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 1,
+      "max_abs_raw": 2.842170943040401e-14,
+      "mean_abs_raw": 8.436843625651182e-16,
+      "max_relative": 4.609296520210667e-16,
+      "mean_relative": 8.199500482495794e-17,
+      "max_abs_normalized": 2.4344292983930453e-16
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 2,
+      "max_abs_raw": 1.4210854715202004e-14,
+      "mean_abs_raw": 3.568038185800636e-16,
+      "max_relative": 4.2727478795921163e-16,
+      "mean_relative": 8.200366329741395e-17,
+      "max_abs_normalized": 1.2172146491965226e-16
+    },
+    {
+      "scene": "F01_CLAP",
+      "k": 3,
+      "max_abs_raw": 4.440892098500626e-15,
+      "mean_abs_raw": 2.0080261456186357e-16,
+      "max_relative": 4.3951252587196075e-16,
+      "mean_relative": 8.293276790031261e-17,
+      "max_abs_normalized": 3.803795778739133e-17
+    }
+  ],
+  "risk_metrics": "reused numerically identical prior analysis;1000 paired token bootstrap; per-scene per-k globalL75 labels",
+  "source_metrics": "/mnt/afs_1/charles/experiments/context_confirmation_20261201/statistics",
+  "k_to_snapshot": "k1/2/3 = snapshots0/1/2; S3=L3 and S contains future draft"
+}

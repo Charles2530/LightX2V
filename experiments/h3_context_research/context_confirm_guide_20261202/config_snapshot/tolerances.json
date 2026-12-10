@@ -1,0 +1,25 @@
+{
+  "calibration_direct_error_quantiles": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "values": {
+    "1": [
+      0.004678554367274046,
+      0.006974639371037483,
+      0.010986789129674435
+    ],
+    "2": [
+      0.004678554367274046,
+      0.006974639371037483,
+      0.010986789129674435
+    ],
+    "3": [
+      0.004678554367274046,
+      0.006974639371037483,
+      0.010986789129674435
+    ]
+  },
+  "normalization": "per-token mean-channel MSE / current draft norm median squared divided96; scale fixed across candidates at same decision"
+}

@@ -1,0 +1,15 @@
+{
+  "diffusers_revision": "f112184d8b888456b66e2f68e2b79c698cb5de39",
+  "huggingface_hub": "2.4.0",
+  "base_parameters": 33122992896,
+  "adapter_rank": 128,
+  "adapter_alpha_from_deployment": 128,
+  "matched_adapter_projections": 312,
+  "adapter_parameters": 691798016,
+  "base_bf16_gib": 61.69638204574585,
+  "lora_weights_grad_adam_fp32_gib": 7.7314453125,
+  "two_gpu_total_gib": 63.685546875,
+  "numerical_parity_verified": false,
+  "training_steps": 0,
+  "conclusion": "Architecture and adapter shape contracts pass. Full-GPU two-card training has insufficient headroom for activations/all-gathers; CPU offload or a different sharding/quantized-training path is required. No repair checkpoint has been trained."
+}

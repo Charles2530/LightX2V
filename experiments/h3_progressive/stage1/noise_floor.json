@@ -1,0 +1,295 @@
+{
+  "samples": 48,
+  "metrics": [
+    {
+      "metric": "subject_consistency",
+      "n_complete_prompts": 16,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.0031443344621470775,
+        "F02_RAMEN": 0.011284103417025303,
+        "F03_BAKERY": 0.011403647454002878,
+        "F04_SHIP": 0.003378421487293918,
+        "F05_STATIC_FACE": 0.005667119718246404,
+        "I01_P5": 0.00558593815235876,
+        "I02_FACE": 0.0008800146266333382,
+        "I03_ANIMAL": 0.004913566548227521,
+        "I04_BAKERY": 0.020713017367934943,
+        "I05_SHIP": 0.015015498391323935,
+        "T01_P1": 0.005288576260068732,
+        "T02_P2": 0.016853629595779667,
+        "T03_FACE": 0.0034872081774605093,
+        "T04_TEXT": 0.001640339231711266,
+        "T05_FUR": 0.011867234942428428,
+        "T06_CONCERT": 0.007404529534559203
+      },
+      "pooled_within_prompt_seed_std": 0.00982321566289633,
+      "equivalence_half_width": 0.004911607831448165
+    },
+    {
+      "metric": "background_consistency",
+      "n_complete_prompts": 16,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.0027126736794970273,
+        "F02_RAMEN": 0.0014644943900186114,
+        "F03_BAKERY": 0.02672064250512825,
+        "F04_SHIP": 0.0015339782096018128,
+        "F05_STATIC_FACE": 0.028909633778571264,
+        "I01_P5": 0.006500959005712543,
+        "I02_FACE": 0.00608207201317039,
+        "I03_ANIMAL": 0.0047609394077607866,
+        "I04_BAKERY": 0.028376799441292514,
+        "I05_SHIP": 0.0106501867745339,
+        "T01_P1": 0.0139416666485582,
+        "T02_P2": 0.023782279584203026,
+        "T03_FACE": 0.009502293526160775,
+        "T04_TEXT": 0.004331898736903084,
+        "T05_FUR": 0.008662326685283966,
+        "T06_CONCERT": 0.0018289735067101936
+      },
+      "pooled_within_prompt_seed_std": 0.014852636123779723,
+      "equivalence_half_width": 0.007426318061889862
+    },
+    {
+      "metric": "musiq",
+      "n_complete_prompts": 16,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.4830023386873247,
+        "F02_RAMEN": 3.1378519215998324,
+        "F03_BAKERY": 1.3159192209032393,
+        "F04_SHIP": 0.40956240037500125,
+        "F05_STATIC_FACE": 0.3012154116996343,
+        "I01_P5": 0.24769060069778406,
+        "I02_FACE": 0.08804358625086622,
+        "I03_ANIMAL": 3.244177588153892,
+        "I04_BAKERY": 1.4980428485568695,
+        "I05_SHIP": 1.8708999770091599,
+        "T01_P1": 1.7087287605893293,
+        "T02_P2": 2.0825418560961992,
+        "T03_FACE": 4.4416967302759955,
+        "T04_TEXT": 4.873308626631316,
+        "T05_FUR": 1.4172993789664066,
+        "T06_CONCERT": 8.67043913093779
+      },
+      "pooled_within_prompt_seed_std": 3.1257749506931334,
+      "equivalence_half_width": 1.5628874753465667
+    },
+    {
+      "metric": "aesthetic",
+      "n_complete_prompts": 16,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.006175390835446067,
+        "F02_RAMEN": 0.008851052641970714,
+        "F03_BAKERY": 0.003365594246934886,
+        "F04_SHIP": 0.005400189635082403,
+        "F05_STATIC_FACE": 0.03433779568223966,
+        "I01_P5": 0.005050567945242608,
+        "I02_FACE": 0.013199562418317207,
+        "I03_ANIMAL": 0.008941931222087316,
+        "I04_BAKERY": 0.02834012009600762,
+        "I05_SHIP": 0.0035584796563717168,
+        "T01_P1": 0.016390729168808175,
+        "T02_P2": 0.024300767786494988,
+        "T03_FACE": 0.03549097556774212,
+        "T04_TEXT": 0.024054919292169737,
+        "T05_FUR": 0.007094580058690069,
+        "T06_CONCERT": 0.019808239939474608
+      },
+      "pooled_within_prompt_seed_std": 0.01866095743005766,
+      "equivalence_half_width": 0.00933047871502883
+    },
+    {
+      "metric": "raft_warp_rgb_mae",
+      "n_complete_prompts": 16,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.0005279065846628965,
+        "F02_RAMEN": 0.0033385304612204565,
+        "F03_BAKERY": 0.0019005822435865006,
+        "F04_SHIP": 0.0007700283631209,
+        "F05_STATIC_FACE": 0.00011174517404174412,
+        "I01_P5": 0.0006226827759282036,
+        "I02_FACE": 0.000204299325085116,
+        "I03_ANIMAL": 0.002096884097872993,
+        "I04_BAKERY": 0.0009434206196511976,
+        "I05_SHIP": 0.001267025555962579,
+        "T01_P1": 0.001771434717164725,
+        "T02_P2": 0.005994379234897292,
+        "T03_FACE": 0.0010830991171254236,
+        "T04_TEXT": 0.0003048159471464726,
+        "T05_FUR": 0.00671820825070221,
+        "T06_CONCERT": 0.003333082709417807
+      },
+      "pooled_within_prompt_seed_std": 0.002733407305972963,
+      "equivalence_half_width": 0.0013667036529864814
+    },
+    {
+      "metric": "highpass_temporal_mad",
+      "n_complete_prompts": 16,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 4.156174404361808e-05,
+        "F02_RAMEN": 0.00011156261466479915,
+        "F03_BAKERY": 0.0003186456792151224,
+        "F04_SHIP": 0.00010388023023242521,
+        "F05_STATIC_FACE": 5.791609524017716e-05,
+        "I01_P5": 0.00012783546186469896,
+        "I02_FACE": 2.5545612263527577e-05,
+        "I03_ANIMAL": 0.000386127636394804,
+        "I04_BAKERY": 0.0005086686071962572,
+        "I05_SHIP": 0.0004969839636624471,
+        "T01_P1": 0.00012456187946631908,
+        "T02_P2": 0.0007620401570808519,
+        "T03_FACE": 0.0004200119892577589,
+        "T04_TEXT": 6.631319549308591e-05,
+        "T05_FUR": 0.000840404726559219,
+        "T06_CONCERT": 0.002226727134703943
+      },
+      "pooled_within_prompt_seed_std": 0.0006728345867827335,
+      "equivalence_half_width": 0.00033641729339136674
+    },
+    {
+      "metric": "integrated_lufs",
+      "n_complete_prompts": 16,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.7042747876730487,
+        "F02_RAMEN": 1.1431091958211357,
+        "F03_BAKERY": 3.016376376735973,
+        "F04_SHIP": 1.0682830309886016,
+        "F05_STATIC_FACE": 1.533350764225645,
+        "I01_P5": 5.833412696421232,
+        "I02_FACE": 0.3589731240201707,
+        "I03_ANIMAL": 0.45540738834463435,
+        "I04_BAKERY": 1.7052272287291281,
+        "I05_SHIP": 1.7686797737554092,
+        "T01_P1": 1.4651519402460678,
+        "T02_P2": 0.4776314844197452,
+        "T03_FACE": 4.102970367077269,
+        "T04_TEXT": 3.1165842522835567,
+        "T05_FUR": 16.18226954583889,
+        "T06_CONCERT": 2.212360415112774
+      },
+      "pooled_within_prompt_seed_std": 4.680259488789353,
+      "equivalence_half_width": 2.3401297443946767
+    },
+    {
+      "metric": "true_peak_4x_dbtp",
+      "n_complete_prompts": 16,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.19452743642918888,
+        "F02_RAMEN": 0.6202394184310973,
+        "F03_BAKERY": 0.7103869822267213,
+        "F04_SHIP": 0.44434781059366385,
+        "F05_STATIC_FACE": 1.699651682955592,
+        "I01_P5": 12.940081905998264,
+        "I02_FACE": 1.7467768554549765,
+        "I03_ANIMAL": 1.0110912734577793,
+        "I04_BAKERY": 1.1233157978712798,
+        "I05_SHIP": 0.9101172914166871,
+        "T01_P1": 0.28291419265301393,
+        "T02_P2": 0.560431142276033,
+        "T03_FACE": 0.48490573755788424,
+        "T04_TEXT": 0.3792436190225999,
+        "T05_FUR": 4.153568605164911,
+        "T06_CONCERT": 4.0162341209520465
+      },
+      "pooled_within_prompt_seed_std": 3.6381503401870146,
+      "equivalence_half_width": 1.8190751700935073
+    },
+    {
+      "metric": "first_psnr_db",
+      "n_complete_prompts": 10,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.2674365417100919,
+        "F02_RAMEN": 0.1454200507186947,
+        "F03_BAKERY": 0.2497163065350549,
+        "F04_SHIP": 0.17463729284929935,
+        "F05_STATIC_FACE": 0.22767202585876678,
+        "I01_P5": 0.07627179298728053,
+        "I02_FACE": 0.05564741224967584,
+        "I03_ANIMAL": 0.05127877315876825,
+        "I04_BAKERY": 0.2998378326589484,
+        "I05_SHIP": 0.13928437100818827
+      },
+      "pooled_within_prompt_seed_std": 0.18926348288240086,
+      "equivalence_half_width": 0.09463174144120043
+    },
+    {
+      "metric": "last_psnr_db",
+      "n_complete_prompts": 5,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.16584348816759328,
+        "F02_RAMEN": 0.6298796923936375,
+        "F03_BAKERY": 0.11913715782476995,
+        "F04_SHIP": 0.36328107779308166,
+        "F05_STATIC_FACE": 0.0938458180401178
+      },
+      "pooled_within_prompt_seed_std": 0.3403604944402873,
+      "equivalence_half_width": 0.17018024722014366
+    },
+    {
+      "metric": "first_lpips_256x448",
+      "n_complete_prompts": 10,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.0014020844738101275,
+        "F02_RAMEN": 0.0005657604943452767,
+        "F03_BAKERY": 0.0008339195701531254,
+        "F04_SHIP": 0.00022641291584423964,
+        "F05_STATIC_FACE": 0.0010985499828577647,
+        "I01_P5": 0.0003582924025505348,
+        "I02_FACE": 0.0016291724404639961,
+        "I03_ANIMAL": 0.0016916312014818727,
+        "I04_BAKERY": 0.001056086983341073,
+        "I05_SHIP": 0.0004544890420913833
+      },
+      "pooled_within_prompt_seed_std": 0.0010585601043647422,
+      "equivalence_half_width": 0.0005292800521823711
+    },
+    {
+      "metric": "last_lpips_256x448",
+      "n_complete_prompts": 5,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {
+        "F01_CLAP": 0.0015484276391423402,
+        "F02_RAMEN": 0.00045241848259553824,
+        "F03_BAKERY": 0.0009836212292685263,
+        "F04_SHIP": 0.0007492122788170497,
+        "F05_STATIC_FACE": 0.0026977121002060246
+      },
+      "pooled_within_prompt_seed_std": 0.0015105489713378997,
+      "equivalence_half_width": 0.0007552744856689498
+    },
+    {
+      "metric": "clap_similarity",
+      "n_complete_prompts": 0,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {},
+      "pooled_within_prompt_seed_std": null,
+      "equivalence_half_width": null
+    },
+    {
+      "metric": "desync",
+      "n_complete_prompts": 0,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {},
+      "pooled_within_prompt_seed_std": null,
+      "equivalence_half_width": null
+    },
+    {
+      "metric": "face_identity_cosine",
+      "n_complete_prompts": 0,
+      "seeds_per_prompt": 3,
+      "std_by_prompt": {},
+      "pooled_within_prompt_seed_std": null,
+      "equivalence_half_width": null
+    }
+  ]
+}

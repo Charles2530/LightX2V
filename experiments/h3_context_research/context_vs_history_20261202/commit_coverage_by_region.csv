@@ -1,0 +1,109 @@
+scene,method,k,region,region_tokens,native_new,extra_new,extra_fraction_region,extra_fraction_full,net_earlier_token_steps,saves_one_forward,saves_two_forwards,classification
+T04_TEXT,freeze,2,all,72576,0,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,freeze,2,sign,14256,0,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,freeze,2,background,31104,0,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,freeze,3,all,72576,42880,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,freeze,3,sign,14256,5892,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,freeze,3,background,31104,23840,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,B,2,all,72576,0,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,B,2,sign,14256,0,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,B,2,background,31104,0,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,B,3,all,72576,42880,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,B,3,sign,14256,5892,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,B,3,background,31104,23840,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,C,2,all,72576,0,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,C,2,sign,14256,0,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,C,2,background,31104,0,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,C,3,all,72576,42880,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,C,3,sign,14256,5892,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,C,3,background,31104,23840,0,0.0,0.0,0,0,0,real inference
+T04_TEXT,A_matched,2,all,72576,0,2944,0.04056437313556671,0.04056437313556671,3207,2681,263,controlled real inference; exact common mask
+T04_TEXT,A_matched,2,sign,14256,0,218,0.015291807241737843,0.0030037479009479284,223,213,5,controlled real inference; exact common mask
+T04_TEXT,A_matched,2,background,31104,0,1741,0.05597350746393204,0.023988645523786545,1884,1598,143,controlled real inference; exact common mask
+T04_TEXT,A_matched,3,all,72576,39936,3072,0.042328041046857834,0.042328041046857834,3072,3072,0,controlled real inference; exact common mask
+T04_TEXT,A_matched,3,sign,14256,5636,990,0.0694444477558136,0.0136408731341362,990,990,0,controlled real inference; exact common mask
+T04_TEXT,A_matched,3,background,31104,22131,574,0.01845421828329563,0.007908950559794903,574,574,0,controlled real inference; exact common mask
+T04_TEXT,B_matched,2,all,72576,0,2944,0.04056437313556671,0.04056437313556671,3207,2681,263,controlled real inference; exact common mask
+T04_TEXT,B_matched,2,sign,14256,0,218,0.015291807241737843,0.0030037479009479284,223,213,5,controlled real inference; exact common mask
+T04_TEXT,B_matched,2,background,31104,0,1741,0.05597350746393204,0.023988645523786545,1884,1598,143,controlled real inference; exact common mask
+T04_TEXT,B_matched,3,all,72576,39936,3072,0.042328041046857834,0.042328041046857834,3072,3072,0,controlled real inference; exact common mask
+T04_TEXT,B_matched,3,sign,14256,5636,990,0.0694444477558136,0.0136408731341362,990,990,0,controlled real inference; exact common mask
+T04_TEXT,B_matched,3,background,31104,22131,574,0.01845421828329563,0.007908950559794903,574,574,0,controlled real inference; exact common mask
+T04_TEXT,C_matched,2,all,72576,0,2944,0.04056437313556671,0.04056437313556671,3207,2681,263,controlled real inference; exact common mask
+T04_TEXT,C_matched,2,sign,14256,0,218,0.015291807241737843,0.0030037479009479284,223,213,5,controlled real inference; exact common mask
+T04_TEXT,C_matched,2,background,31104,0,1741,0.05597350746393204,0.023988645523786545,1884,1598,143,controlled real inference; exact common mask
+T04_TEXT,C_matched,3,all,72576,39936,3072,0.042328041046857834,0.042328041046857834,3072,3072,0,controlled real inference; exact common mask
+T04_TEXT,C_matched,3,sign,14256,5636,990,0.0694444477558136,0.0136408731341362,990,990,0,controlled real inference; exact common mask
+T04_TEXT,C_matched,3,background,31104,22131,574,0.01845421828329563,0.007908950559794903,574,574,0,controlled real inference; exact common mask
+I02_FACE,freeze,2,all,57456,33904,0,0.0,0.0,0,0,0,real inference
+I02_FACE,freeze,2,mouth,1140,34,0,0.0,0.0,0,0,0,real inference
+I02_FACE,freeze,2,background,24624,24079,0,0.0,0.0,0,0,0,real inference
+I02_FACE,freeze,3,all,57456,0,0,0.0,0.0,0,0,0,real inference
+I02_FACE,freeze,3,mouth,1140,0,0,0.0,0.0,0,0,0,real inference
+I02_FACE,freeze,3,background,24624,0,0,0.0,0.0,0,0,0,real inference
+I02_FACE,B,2,all,57456,33904,0,0.0,0.0,0,0,0,real inference
+I02_FACE,B,2,mouth,1140,34,0,0.0,0.0,0,0,0,real inference
+I02_FACE,B,2,background,24624,24079,0,0.0,0.0,0,0,0,real inference
+I02_FACE,B,3,all,57456,0,0,0.0,0.0,0,0,0,real inference
+I02_FACE,B,3,mouth,1140,0,0,0.0,0.0,0,0,0,real inference
+I02_FACE,B,3,background,24624,0,0,0.0,0.0,0,0,0,real inference
+I02_FACE,C,2,all,57456,33904,0,0.0,0.0,0,0,0,real inference
+I02_FACE,C,2,mouth,1140,34,0,0.0,0.0,0,0,0,real inference
+I02_FACE,C,2,background,24624,24079,0,0.0,0.0,0,0,0,real inference
+I02_FACE,C,3,all,57456,0,0,0.0,0.0,0,0,0,real inference
+I02_FACE,C,3,mouth,1140,0,0,0.0,0.0,0,0,0,real inference
+I02_FACE,C,3,background,24624,0,0,0.0,0.0,0,0,0,real inference
+I02_FACE,A_matched,2,all,57456,33904,2048,0.03564466908574104,0.03564466908574104,4096,0,2048,controlled real inference; exact common mask
+I02_FACE,A_matched,2,mouth,1140,34,22,0.019298246130347252,0.0003829016932286322,44,0,22,controlled real inference; exact common mask
+I02_FACE,A_matched,2,background,24624,24079,127,0.0051575698889791965,0.0022103870287537575,254,0,127,controlled real inference; exact common mask
+I02_FACE,A_matched,3,all,57456,0,2048,0.03564466908574104,0.03564466908574104,2048,2048,0,controlled real inference; exact common mask
+I02_FACE,A_matched,3,mouth,1140,0,50,0.04385964944958687,0.0008702311315573752,50,50,0,controlled real inference; exact common mask
+I02_FACE,A_matched,3,background,24624,0,37,0.0015025991015136242,0.0006439710268750787,37,37,0,controlled real inference; exact common mask
+I02_FACE,B_matched,2,all,57456,33904,2048,0.03564466908574104,0.03564466908574104,4096,0,2048,controlled real inference; exact common mask
+I02_FACE,B_matched,2,mouth,1140,34,22,0.019298246130347252,0.0003829016932286322,44,0,22,controlled real inference; exact common mask
+I02_FACE,B_matched,2,background,24624,24079,127,0.0051575698889791965,0.0022103870287537575,254,0,127,controlled real inference; exact common mask
+I02_FACE,B_matched,3,all,57456,0,2048,0.03564466908574104,0.03564466908574104,2048,2048,0,controlled real inference; exact common mask
+I02_FACE,B_matched,3,mouth,1140,0,50,0.04385964944958687,0.0008702311315573752,50,50,0,controlled real inference; exact common mask
+I02_FACE,B_matched,3,background,24624,0,37,0.0015025991015136242,0.0006439710268750787,37,37,0,controlled real inference; exact common mask
+I02_FACE,C_matched,2,all,57456,33904,2048,0.03564466908574104,0.03564466908574104,4096,0,2048,controlled real inference; exact common mask
+I02_FACE,C_matched,2,mouth,1140,34,22,0.019298246130347252,0.0003829016932286322,44,0,22,controlled real inference; exact common mask
+I02_FACE,C_matched,2,background,24624,24079,127,0.0051575698889791965,0.0022103870287537575,254,0,127,controlled real inference; exact common mask
+I02_FACE,C_matched,3,all,57456,0,2048,0.03564466908574104,0.03564466908574104,2048,2048,0,controlled real inference; exact common mask
+I02_FACE,C_matched,3,mouth,1140,0,50,0.04385964944958687,0.0008702311315573752,50,50,0,controlled real inference; exact common mask
+I02_FACE,C_matched,3,background,24624,0,37,0.0015025991015136242,0.0006439710268750787,37,37,0,controlled real inference; exact common mask
+F01_CLAP,freeze,2,all,37296,21936,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,freeze,2,hands,6216,75,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,freeze,2,background,15984,15394,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,freeze,3,all,37296,0,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,freeze,3,hands,6216,0,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,freeze,3,background,15984,0,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,B,2,all,37296,21936,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,B,2,hands,6216,75,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,B,2,background,15984,15394,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,B,3,all,37296,0,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,B,3,hands,6216,0,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,B,3,background,15984,0,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,C,2,all,37296,21936,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,C,2,hands,6216,75,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,C,2,background,15984,15394,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,C,3,all,37296,0,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,C,3,hands,6216,0,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,C,3,background,15984,0,0,0.0,0.0,0,0,0,real inference
+F01_CLAP,A_matched,2,all,37296,21936,1024,0.027456028386950493,0.027456028386950493,2048,0,1024,controlled real inference; exact common mask
+F01_CLAP,A_matched,2,hands,6216,75,336,0.054054055362939835,0.009009009227156639,672,0,336,controlled real inference; exact common mask
+F01_CLAP,A_matched,2,background,15984,15394,48,0.0030030030757188797,0.001287001301534474,96,0,48,controlled real inference; exact common mask
+F01_CLAP,A_matched,3,all,37296,0,1024,0.027456028386950493,0.027456028386950493,1024,1024,0,controlled real inference; exact common mask
+F01_CLAP,A_matched,3,hands,6216,0,504,0.0810810774564743,0.013513513840734959,504,504,0,controlled real inference; exact common mask
+F01_CLAP,A_matched,3,background,15984,0,2,0.0001251251233043149,5.362505544326268e-05,2,2,0,controlled real inference; exact common mask
+F01_CLAP,B_matched,2,all,37296,21936,1024,0.027456028386950493,0.027456028386950493,2048,0,1024,controlled real inference; exact common mask
+F01_CLAP,B_matched,2,hands,6216,75,336,0.054054055362939835,0.009009009227156639,672,0,336,controlled real inference; exact common mask
+F01_CLAP,B_matched,2,background,15984,15394,48,0.0030030030757188797,0.001287001301534474,96,0,48,controlled real inference; exact common mask
+F01_CLAP,B_matched,3,all,37296,0,1024,0.027456028386950493,0.027456028386950493,1024,1024,0,controlled real inference; exact common mask
+F01_CLAP,B_matched,3,hands,6216,0,504,0.0810810774564743,0.013513513840734959,504,504,0,controlled real inference; exact common mask
+F01_CLAP,B_matched,3,background,15984,0,2,0.0001251251233043149,5.362505544326268e-05,2,2,0,controlled real inference; exact common mask
+F01_CLAP,C_matched,2,all,37296,21936,1024,0.027456028386950493,0.027456028386950493,2048,0,1024,controlled real inference; exact common mask
+F01_CLAP,C_matched,2,hands,6216,75,336,0.054054055362939835,0.009009009227156639,672,0,336,controlled real inference; exact common mask
+F01_CLAP,C_matched,2,background,15984,15394,48,0.0030030030757188797,0.001287001301534474,96,0,48,controlled real inference; exact common mask
+F01_CLAP,C_matched,3,all,37296,0,1024,0.027456028386950493,0.027456028386950493,1024,1024,0,controlled real inference; exact common mask
+F01_CLAP,C_matched,3,hands,6216,0,504,0.0810810774564743,0.013513513840734959,504,504,0,controlled real inference; exact common mask
+F01_CLAP,C_matched,3,background,15984,0,2,0.0001251251233043149,5.362505544326268e-05,2,2,0,controlled real inference; exact common mask

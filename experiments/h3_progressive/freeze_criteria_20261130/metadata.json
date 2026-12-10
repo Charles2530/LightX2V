@@ -1,0 +1,22 @@
+{
+  "source_directory": "/mnt/afs_1/charles/experiments/context_saturation_20261130",
+  "seed": 0,
+  "baseline": "four-step Euler H3 FP8 merged Turbo-SLA / 90% Sage2 / patch Linear / LightVAE",
+  "branch": "spec-h3",
+  "head": "71b4e9dc03ac842ab6fa0743abb0410f7506a439",
+  "freeze_after_forwards": [
+    2,
+    3
+  ],
+  "target_cumulative_budgets": [
+    0.3,
+    0.5
+  ],
+  "per_active_fraction_formula": "per-scene binary search p under native1024 bucket rounding; same p at two verification forwards; exact common counts saved in calibration.json",
+  "d23_offline": "fixed dense x0 step2-to-step3 norm, retrospective for k1/k2; also report causal adjacent score k2=d12,k3=d23",
+  "risk": "mean branch squared L2 to current draft / median dense-final token norm squared",
+  "oracle": "squared L2 dense-final to current draft / same normalization",
+  "online_probes": "4 next-grid-node single-forward renoise probes, original packed context at next sigma; shared deterministic noise seeds across B/C/D",
+  "extra_cost": "included in net DiT and net request speedup for every method including corrected submission D",
+  "no_git_commit_or_push": true
+}

@@ -1,0 +1,8 @@
+{
+  "choice": "停止把本轮Repair/Guide作为通用主贡献，保留现有token freeze",
+  "scoped_quality_case": "first-step reference blend on shared-reference ship family",
+  "new_speed_gain": false,
+  "ordinary_background_safe_commit": false,
+  "guide_extra_token_steps": 0,
+  "report": "/mnt/afs_1/charles/experiments/context_confirm_guide_20261202/第一步上下文确认与后续引导-1202-2254.md"
+}

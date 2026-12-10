@@ -1,0 +1,23 @@
+{
+  "baseline_samples_verified": 48,
+  "frozen_manifest_unchanged": true,
+  "final_latent_max_abs_diff_video": 0,
+  "final_latent_max_abs_diff_audio": 0,
+  "quality_samples": 48,
+  "flow_samples": 48,
+  "contact_sheets": 16,
+  "floor_requests": 15,
+  "phase1_complete": true,
+  "phase2_optimizations_complete": false,
+  "phase3_gate": "not_started",
+  "training_checkpoint": null,
+  "missing_metrics": [
+    "CLAP",
+    "Synchformer DeSync",
+    "face identity"
+  ],
+  "manual_GSB": "baseline-repeat pair only; actual candidate comparison deferred until stage 3",
+  "phase1_measurement_and_eval_core_complete": true,
+  "full_candidate_blind_materials_complete": false,
+  "stage3_candidates_not_generated": true
+}
