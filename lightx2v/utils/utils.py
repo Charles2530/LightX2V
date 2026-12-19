@@ -4,6 +4,7 @@ import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from typing import Optional
 
+import cv2
 import imageio
 import imageio_ffmpeg as ffmpeg
 import numpy as np
@@ -18,6 +19,10 @@ from loguru import logger
 from torchvision.transforms import InterpolationMode
 from torchvision.transforms.functional import resize
 
+from lightx2v.utils.image_io import save_image
+from lightx2v.utils.model_paths import find_torch_model_path  # noqa: F401
+from lightx2v.utils.profiler import ProfilingContext4DebugL1, no_sync_profiling
+from lightx2v.utils.video_io import write_rgb_video, x264_ffmpeg_args
 from lightx2v_platform.base.global_var import AI_DEVICE
 
 torch_device_module = getattr(torch, AI_DEVICE)
@@ -37,6 +42,11 @@ def seed_all(seed):
         torch_device_module.manual_seed_all(seed)
     torch.backends.cudnn.benchmark = False
     torch.backends.cudnn.deterministic = True
+
+
+def _save_video_imageio(path, frames, fps):
+    options = {"quality": None, "output_params": x264_ffmpeg_args()} if os.path.splitext(path)[1].lower() == ".mp4" else {}
+    imageio.mimsave(path, frames, fps=fps, **options)
 
 
 def save_videos_grid(videos: torch.Tensor, path: str, rescale=False, n_rows=1, fps=24):
@@ -62,7 +72,7 @@ def save_videos_grid(videos: torch.Tensor, path: str, rescale=False, n_rows=1, f
         outputs.append(x)
 
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    imageio.mimsave(path, outputs, fps=fps)
+    _save_video_imageio(path, outputs, fps)
 
 
 def cache_video(
@@ -223,17 +233,19 @@ def save_to_video(
     method: str = "imageio",
     lossless: bool = False,
     output_pix_fmt: Optional[str] = "yuv420p",
+    audio_path: Optional[str] = None,
 ) -> None:
     """
     Save ComfyUI Image tensor to video file
 
     Args:
-        images: ComfyUI Image tensor [N, H, W, C] in range [0, 1]
+        images: RGB [N, H, W, C] tensor, uint8 pixels or floats in [0, 1]
         output_path: Path to save the video
         fps: Frames per second
         method: Save method - "imageio" or "ffmpeg"
         lossless: Whether to use lossless encoding (ffmpeg method only)
         output_pix_fmt: Pixel format for output (ffmpeg method only)
+        audio_path: Optional audio to mux during ffmpeg encoding
     """
     assert images.dim() == 4 and images.shape[-1] == 3, "Input must be [N, H, W, C] with C=3"
 
@@ -241,123 +253,30 @@ def save_to_video(
     os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
 
     if method == "imageio":
-        # Convert to uint8
-        frames = (images * 255).to(torch.uint8).cpu().numpy()
-        imageio.mimsave(output_path, frames, fps=fps)  # type: ignore
+        if audio_path is not None:
+            raise ValueError("Muxing audio requires the ffmpeg method")
+        frames = (images if images.dtype == torch.uint8 else (images * 255).to(torch.uint8)).cpu().numpy()
+        _save_video_imageio(output_path, frames, fps)
 
     elif method == "ffmpeg":
-        # Convert to numpy and scale to [0, 255]
-        frames = (images * 255).clamp(0, 255).to(torch.uint8).cpu().numpy()
-
-        # Convert RGB to BGR for OpenCV/FFmpeg
-        frames = frames[..., ::-1].copy()
-
-        N, height, width, _ = frames.shape
-
-        # Get ffmpeg executable from imageio_ffmpeg
-        ffmpeg_exe = ffmpeg.get_ffmpeg_exe()
-        out_pix = output_pix_fmt or "yuv420p"
-        if out_pix == "yuv420p" and (width % 2 or height % 2):
-            # yuv420p requires even dimensions.  Keep the actual raw-frame
-            # geometry (changing only ``-s`` corrupts frame boundaries) and
-            # use the same unsampled fallback MoviePy selects for odd output.
-            logger.warning(
-                "Video size {}x{} is odd; using yuv444p instead of yuv420p to preserve the exact crop.",
-                width,
-                height,
-            )
-            out_pix = "yuv444p"
-
-        if lossless:
-            command = [
-                ffmpeg_exe,
-                "-y",  # Overwrite output file if it exists
-                "-f",
-                "rawvideo",
-                "-s",
-                f"{int(width)}x{int(height)}",
-                "-pix_fmt",
-                "bgr24",
-                "-r",
-                f"{fps}",
-                "-loglevel",
-                "error",
-                "-threads",
-                "4",
-                "-i",
-                "-",  # Input from pipe
-                "-vcodec",
-                "libx264rgb",
-                "-crf",
-                "0",
-                "-an",  # No audio
-                output_path,
-            ]
-        else:
-            command = [
-                ffmpeg_exe,
-                "-y",  # Overwrite output file if it exists
-                "-f",
-                "rawvideo",
-                "-s",
-                f"{int(width)}x{int(height)}",
-                "-pix_fmt",
-                "bgr24",
-                "-r",
-                f"{fps}",
-                "-loglevel",
-                "error",
-                "-threads",
-                "4",
-                "-i",
-                "-",  # Input from pipe
-                "-vcodec",
-                "libx264",
-                "-pix_fmt",
-                out_pix,
-                "-an",  # No audio
-                output_path,
-            ]
-
-        # Run FFmpeg (stderr to DEVNULL: avoids pipe buffer deadlock; no need to capture for errors)
-        process = subprocess.Popen(
-            command,
-            stdin=subprocess.PIPE,
-            stderr=subprocess.DEVNULL,
-        )
-
-        if process.stdin is None:
-            raise BrokenPipeError("No stdin buffer received.")
-
-        # Write frames to FFmpeg
-        for frame in frames:
-            # Pad frame if needed
-            if frame.shape[0] < height or frame.shape[1] < width:
-                padded = np.zeros((height, width, 3), dtype=np.uint8)
-                padded[: frame.shape[0], : frame.shape[1]] = frame
-                frame = padded
-            process.stdin.write(frame.tobytes())
-
-        process.stdin.close()
-        process.wait()
-
-        if process.returncode != 0:
-            raise RuntimeError("FFmpeg failed.")
+        pixels = images if images.dtype == torch.uint8 else (images * 255).clamp(0, 255).to(torch.uint8)
+        write_rgb_video(pixels.cpu().numpy(), output_path, fps, ffmpeg_exe=ffmpeg.get_ffmpeg_exe(), lossless=lossless, output_pix_fmt=output_pix_fmt or "yuv420p", audio_path=audio_path)
 
     else:
         raise ValueError(f"Unknown save method: {method}")
 
 
-def save_to_image(images: torch.Tensor, output_path: str) -> None:
+def save_to_image(images: torch.Tensor, output_path: str, method: str = "opencv") -> None:
     """Save the first frame of ComfyUI tensor ``[N, H, W, C]`` (values in ``[0, 1]``) as a static image.
 
     Used for ``task=sr`` when conditioning comes from ``image_path`` only (no ``video_path``).
     """
     assert images.dim() == 4 and images.shape[-1] == 3, "Input must be [N, H, W, C] with C=3"
-    frame = images[0].clamp(0, 1).to(device="cpu", dtype=torch.float32).numpy()
-    frame_u8 = (frame * 255.0).round().astype(np.uint8)
-    os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
-    Image.fromarray(frame_u8).save(output_path)
+    with no_sync_profiling(), ProfilingContext4DebugL1(f"Save Image ({method}): {output_path}", time_unit="ms"):
+        frame = images[0].clamp(0, 1).to(device="cpu", dtype=torch.float32).numpy()
+        pixels = (frame * 255.0).round().astype(np.uint8)
+        image = Image.fromarray(pixels) if method == "pil" else cv2.cvtColor(pixels, cv2.COLOR_RGB2BGR)
+        save_image(image, output_path, method)
 
 
 def mux_audio_from_video(
@@ -442,25 +361,6 @@ def remove_substrings_from_keys(original_dict, substr):
     for key, value in original_dict.items():
         new_dict[key.replace(substr, "")] = value
     return new_dict
-
-
-def find_torch_model_path(config, ckpt_config_key=None, filename=None, subdir=["original", "fp8", "int8", "distill_models", "distill_fp8", "distill_int8"]):
-    if ckpt_config_key and config.get(ckpt_config_key, None) is not None:
-        return config.get(ckpt_config_key)
-
-    paths_to_check = [
-        os.path.join(config["model_path"], filename),
-    ]
-    if isinstance(subdir, list):
-        for sub in subdir:
-            paths_to_check.insert(0, os.path.join(config["model_path"], sub, filename))
-    else:
-        paths_to_check.insert(0, os.path.join(config["model_path"], subdir, filename))
-
-    for path in paths_to_check:
-        if os.path.exists(path):
-            return path
-    raise FileNotFoundError(f"PyTorch model file '{filename}' not found.\nPlease download the model from https://huggingface.co/lightx2v/ or specify the model path in the configuration file.")
 
 
 def load_safetensors(in_path, remove_key=None, include_keys=None):

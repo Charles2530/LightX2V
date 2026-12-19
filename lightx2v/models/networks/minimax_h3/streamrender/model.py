@@ -5,7 +5,6 @@ from pathlib import Path
 
 import torch
 import torch.distributed as dist
-import torch.nn.functional as F
 from safetensors import safe_open
 
 from lightx2v.models.networks.minimax_h3.autoregressive_model import H3AutoregressiveModel
@@ -66,7 +65,8 @@ class StreamRenderH3Model(H3AutoregressiveModel, MiniMaxH3Model):
             if not self.block_offload:
                 raise ValueError("StreamRender shared weights require block CPU offload")
             if (
-                any(self.config.get(key, False) for key in ("tensor_parallel", "weight_auto_quant", "lazy_load", "unload_modules", "dummy_model", "lora_dynamic_apply"))
+                any(self.config.get(key, False) for key in ("tensor_parallel", "weight_auto_quant", "lazy_load", "unload_modules", "dummy_model"))
+                or self.config.get("lora_mode", "merge") in ("separate", "consumer")
                 or self.lora_path
                 or self.config.get("lora_configs")
             ):
@@ -130,8 +130,6 @@ class StreamRenderH3Model(H3AutoregressiveModel, MiniMaxH3Model):
         scheduler = self.scheduler
         sequence_ranks = 1
         if self.seq_p_group is not None:
-            import torch.distributed as dist
-
             sequence_ranks = dist.get_world_size(self.seq_p_group)
         num_heads = int(self.config["num_attention_heads"]) // self.tp_size // sequence_ranks
         signature = (
@@ -169,16 +167,6 @@ class StreamRenderH3Model(H3AutoregressiveModel, MiniMaxH3Model):
             if bank.compact_sage:
                 self._prefix_raw_workspace = bank.pool
         scheduler.set_prefix_bank(bank)
-
-    def _seq_parallel_pre_process(self, pre):
-        # Norm and RoPE are row-local. Rotate each rank's own rows before the
-        # QKV exchange so the fused projection/norm/RoPE path stays available.
-        rotary = pre.rotary_emb
-        pre = super()._seq_parallel_pre_process(pre)
-        size, rank = dist.get_world_size(self.seq_p_group), dist.get_rank(self.seq_p_group)
-        padding = pre.hidden_states.shape[0] * size - rotary[0].shape[0]
-        pre.rotary_emb = tuple(F.pad(tensor, (0, 0, 0, padding)).chunk(size)[rank].contiguous() for tensor in rotary)
-        return pre
 
     @staticmethod
     def _source_x0(source_tokens, source_rows, output_rows, repo_timesteps, velocity):

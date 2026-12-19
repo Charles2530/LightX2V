@@ -13,13 +13,14 @@ Download both checkpoint files for the selected variant, listed below, into the 
 
 ## Model variants
 
-| `model_cls` | Checkpoints | Output contract |
-| --- | --- | --- |
-| `relayvsr_x4` | RelayVSR HF `wan.safetensors`, `flash.safetensors` | Compute 4x; select 2x or 4x output with `sr_ratio=2/4` |
-| `relayvsr_x2` | LightX2V HF `wan_x2.safetensors`, `flash_x2.safetensors` | Compute 2x; require `sr_ratio=2` |
+| `model_cls` | Checkpoints | Default `sr_ratio` | Output contract |
+| --- | --- | --- | --- |
+| `relayvsr_x4` | RelayVSR HF `wan.safetensors`, `flash.safetensors` | `2.0` | Compute 4x; accept any floating-point `sr_ratio` in `[1, 4]` |
+| `relayvsr_x2` | LightX2V HF `wan_x2.safetensors`, `flash_x2.safetensors` | `2.0` | Compute 2x; accept any floating-point `sr_ratio` in `[1, 2]` |
 
 Both entries validate checkpoint formats, scale and architecture, and reject mixed 2x/4x weights.
 Both entries reject `size`; output dimensions are determined by the input dimensions and `sr_ratio`.
+For ratios below the native scale, the model first performs native inference, then applies the existing bicubic resize with antialiasing. Width and height are rounded down to integer pixels; video dimensions are further rounded down to even values (minimum 2 pixels) for YUV420 encoding.
 
 Configuration filenames distinguish `_x4` from `_x2`; choose the one matching `model_cls`.
 
@@ -33,6 +34,16 @@ bash scripts/relayvsr/run_relayvsr_x4_sr.sh
 
 The x4 model also supports 2× output: change `--sr_ratio 4` to `--sr_ratio 2` in the script. It computes at 4× internally, then downsizes the result to 2×.
 
+### Single-GPU offload (RTX 4090 series)
+
+In [run_relayvsr_x4_offload.sh](run_relayvsr_x4_offload.sh), set `lightx2v_path` to the repository root, `model_path` to the weights directory and `video_path` to the input video. Adjust `CUDA_VISIBLE_DEVICES` as needed. Run the following command from the repository root.
+
+```bash
+bash scripts/relayvsr/run_relayvsr_x4_offload.sh
+```
+
+The script uses [configs/relayvsr/4090/relayvsr_x4_offload.json](../../configs/relayvsr/4090/relayvsr_x4_offload.json).
+
 ## 2× usage
 
 Set the paths in the script, then run from the repository root:
@@ -45,11 +56,11 @@ bash scripts/relayvsr/run_relayvsr_x2_sr.sh
 
 | Config | Behavior |
 | --- | --- |
-| `relayvsr_x4.json` | Weights remain on GPU |
-| `relayvsr_x4_block_offload.json` | Wan uses block weight offload; Flash remains on GPU |
-| `relayvsr_x4_sp.json` | Two-GPU sequence parallelism |
+| `relayvsr_x4.json`, `relayvsr_x2.json` | Weights remain on GPU |
+| `4090/relayvsr_x4_offload.json`, `4090/relayvsr_x2_offload.json` | Single GPU with Wan block weight offload and asynchronous double buffering for all Wan self-attention KV layers |
+| `relayvsr_x4_sp.json`, `relayvsr_x2_sp.json` | Two-GPU sequence parallelism |
 
-The 2x model has corresponding `_x2` configurations. Select a mode through `--config_json` in the script.
+Select the configuration matching `model_cls` through `--config_json` in the script.
 
 All configurations enable compilation and warmup by default. Set `use_compile` and `warmup` to `false` in the selected configuration to disable them.
 

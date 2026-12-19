@@ -15,11 +15,12 @@ def validate_minimax_h3_residency_config(config):
         return
     if config.get("offload_granularity", "model") != "block":
         raise ValueError("Static MiniMax-H3 residency requires offload_granularity='block'")
-    validate_residency_config(config)
+    image_model = config.get("model_cls") == "minimax_h3_image"
+    validate_residency_config(config, allow_parallel=image_model)
     uniform_resident_indices(config["num_layers"], config["offload_resident_blocks"])
-    if config.get("model_cls") != "minimax_h3" or config.get("model_variant") != "fl2av":
-        raise ValueError("Static MiniMax-H3 residency currently requires the fl2av model variant")
-    if not config.get("use_adaln_cache", False) or GET_DTYPE() != torch.bfloat16:
+    if not image_model and (config.get("model_cls") != "minimax_h3" or config.get("model_variant") != "fl2av"):
+        raise ValueError("Static MiniMax-H3 residency requires the fl2av variant or MiniMax-H3-Image")
+    if (not image_model and not config.get("use_adaln_cache", False)) or GET_DTYPE() != torch.bfloat16:
         raise ValueError("Static MiniMax-H3 residency requires BF16 and use_adaln_cache=true")
     for option in ("dit_quantized", "dit_disk_streaming", "use_fused_qkv", "enable_cfg"):
         if config.get(option, False):
@@ -83,15 +84,17 @@ class MiniMaxH3OffloadTransformerInfer(MiniMaxH3TransformerInfer):
 
         num_blocks = len(blocks)
         current_stream = torch_device_module.current_stream()
-        self.offload_manager.compute_stream.wait_stream(current_stream)
+        manager = self.offload_manager
+        manager.compute_stream.wait_stream(current_stream)
+        if manager.need_init_first_buffer:
+            manager.init_first_buffer(blocks)
 
+        # Only a complete pass leaves block zero prefetched for the next forward.
+        manager.need_init_first_buffer = True
         for block_index in range(num_blocks):
-            if self.offload_manager.need_init_first_buffer:
-                self.offload_manager.init_first_buffer(blocks)
-
             next_block_index = (block_index + 1) % num_blocks
-            self.offload_manager.prefetch_weights(next_block_index, blocks)
-            block = self.offload_manager.cuda_buffers[0]
+            manager.prefetch_weights(next_block_index, blocks)
+            block = manager.cuda_buffers[0]
             self.block_idx = block_index
             if AI_DEVICE == "xpu":
                 # Match Wan's XPU offload path: overlap the next weight copy on
@@ -99,8 +102,9 @@ class MiniMaxH3OffloadTransformerInfer(MiniMaxH3TransformerInfer):
                 # stream, then let swap_blocks() perform the device-wide sync.
                 hidden_states = self.run_block(block_index, block, hidden_states, pre_infer_out)
             else:
-                with torch_device_module.stream(self.offload_manager.compute_stream):
+                with torch_device_module.stream(manager.compute_stream):
                     hidden_states = self.run_block(block_index, block, hidden_states, pre_infer_out)
-            self.offload_manager.swap_blocks()
+            manager.swap_blocks()
 
+        manager.need_init_first_buffer = False
         return hidden_states

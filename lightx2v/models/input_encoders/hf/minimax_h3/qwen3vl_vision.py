@@ -9,7 +9,8 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 from loguru import logger
-from safetensors import safe_open
+
+from lightx2v.common.offload.cpu_weight_store import open_cpu_shard
 
 
 def _vision_position_ids(grid_thw, merge_size):
@@ -173,8 +174,8 @@ class MiniMaxH3Qwen3VLVisionTower(nn.Module):
         position_ids = _vision_position_ids(grid_thw, self.spatial_merge_size)
         cu_seqlens = _vision_cu_seqlens(grid_thw)
         hidden_states = self.patch_embed(pixels)
-        weighted_positions = self.pos_embed(indices) * weights.to(self.pos_embed.weight.dtype)[:, :, None]
-        pos_embed = weighted_positions[0] + weighted_positions[1] + weighted_positions[2] + weighted_positions[3]
+        # Match Transformers 5.12.1: interpolate in FP32, then cast for addition.
+        pos_embed = (self.pos_embed(indices) * weights[:, :, None]).sum(0)
         hidden_states = hidden_states + pos_embed.to(hidden_states.dtype)
         rotary = (position_ids.unsqueeze(-1) * self.rotary_inv_freq.to(position_ids.device)).flatten(1)
         rotary = torch.cat((rotary, rotary), dim=-1)
@@ -188,7 +189,7 @@ class MiniMaxH3Qwen3VLVisionTower(nn.Module):
         return self.merger(hidden_states), deepstack
 
     @classmethod
-    def from_pretrained(cls, text_encoder_path, vision_config):
+    def from_pretrained(cls, text_encoder_path, vision_config, *, cpu_weight_store=None):
         root = Path(text_encoder_path)
         with torch.device("meta"):
             model = cls(vision_config)
@@ -202,7 +203,7 @@ class MiniMaxH3Qwen3VLVisionTower(nn.Module):
         state = {}
         for shard, shard_names in by_shard.items():
             logger.info("Loading native Qwen3-VL vision tensors from {}", shard)
-            with safe_open(root / shard, framework="pt", device="cpu") as checkpoint:
+            with open_cpu_shard(root / shard, cpu_weight_store) as checkpoint:
                 for name in shard_names:
                     state[name[len(prefix) :]] = checkpoint.get_tensor(name)
         missing, unexpected = model.load_state_dict(state, strict=False, assign=True)
@@ -211,6 +212,10 @@ class MiniMaxH3Qwen3VLVisionTower(nn.Module):
             raise RuntimeError(f"Qwen3-VL vision checkpoint mismatch: missing={missing}, unexpected={unexpected}")
         head_dim = vision_config["hidden_size"] // vision_config["num_heads"]
         model.rotary_inv_freq = 1.0 / (10000.0 ** (torch.arange(0, head_dim // 2, 2, dtype=torch.float32) / (head_dim // 2)))
+        if cpu_weight_store:
+            from lightx2v.common.offload.module_adapter import ModuleCPUWeights
+
+            model._cpu_weight_sources = ModuleCPUWeights(model)
         return model.eval().requires_grad_(False)
 
 

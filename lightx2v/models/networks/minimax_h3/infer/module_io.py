@@ -7,8 +7,8 @@ import torch
 class MiniMaxH3SequenceParallelState:
     """Full-sequence metadata retained while the main DiT is sequence-sharded."""
 
-    aux_length: int
-    main_shard_length: int
+    valid_seq_len: int
+    local_valid_len: int
     timestep_indices: torch.Tensor
     adaln_indices: torch.Tensor
     rotary_emb: tuple[torch.Tensor, torch.Tensor]

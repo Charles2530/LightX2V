@@ -5,31 +5,36 @@ from functools import partial
 import torch
 from loguru import logger
 
-from lightx2v.models.input_encoders.edenlive.proxy_dino import ProxyDINO
-from lightx2v.models.input_encoders.edenlive.recording import RecordingReader, frame_prompts, prepare_cover, prepare_recording
+from lightx2v.models.input_encoders.hf.edenlive.proxy_dino import ProxyDINO
+from lightx2v.models.input_encoders.hf.edenlive.recording import RecordingReader, frame_prompts, prepare_cover, prepare_recording
 from lightx2v.models.networks.wan.edenlive_model import EdenLiveARModel, EdenLiveModel
 from lightx2v.models.runners.autoregressive_runner import AutoregressiveRunnerMixin
 from lightx2v.models.runners.lifecycle import RunnerLifecycleMixin
-from lightx2v.models.runners.request_fields import VIDEO_REQUEST_FIELDS
 from lightx2v.models.runners.wan.streaming_vae import WanStreamingVAERunnerMixin
 from lightx2v.models.runners.wan.wan_runner import Wan22DenseRunner, WanRunner
 from lightx2v.models.schedulers.wan.edenlive.scheduler import EdenLiveARScheduler, EdenLiveScheduler
 from lightx2v.utils.envs import GET_DTYPE
-from lightx2v.utils.input_info import EdenLiveInputInfo
 from lightx2v.utils.profiler import ProfilingContext4DebugL1, ProfilingContext4DebugL2
 from lightx2v.utils.registry_factory import RUNNER_REGISTER
+from lightx2v.utils.request_defaults import get_input_value
 from lightx2v_platform.base.global_var import AI_DEVICE
 
 
 class EdenLiveRunner(RunnerLifecycleMixin):
     """Combine EdenLive inference with the Wan component loaders in concrete runners."""
 
+    supported_lora_modes = ("merge",)
+
     model_class = EdenLiveModel
     scheduler_class = EdenLiveScheduler
     _WARMUP_TASKS = ("v2v",)
-    _WARMUP_RESOLUTIONS = ((480, 480), (480, 832))
-    input_info_cls_by_task = {"v2v": EdenLiveInputInfo}
-    supported_request_fields_by_task = {"v2v": VIDEO_REQUEST_FIELDS | {"image_path", "video_path"}}
+    _WARMUP_SHAPES = ((480, 480), (480, 832))
+    # Warmup also includes the configured request shape.
+    _WARMUP_PROMPTS = (
+        "A person walks outdoors.",
+        "A person in a light jacket walks along a garden path, turns their head toward a flowering tree, and briefly smiles at the camera.",
+        "A person walks through a courtyard in the morning, looking toward the camera before turning to follow a path under an arch. Their jacket moves slightly in the breeze, soft shadows shift across the stones, and the camera follows at a steady pace without changing the framing.",
+    )
 
     def __init__(self, config):
         config.setdefault("proxy_resize_mode", "bilinear")
@@ -137,14 +142,14 @@ class EdenLiveRunner(RunnerLifecycleMixin):
     def _initial_prompt_texts(self):
         return list(dict.fromkeys(self.prompts))
 
-    def _encode_inputs(self, image, frames, prompt_embeddings=None):
+    def _encode_inputs(self, image, frames, prompt_embeddings=None, *, prompts=None):
         image = image.to(device=AI_DEVICE)
         clean = self.vae_encoder.encode(image[None, :, None].to(GET_DTYPE()))
         clean = clean[0] if clean.ndim == 5 else clean
         image_condition = self.encode_image_condition(image, frames)
         image_condition["clean_first_frame"] = clean
         self.prompt_embeddings = {} if prompt_embeddings is None else dict(prompt_embeddings)
-        self.prompts = self.prompt_schedule()
+        self.prompts = self.prompt_schedule() if prompts is None else prompts
         unique_prompts = [text for text in self._initial_prompt_texts() if text not in self.prompt_embeddings]
         batch_prompts = len(unique_prompts) > 1 and self.config.get("t5_quantized", False) and self.config.get("t5_quant_scheme") == "fp8-f16-accum" and not self.config.get("enable_cfg", False)
         if batch_prompts:
@@ -220,24 +225,20 @@ class EdenLiveRunner(RunnerLifecycleMixin):
             self.vae_encoder, self.vae_decoder = self.load_vae()
             self.image_encoder = self.load_image_encoder()
         latent_frames = self.config.get("ar_config", {}).get("local_attn_size", 3) + self.config.get("ar_config", {}).get("num_frame_per_chunk", 3) + 1
-        num_frames = self.config.get("num_frames")
+        num_frames = get_input_value(self.config, "num_frames", None)
         if num_frames is None:
             num_frames = (latent_frames - 1) * self.config["vae_stride"][0] + 1
         try:
-            for height, width in self.get_warmup_resolutions():
+            for warmup_index, (height, width) in enumerate(self.get_warmup_resolutions()):
                 logger.info("EdenLive warmup: {}x{}, {} frames", height, width, num_frames)
-                self.scheduler.generator = None
-                stride_t, stride_h, stride_w = self.config["vae_stride"]
-                self.input_info = EdenLiveInputInfo(prompt="warmup", negative_prompt="warmup", seed=0, num_frames=num_frames)
-                self.input_info.latent_shape = [self.config["out_dim"], (num_frames - 1) // stride_t + 1, height // stride_h, width // stride_w]
-                self.proxy_pixels = torch.zeros(self.input_info.latent_shape[1], height, width, 3, dtype=torch.uint8).permute(3, 0, 1, 2)
+                self._prepare_warmup_inputs(warmup_index, height, width, num_frames)
                 try:
-                    self.inputs = self._encode_inputs(torch.zeros(3, height, width, device=AI_DEVICE), num_frames)
+                    self.inputs = self._encode_inputs(torch.zeros(3, height, width, device=AI_DEVICE), num_frames, prompts=[self.input_info.prompt])
                     self.scheduler.prepare(0, self.input_info.latent_shape, self.inputs["image_encoder_output"])
                     self.run_generation(step_indices=(0,))
                 finally:
                     getattr(torch, AI_DEVICE).synchronize()
-                    if self.config["cpu_offload"] and self.config.get("offload_granularity", "block") == "model":
+                    if self.config.get("cpu_offload", False) and self.config.get("offload_granularity", "block") == "model":
                         self.model.to_cpu()
                     self.clear_warmup_state()
         finally:
@@ -247,6 +248,14 @@ class EdenLiveRunner(RunnerLifecycleMixin):
             self.prompts = []
             if hasattr(self, "inputs"):
                 del self.inputs
+
+    def _prepare_warmup_inputs(self, warmup_index, height, width, num_frames):
+        self.scheduler.generator = None
+        stride_t, stride_h, stride_w = self.config["vae_stride"]
+        prompt = self._WARMUP_PROMPTS[warmup_index]
+        self.input_info = self.get_input_info_type("v2v")(prompt=prompt, negative_prompt=prompt, seed=0, num_frames=num_frames)
+        self.input_info.latent_shape = [self.config["out_dim"], (num_frames - 1) // stride_t + 1, height // stride_h, width // stride_w]
+        self.proxy_pixels = torch.zeros(self.input_info.latent_shape[1], height, width, 3, dtype=torch.uint8).permute(3, 0, 1, 2)
 
     def clear_warmup_state(self):
         self.scheduler.clear()
@@ -265,7 +274,7 @@ class EdenLiveRunner(RunnerLifecycleMixin):
 
 
 class EdenLiveARRunner(WanStreamingVAERunnerMixin, AutoregressiveRunnerMixin, EdenLiveRunner):
-    _WARMUP_RESOLUTIONS = ()
+    _WARMUP_SHAPES = ()
     model_class = EdenLiveARModel
     scheduler_class = EdenLiveARScheduler
 
@@ -358,6 +367,9 @@ class EdenLiveARRunner(WanStreamingVAERunnerMixin, AutoregressiveRunnerMixin, Ed
         on_chunk = partial(self.on_decoded_chunk, num_chunks=num_chunks) if self.chunk_callback is not None else None
         try:
             with self.streaming_decode(on_chunk=on_chunk) as decoder:
+                overlap_commit = decoder.is_async and ar.get("overlap_vae_commit", False)
+                if decoder.is_async:
+                    infer.before_graph_capture = decoder.synchronize
                 for start in range(0, total, chunk):
                     logger.info(f"start chunk {start // chunk + 1}/{num_chunks}")
                     chunk_profile = ProfilingContext4DebugL1(f"chunk {start // chunk + 1}/{num_chunks} end_to_end") if not decoder.is_async else nullcontext()
@@ -365,10 +377,18 @@ class EdenLiveARRunner(WanStreamingVAERunnerMixin, AutoregressiveRunnerMixin, Ed
                         frames = min(chunk, total - start)
                         segment_idx = start // chunk
                         self.run_segment(segment_idx, step_indices=step_indices)
-                        self.run_cache_commit(segment_idx)
-                        decoder.submit(self.decode_segment_latents, segment_idx, self.scheduler.latents[:, start : start + frames])
+                        latents = self.scheduler.latents[:, start : start + frames]
+                        if overlap_commit and segment_idx > 0:
+                            # Steady commit reads these latents. Chunk zero also
+                            # writes the conditioned frame, so decode it afterwards.
+                            decoder.submit(self.decode_segment_latents, segment_idx, latents)
+                            self.run_cache_commit(segment_idx)
+                        else:
+                            self.run_cache_commit(segment_idx)
+                            decoder.submit(self.decode_segment_latents, segment_idx, latents)
                 decoded_chunks = decoder.finish()
         finally:
+            infer.before_graph_capture = None
             try:
                 if ar.get("kv_offload", False):
                     for pool in pools.values():
@@ -390,7 +410,7 @@ class Wan21EdenLiveRunner(EdenLiveRunner, WanRunner):
 @RUNNER_REGISTER("wan22_edenlive")
 class Wan22EdenLiveRunner(EdenLiveRunner, Wan22DenseRunner):
     _SUPPORTS_GENERIC_WARMUP = True
-    _WARMUP_RESOLUTIONS = ((512, 512), (704, 1280))
+    _WARMUP_SHAPES = ((512, 512), (704, 1280))
 
 
 @RUNNER_REGISTER("wan21_edenlive_ar")
