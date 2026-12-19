@@ -18,17 +18,17 @@ model:
 
 quant:
     weight:
-        bit: ${oc.env:MXFP4_BIT,mxfp4}
+        bit: mxfp4_b16
         symmetric: true
         granularity: per_group
         group_size: 16
     act:
-        bit: ${oc.env:MXFP4_BIT,mxfp4}
+        bit: mxfp4_b16
         symmetric: true
         granularity: per_group
         group_size: 16
     grad_output:
-        bit: ${oc.env:MXFP4_BIT,mxfp4}
+        bit: mxfp4_b16
         symmetric: true
         granularity: per_group
         group_size: 16

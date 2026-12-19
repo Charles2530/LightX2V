@@ -18,12 +18,12 @@ model:
 
 quant:
     weight:
-        bit: mxfp4
+        bit: mxfp4_b16
         symmetric: true
         granularity: per_group
         group_size: 16
     act:
-        bit: mxfp4
+        bit: mxfp4_b16
         symmetric: true
         granularity: per_group
         group_size: 16
