@@ -1,5 +1,5 @@
-import unittest
 import socket
+import unittest
 
 import torch
 from torch import nn
@@ -7,7 +7,6 @@ from torch.nn import functional as F
 from torch.utils.checkpoint import checkpoint
 
 from lightx2v_train.utils.quantization import NVFP4FakeQuantizer, QATLinear, normalize_quant_config, quantization_call
-
 
 NVFP4 = {"bit": "nvfp4", "symmetric": True, "granularity": "per_group", "group_size": 16}
 
@@ -23,8 +22,7 @@ def _fsdp_worker(rank, port):
         torch.manual_seed(42)
         configs = [
             {"weight": NVFP4, "act": NVFP4, "grad_output": NVFP4, "backward_requant_from": "quantized"},
-            {"format": "mxfp4", "dgrad": {"rounding": "stochastic", "transform": "rht32"},
-             "wgrad": {"rounding": "stochastic", "transform": "rht32", "center": True}},
+            {"format": "mxfp4", "dgrad": {"rounding": "stochastic", "transform": "rht32"}, "wgrad": {"rounding": "stochastic", "transform": "rht32", "center": True}},
         ]
         for config in configs:
             linear = nn.Linear(16, 32, device=f"cuda:{rank}")
@@ -99,8 +97,7 @@ class TestQATLinearBackward(unittest.TestCase):
         probe[:, 0] = 2.01
 
         def quantize(value, minus_exp):
-            return _quantize_mx(value.float(), scale_bits=8, elem_format="fp4_e2m1",
-                                axes=-1, block_size=32, minus_exp=minus_exp)
+            return _quantize_mx(value.float(), scale_bits=8, elem_format="fp4_e2m1", axes=-1, block_size=32, minus_exp=minus_exp)
 
         self.assertFalse(torch.equal(quantize(probe, None), quantize(probe, "auto")))
         for bit, minus_exp in (("mxfp4", None), ("mxfp4_auto", "auto")):
@@ -127,7 +124,9 @@ class TestQATLinearBackward(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "group_size=32"):
             normalize_quant_config({"weight": {**NVFP4, "bit": "mxfp4"}})
         with self.assertRaisesRegex(ValueError, "same format"):
-            normalize_quant_config({"weight": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "act": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "grad_output": {**NVFP4, "bit": "mxfp4_auto", "group_size": 32}})
+            normalize_quant_config(
+                {"weight": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "act": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "grad_output": {**NVFP4, "bit": "mxfp4_auto", "group_size": 32}}
+            )
 
     @unittest.skipUnless(torch.cuda.is_available(), "CUDA is required for autocast")
     def test_cuda_autocast_backward(self):
@@ -165,4 +164,4 @@ if __name__ == "__main__":
     unittest.main()
 
 
-"""PYTHONPATH=/mnt/lm_data_afs/charles/codes/LightX2V:/mnt/lm_data_afs/charles/codes/LightX2V/lightx2v_train /mnt/lm_data_afs/charles/codes/LightX2V/.venv/bin/python /mnt/lm_data_afs/charles/codes/LightX2V/tests/test_train_quantization.py"""
+"""PYTHONPATH=.:lightx2v_train .venv/bin/python -m pytest tests/test_train_quantization.py"""
