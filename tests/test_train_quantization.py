@@ -1,5 +1,6 @@
 import socket
 import unittest
+from pathlib import Path
 
 import torch
 from torch import nn
@@ -127,6 +128,35 @@ class TestQATLinearBackward(unittest.TestCase):
             normalize_quant_config(
                 {"weight": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "act": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "grad_output": {**NVFP4, "bit": "mxfp4_auto", "group_size": 32}}
             )
+
+    def test_wan_mxfp4_das_opt(self):
+        from lightx2v_train.runtime.config import load_config
+        from lightx2v_train.utils.quantization import validate_training_quantization
+
+        configs = Path(__file__).resolve().parents[1] / "lightx2v_train/configs/train/dmd"
+        for suffix, rule, peak, small in (("das", "das", 4.0, 0.5), ("das_opt", "das-opt", 3.0, 0.25)):
+            config = load_config(str(configs / f"wan2_1_t2v_1_3b_dmd_qat_mxfp4_b32_{suffix}.yaml"))
+            quant = validate_training_quantization(config)
+            for role in ("fwd", "dgrad", "wgrad"):
+                self.assertEqual(quant[role]["scale_rule"], rule)
+            for device in ("cpu", "cuda"):
+                if device == "cuda" and not torch.cuda.is_available():
+                    continue
+                with self.subTest(rule=rule, device=device):
+                    # Every row and column has one 4 and 31 small values. Only
+                    # the half scale can recover enough error to justify clipping 4.
+                    probe = torch.full((32, 32), 9 / 32, device=device).fill_diagonal_(4)
+                    expected = torch.full_like(probe, small).fill_diagonal_(peak)
+                    linear = nn.Linear(32, 32, bias=False, device=device)
+                    with torch.no_grad():
+                        linear.weight.copy_(probe)
+                    x = probe.clone().requires_grad_()
+                    output = QATLinear(linear, quant)(x)
+                    output.backward(probe)
+                    product = expected @ expected.T
+                    torch.testing.assert_close(output, product)
+                    torch.testing.assert_close(x.grad, product)
+                    torch.testing.assert_close(linear.weight.grad, product)
 
     @unittest.skipUnless(torch.cuda.is_available(), "CUDA is required for autocast")
     def test_cuda_autocast_backward(self):
