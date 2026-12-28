@@ -19,6 +19,7 @@ class WanScheduler(BaseScheduler):
             self.seq_p_group = None
         self.patch_size = (1, 2, 2)
         self.shift = 1
+        self.shift_factor = 1.0
         self.num_train_timesteps = 1000
         self.disable_corrector = []
         self.solver_order = 2
@@ -40,6 +41,7 @@ class WanScheduler(BaseScheduler):
         self.step_index = 0
 
     def clear(self):
+        self.shift_factor = 1.0
         for name in (
             "generator",
             "latents",
@@ -130,6 +132,8 @@ class WanScheduler(BaseScheduler):
 
         if shift is None:
             shift = self.shift
+        # Resolution changes can supply a different base at each stage.
+        shift = shift * self.shift_factor
         sigmas = shift * sigmas / (1 + (shift - 1) * sigmas)
 
         sigma_last = 0

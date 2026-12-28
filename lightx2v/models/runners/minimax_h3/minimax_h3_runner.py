@@ -42,6 +42,7 @@ from lightx2v.models.networks.minimax_h3.packing_ref2av import (
     resample_reference_frames,
     trim_reference_num_frames,
 )
+from lightx2v.models.runners.config import get_dynashift_scale
 from lightx2v.models.runners.default_runner import DefaultRunner
 from lightx2v.models.schedulers.minimax_h3 import MiniMaxH3Scheduler
 from lightx2v.models.schedulers.minimax_h3.resampling import validate_draft_steps, validate_resample_start_step
@@ -113,6 +114,15 @@ class MiniMaxH3Runner(DefaultRunner):
     def __init__(self, config):
         if config.get("lazy_load", False) or config.get("unload_modules", False):
             raise NotImplementedError("MiniMax-H3 does not support lazy_load or unload_modules yet; use the released sharded checkpoint with model or block CPU offload.")
+        self.dynashift_scale = get_dynashift_scale(config)
+        if self.dynashift_scale is not None:
+            if config["model_cls"] != "minimax_h3" or config.get("hybrid_checkpoint"):
+                raise ValueError("DynaShift requires the original MiniMax-H3 weights with online AdaLN")
+            from dynashift import h3_schedule
+
+            self.h3_schedule = h3_schedule
+            # Keep modulation weights when loading the model, before the first request.
+            config.update(use_adaln_cache=False, allow_online_adaln_offload=True)
         self.video_writer = None
         super().__init__(config)
         self.loaded_transformer_partition = "transformer_ref" if config.get("model_variant") == "ref2av" else "transformer"
@@ -816,7 +826,13 @@ class MiniMaxH3Runner(DefaultRunner):
                     self._offload_transformer()
 
     def _run_generation(self):
-        self.gen_video, self.gen_audio = self.run_denoising_window()
+        if self.dynashift_scale is None:
+            self.gen_video, self.gen_audio = self.run_denoising_window()
+        else:
+            prompt = self.inputs["text_encoder_output"]["prompt_embeds"]
+            with self.h3_schedule(self.scheduler, prompt, max_scale=self.dynashift_scale) as (video, audio):
+                logger.info("DynaShift H3 video={} audio={}", video, audio)
+                self.gen_video, self.gen_audio = self.run_denoising_window()
         return self.process_images_after_vae_decoder()
 
     @ProfilingContext4DebugL2("Run DiT")

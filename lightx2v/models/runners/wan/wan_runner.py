@@ -25,7 +25,7 @@ from lightx2v.models.networks.wan.infer.offload.transformer_infer import WanOffl
 from lightx2v.models.networks.wan.infer.utils import image_latent_size
 from lightx2v.models.networks.wan.lingbot_model import WanLingbotModel
 from lightx2v.models.networks.wan.model import WanModel
-from lightx2v.models.runners.config import align_num_frames
+from lightx2v.models.runners.config import align_num_frames, get_dynashift_scale
 from lightx2v.models.runners.default_runner import DefaultRunner
 from lightx2v.models.runners.wan.config import find_torch_model_path, resolve_moe_paths
 from lightx2v.models.runners.wan.request_spec import has_fixed_num_frames
@@ -82,6 +82,13 @@ class WanRunner(DisaggMixin, DefaultRunner):
 
     def __init__(self, config):
         self.distill_method = get_wan_distill_method(config)
+        self.dynashift_scale = get_dynashift_scale(config)
+        if self.dynashift_scale is not None:
+            if config["model_cls"] not in ("wan2.1", "wan2.2", "wan2.2_moe") or config.get("cfg_parallel", False):
+                raise ValueError("DynaShift requires Wan 2.1/2.2 with positive and negative contexts on the same rank")
+            from dynashift import WanShift
+
+            self.shift_factor = WanShift(base_shift=1.0, max_scale=self.dynashift_scale)
         super().__init__(config)
         self.vae_cls = WanVAE
         self.tiny_vae_cls = WanVAE_tiny
@@ -574,6 +581,13 @@ class WanRunner(DisaggMixin, DefaultRunner):
             self.vsr_model = None
         else:
             super().load_model()
+
+    def init_run(self):
+        if self.dynashift_scale is not None:
+            text = self.inputs["text_encoder_output"]
+            self.scheduler.shift_factor = self.shift_factor(text["context"], text.get("context_null"))
+            logger.info("DynaShift Wan factor={}", self.scheduler.shift_factor)
+        super().init_run()
 
     def _run_transformer_role(self):
         """Run DiT; send latents to Phase 2 Decoder if configured, else VAE-decode locally."""

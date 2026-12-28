@@ -205,6 +205,22 @@ python scripts/minimax_h3/server/post_t2av.py
 
 Edit the prompt in the [request script](scripts/minimax_h3/server/post_t2av.py) to generate your own content. Requests are asynchronous; results are saved by default to `save_results/server_cache/outputs/` under the repository root.
 
+### Optional DynaShift scheduling
+
+Install [DynaShift](https://github.com/Charles2530/DynaShift) in the inference environment with `python -m pip install -e /path/to/DynaShift`. Add this top-level field to the existing startup JSON and use the usual launcher.
+
+```json
+{
+  "dynashift": {"enabled": true, "max_scale": 1.5}
+}
+```
+
+DynaShift uses existing conditioning features before denoising. Omit the field or set `max_scale` to 1 to keep the original schedule and cache settings. Both paths work without the package.
+
+- **MiniMax-H3** requires original weights. Dynamic scheduling selects online AdaLN before loading, which can increase memory and compute costs. Use `use_adaln_cache=false` and `allow_online_adaln_offload=true` for matched fixed-shift comparisons.
+- **Wan 2.1 and 2.2** share one factor across experts and resolution stages. With CFG, both text contexts must be on the same rank. CFG parallelism is unsupported.
+- **MAGI-2 Preview** shares a shift across preview video and audio and scales the refiner's own base by the same factor.
+
 ### ComfyUI Integration
 
 Use LightX2V server mode in ComfyUI for image/video generation and video upscaling, with model reuse and multi-GPU selection. See the [ComfyUI integration guide](lightx2v_comfyui/README.md) for setup and example workflows.

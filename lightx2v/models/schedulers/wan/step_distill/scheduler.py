@@ -30,6 +30,7 @@ class WanStepDistillScheduler(WanScheduler):
         sigma_start = self.sigma_min + (self.sigma_max - self.sigma_min)
         self.sigmas = torch.linspace(sigma_start, self.sigma_min, self.num_train_timesteps + 1)[:-1]
         shift = getattr(getattr(self, "input_info", None), "sample_shift", self.sample_shift)
+        shift = shift * self.shift_factor
         self.sigmas = shift * self.sigmas / (1 + (shift - 1) * self.sigmas)
         self.timesteps = self.sigmas * self.num_train_timesteps
 

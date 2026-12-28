@@ -1,6 +1,7 @@
 """Startup configuration, checkpoint metadata and path validation."""
 
 import json
+import math
 import os
 
 from loguru import logger
@@ -11,6 +12,19 @@ from lightx2v.models.runners.request_args import get_request_default_arguments, 
 from lightx2v.utils.lockable_dict import LockableDict
 
 CHECKPOINT_SUBFOLDERS = ("", "low_noise_model", "distill_models/low_noise_model", "original", "transformer")
+
+
+def get_dynashift_scale(config):
+    """Return the active scale, or None to keep the original scheduler and caches."""
+    options = config.get("dynashift", {})
+    if not options.get("enabled", False):
+        return None
+    scale = float(options.get("max_scale", 1.5))
+    if not math.isfinite(scale) or scale < 1:
+        raise ValueError("dynashift.max_scale must be finite and at least one")
+    if scale == 1:
+        return None
+    return scale
 
 
 def check_path_exists(path):

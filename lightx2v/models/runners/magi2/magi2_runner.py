@@ -29,6 +29,7 @@ from lightx2v.models.networks.magi2.packing import (
 from lightx2v.models.networks.magi2.preview_model import Magi2PreviewModel
 from lightx2v.models.networks.magi2.refiner_model import Magi2RefinerModel
 from lightx2v.models.runners.base_runner import BaseRunner
+from lightx2v.models.runners.config import get_dynashift_scale
 from lightx2v.models.runners.magi2.config import MAGI2_NEGATIVE_PROMPT
 from lightx2v.models.schedulers.magi2 import Magi2Scheduler, apply_guidance
 from lightx2v.models.video_encoders.hf.magi2 import Magi2WanImageVAE, load_magi2_turbo_vae
@@ -97,6 +98,11 @@ class Magi2Runner(BaseRunner):
     def __init__(self, config: dict) -> None:
         super().__init__(config)
         torch.set_float32_matmul_precision("high")
+        self.dynashift_scale = get_dynashift_scale(config)
+        if self.dynashift_scale is not None:
+            from dynashift import compute_factor
+
+            self.shift_factor = compute_factor
         self.device = torch.device(AI_DEVICE, int(torch_device_module.current_device()))
         self.global_rank, self.world_size = get_rank_and_world_size()
         self.is_main_process = self.global_rank == 0
@@ -417,6 +423,10 @@ class Magi2Runner(BaseRunner):
             use_guidance=use_guidance,
             num_ref_images=len(ref_patch_counts),
         )
+        shift_factor = 1.0
+        if self.dynashift_scale is not None:
+            shift_factor = self.shift_factor(prompt_embeds, neg_embeds, max_scale=self.dynashift_scale)
+            logger.info("DynaShift MAGI-2 Preview factor={}", shift_factor)
         t0 = _mark("text_encode", t0)
 
         # Ensure Preview DiT is resident before Stage 1 (when not using per-forward cpu_offload).
@@ -435,6 +445,7 @@ class Magi2Runner(BaseRunner):
         preview_steps = int(override_preview_steps if override_preview_steps is not None else getattr(input_info, "infer_steps", 100))
         self.scheduler.init_preview(
             num_steps=preview_steps,
+            shift_factor=shift_factor,
             preview_thw=preview_thw,
             video_channels=preview_arch.video_in_channels,
             audio_tokens=audio_tokens,
@@ -495,7 +506,7 @@ class Magi2Runner(BaseRunner):
             refiner_arch = self.refiner_model.arch_config
             target_thw = _latent_grid(height=target_h, width=target_w, frames=_MAGI2_BASE_FRAMES, vae_stride=refiner_arch.vae_stride)
             refiner_steps = int(override_refiner_steps if override_refiner_steps is not None else getattr(input_info, "refiner_steps", 5))
-            self.scheduler.prepare_refiner_handoff(target_thw=target_thw, num_steps=refiner_steps, device=self.device)
+            self.scheduler.prepare_refiner_handoff(target_thw=target_thw, num_steps=refiner_steps, device=self.device, shift_factor=shift_factor)
 
             ref_layout_c, ref_coords_c = self._build_packed_inputs(
                 video_thw=target_thw,

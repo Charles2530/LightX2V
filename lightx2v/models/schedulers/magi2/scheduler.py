@@ -109,6 +109,7 @@ class Magi2Scheduler(BaseScheduler):
         audio_dim: int,
         device: torch.device,
         seed: int,
+        shift_factor: float = 1.0,
     ) -> None:
         self.generator = torch.Generator(device=device).manual_seed(int(seed))
         self.preview_grid = tuple(preview_thw)
@@ -133,9 +134,10 @@ class Magi2Scheduler(BaseScheduler):
             self.audio_latents = None
         self.preview_audio_latents = None
 
-        self.video_scheduler = build_flow_unipc_scheduler(shift=self.preview_flow_shift, steps=num_steps, device=device)
+        shift = self.preview_flow_shift * shift_factor
+        self.video_scheduler = build_flow_unipc_scheduler(shift=shift, steps=num_steps, device=device)
         self.timesteps = self.video_scheduler.timesteps
-        self.audio_scheduler = build_flow_unipc_scheduler(shift=self.preview_flow_shift, steps=num_steps, device=device) if audio_tokens > 0 else None
+        self.audio_scheduler = build_flow_unipc_scheduler(shift=shift, steps=num_steps, device=device) if audio_tokens > 0 else None
 
     def prepare_refiner_handoff(
         self,
@@ -143,6 +145,7 @@ class Magi2Scheduler(BaseScheduler):
         target_thw: tuple[int, int, int],
         num_steps: int,
         device: torch.device,
+        shift_factor: float = 1.0,
     ) -> None:
         assert self.video_latents is not None and self.preview_grid is not None
         t0, h0, w0 = self.preview_grid
@@ -161,7 +164,7 @@ class Magi2Scheduler(BaseScheduler):
         self.audio_latents = None
         self.active_grid = tuple(target_thw)
 
-        self.video_scheduler = build_flow_unipc_scheduler(shift=self.refiner_flow_shift, steps=num_steps, device=device)
+        self.video_scheduler = build_flow_unipc_scheduler(shift=self.refiner_flow_shift * shift_factor, steps=num_steps, device=device)
         self.timesteps = self.video_scheduler.timesteps
         self.audio_scheduler = None
 
