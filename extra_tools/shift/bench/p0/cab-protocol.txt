@@ -1,0 +1,30 @@
+## CAB-2 同网格复现口径
+
+采用 [CAB 原文 v3](https://arxiv.org/html/2605.16736v3) 和[官方 scheduler](https://github.com/Anuska-Roy/CAB/blob/941180a3fa257aa3bc8bbb9096125fa488006e5d/scheduling_cab.py)，提交 941180a3fa257aa3bc8bbb9096125fa488006e5d。采用论文 HunyuanVideo 实验和代码默认值 $\gamma=0.9$，全部样本和步数固定，不做 H3 调参。
+
+### 噪信比变换与历史校正
+
+在 H3 物理噪声 $\sigma$ 上，记 $\alpha=1-\sigma$，$y=x/\alpha$，$\rho=\sigma/\alpha$。H3 的干净方向速度记为 $v$，官方 Flow 速度输入为 $f=-v$，故噪声预测为 $\epsilon=x+\alpha f=x-\alpha v$。在有限坐标内有 $dy/d\rho=\epsilon$。
+
+记 $d_k=\rho_{k+1}-\rho_k<0$，$r_k=d_k/d_{k-1}$。从第三次更新开始，CAB-2 使用
+
+$$
+y_{k+1}^{pred}=y_k+d_k[(1+r_k/2)\epsilon_k-(r_k/2)\epsilon_{k-1}],
+$$
+
+$$
+\epsilon_k^{ext}=(1+r_{k-1})\epsilon_{k-1}-r_{k-1}\epsilon_{k-2},
+\quad
+y_{k+1}=y_{k+1}^{pred}+\gamma d_k(\epsilon_k-\epsilon_k^{ext}),
+\quad x_{k+1}=\alpha_{k+1}y_{k+1}.
+$$
+
+校正项使用独立的两次历史噪声预测。它与射影递推里的上一更新残差不同，不能用修改 AB2 权重替代。
+
+### 官方端点规则与精确 NFE
+
+官方 Flow 实现首步在物理坐标上做 Euler，第二步固定使用 $x_{k+1}=x_k+(\sigma_k-\sigma_{k+1})(1.5v_k-0.5v_{k-1})$。这与论文伪代码在 $\rho$ 坐标上做第二步 AB2 的写法存在差异。本轮按官方实际实现运行。初始 $\alpha_0=0$ 时除数用 $10^{-12}$ 保护，两个物理坐标启动步避开对无限坐标的更新。末端 $\sigma_N=0$ 时按同一 CAB 公式回到 $\alpha_N=1$，不增加前向。
+
+论文说明默认实现合并最后两段噪信比区间。为满足本轮同网格条件，通过官方 set_timesteps 接口传入完整的 H3 原生 $N+1$ 个物理节点，包括终端零。该接口删除输入末节点并重新附加零，所得表与原生节点逐元素相同，恰有 N 个更新和 N 次前向。比较结论适用于这一同网格协议。
+
+随机轨迹覆盖 4/6/8/10/12/14 步、shift 3 与 12，独立公式与固定提交的官方代码逐元素一致，最大误差为 0。完整射影残差递推与原坐标公式的随机单测覆盖 1,769,472 个元素，FP32 最大绝对误差约 $2.01\times10^{-7}$，FP64 误差约 $2.22\times10^{-16}$。

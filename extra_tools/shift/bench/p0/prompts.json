@@ -1,0 +1,82 @@
+[
+  {
+    "name": "hail",
+    "seed": 722001,
+    "prompt": "integrated_multimodal_description: Hailstones bounce off a green metal garden table during a sudden storm. overall_soundscape: Rapid hard taps and steady background rain."
+  },
+  {
+    "name": "zipper",
+    "seed": 722002,
+    "prompt": "integrated_multimodal_description: Close view of an adult hand pulling a red zipper shut on a grey canvas backpack. overall_soundscape: The short rasp of zipper teeth followed by a small metallic click."
+  },
+  {
+    "name": "tram",
+    "seed": 722003,
+    "prompt": "integrated_multimodal_description: A blue streetcar rounds a tight bend on a cobblestone street at dusk. overall_soundscape: Squealing steel wheels over a low motor hum."
+  },
+  {
+    "name": "gull",
+    "seed": 722004,
+    "prompt": "integrated_multimodal_description: A white seagull opens its beak on a rusty railing by a harbor. overall_soundscape: A loud gull call above quiet waves."
+  },
+  {
+    "name": "drill",
+    "seed": 722005,
+    "prompt": "integrated_multimodal_description: A cordless drill drives a screw into a block of pale wood in a workshop. overall_soundscape: A high motor whine that stops with a short ratchet sound."
+  },
+  {
+    "name": "soup",
+    "seed": 722006,
+    "prompt": "integrated_multimodal_description: A ladle stirs a pot of bubbling tomato soup as steam rises. overall_soundscape: Gentle simmering and metal scraping the pot."
+  },
+  {
+    "name": "skate",
+    "seed": 722007,
+    "prompt": "integrated_multimodal_description: An adult skater in a helmet rolls down a ramp and lands on a concrete path. Side view. overall_soundscape: Rolling wheels, a sharp clack on landing and rolling again."
+  },
+  {
+    "name": "fire",
+    "seed": 722008,
+    "prompt": "integrated_multimodal_description: Orange sparks float up from a small campfire between dark pine trees at night. overall_soundscape: Irregular crackles and a distant breeze."
+  },
+  {
+    "name": "clock",
+    "seed": 722009,
+    "prompt": "integrated_multimodal_description: A brass pendulum swings behind the glass door of an antique clock. Fixed camera. overall_soundscape: A regular mechanical tick and tock."
+  },
+  {
+    "name": "pool",
+    "seed": 722010,
+    "prompt": "integrated_multimodal_description: Overhead view of a white cue ball striking a cluster of colored balls on green felt. overall_soundscape: A sharp series of billiard ball collisions."
+  },
+  {
+    "name": "snow",
+    "seed": 722011,
+    "prompt": "integrated_multimodal_description: Low tracking shot of an adult in brown boots walking through freshly fallen snow. overall_soundscape: Soft distinct crunches with each step."
+  },
+  {
+    "name": "soda",
+    "seed": 722012,
+    "prompt": "integrated_multimodal_description: Close-up of fingers lifting the tab of a chilled blue soda can as droplets rise. overall_soundscape: A metallic pop followed by a brief fizz."
+  },
+  {
+    "name": "parrot",
+    "seed": 722013,
+    "prompt": "integrated_multimodal_description: A green parrot flaps its wings while perched on a branch in a garden. overall_soundscape: Rapid wing beats mixed with short squawks."
+  },
+  {
+    "name": "loom",
+    "seed": 722014,
+    "prompt": "integrated_multimodal_description: A sewing machine needle stitches a straight line along dark denim. Macro shot. overall_soundscape: Fast rhythmic clicking with a quiet electric buzz."
+  },
+  {
+    "name": "falls",
+    "seed": 722015,
+    "prompt": "integrated_multimodal_description: A narrow waterfall pours over dark rocks into a mossy pool. Static wide shot. overall_soundscape: A constant rush of water with deep splashes."
+  },
+  {
+    "name": "knock",
+    "seed": 722016,
+    "prompt": "integrated_multimodal_description: An adult courier knocks on a white front door with a gloved hand. Close shot. overall_soundscape: Dull knocks on a wooden door and faint outdoor traffic."
+  }
+]

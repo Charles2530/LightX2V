@@ -221,6 +221,15 @@ DynaShift uses existing conditioning features before denoising. Omit the field o
 - **Wan 2.1 and 2.2** share one factor across experts and resolution stages. With CFG, both text contexts must be on the same rank. CFG parallelism is unsupported.
 - **MAGI-2 Preview** shares a shift across preview video and audio and scales the refiner's own base by the same factor.
 
+### H3 projective solver research
+
+The [H3 P0 experiment](extra_tools/shift/bench/p0/README.md) compares explicit
+projective multistep updates, a weight-only ablation and the pinned official
+CAB-2 scheduler on matched native grids. It documents the paired artifacts,
+step counts and fixed-AdaLN consistency check. Run it through the dedicated
+benchmark launcher. Production DynaShift configuration continues to select
+conditioning-based shifts.
+
 ### ComfyUI Integration
 
 Use LightX2V server mode in ComfyUI for image/video generation and video upscaling, with model reuse and multi-GPU selection. See the [ComfyUI integration guide](lightx2v_comfyui/README.md) for setup and example workflows.
