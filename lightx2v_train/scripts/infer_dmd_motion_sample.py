@@ -20,7 +20,7 @@ from lightx2v_train.model_zoo import build_model
 from lightx2v_train.runtime import cleanup_distributed, init_distributed, load_config, setup_logger
 from lightx2v_train.runtime.fsdp import apply_fsdp2
 from lightx2v_train.runtime.precision import configure_precision
-from lightx2v_train.utils.quantization import replace_blocks_linear, validate_training_quantization
+from lightx2v_train.utils.quantization import checkpoint_quantization, replace_blocks_linear, validate_training_quantization
 
 
 def select_prompt(source: Path, index: int, target: Path) -> str:
@@ -59,7 +59,7 @@ def main():
     checkpoint_100 = args.run_dir / "checkpoint-000000100"
     recorded = torch.load(checkpoint_100 / "trainer_state.pt", map_location="cpu", weights_only=True)
     config = load_config(str(checkpoint_100 / "config.yaml"))
-    config["quant"] = recorded["quant"]
+    config["quant"] = checkpoint_quantization(recorded["quant"])
     config["distributed"]["fsdp2"]["size"] = int(os.environ.get("WORLD_SIZE", "1"))
     config["data"]["val"]["data_path"] = [str(args.output_dir / "selected_prompt.jsonl")]
     config["data"]["val"]["max_samples"] = 1
@@ -95,7 +95,7 @@ def main():
                     logger.info("Checkpoint unavailable at iteration {}", iteration)
                     continue
                 state = torch.load(checkpoint / "trainer_state.pt", map_location="cpu", weights_only=True)
-                if state["iteration"] != iteration or state["quant"] != quant:
+                if state["iteration"] != iteration or checkpoint_quantization(state["quant"]) != quant:
                     raise ValueError(f"checkpoint configuration mismatch: {checkpoint}")
                 load_student(model, checkpoint / "dist_state", checkpoint_group)
             config["inference"]["output_dir"] = str(output)

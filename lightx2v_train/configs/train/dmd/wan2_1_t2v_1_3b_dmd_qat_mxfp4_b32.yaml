@@ -20,23 +20,7 @@ model:
 quant:
     format: mxfp4
     block_size: 32
-    seed: 17
-    backward_requant_from: raw
-    fwd:
-        scale_rule: floor
-        rounding: nearest
-        transform: none
-    dgrad:
-        scale_rule: floor
-        rounding: nearest
-        transform: none
-    wgrad:
-        scale_rule: floor
-        rounding: nearest
-        transform: none
-        center: false
-    quantize_backward: true
-    layer_overrides: {}
+    method: ocp
 
 distributed:
     backend: nccl

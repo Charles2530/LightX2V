@@ -7,6 +7,13 @@ from fake_quant_ops.quant.qat import (
 )
 
 
+def checkpoint_quantization(quant):
+    """MXFP4 checkpoints saved before backend selection always used fake QDQ."""
+    if quant and quant.get("format") == "mxfp4" and "backend" not in quant:
+        return {**quant, "backend": "fake"}
+    return quant
+
+
 def validate_training_quantization(config):
     quant = normalize_quant_config(config.get("quant"))
     if quant is not None:

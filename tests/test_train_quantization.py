@@ -129,13 +129,28 @@ class TestQATLinearBackward(unittest.TestCase):
                 {"weight": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "act": {**NVFP4, "bit": "mxfp4", "group_size": 32}, "grad_output": {**NVFP4, "bit": "mxfp4_auto", "group_size": 32}}
             )
 
-    def test_wan_mxfp4_das_opt(self):
+    def test_pre_backend_checkpoint(self):
+        from lightx2v_train.utils.quantization import checkpoint_quantization
+
+        config = normalize_quant_config({"format": "mxfp4", "method": "das-opt", "backend": "fake"})
+        legacy = {key: value for key, value in config.items() if key != "backend"}
+        self.assertEqual(checkpoint_quantization(legacy), config)
+        self.assertNotIn("backend", legacy)
+        self.assertNotEqual(checkpoint_quantization(dict(legacy, backend="real")), config)
+        self.assertIsNone(checkpoint_quantization(None))
+
+    def test_wan_mxfp4_policies(self):
         from lightx2v_train.runtime.config import load_config
         from lightx2v_train.utils.quantization import validate_training_quantization
 
         configs = Path(__file__).resolve().parents[1] / "lightx2v_train/configs/train/dmd"
-        for suffix, rule, peak, small in (("das", "das", 4.0, 0.5), ("das_opt", "das-opt", 3.0, 0.25)):
-            config = load_config(str(configs / f"wan2_1_t2v_1_3b_dmd_qat_mxfp4_b32_{suffix}.yaml"))
+        for suffix, rule, peak, small in (
+            ("", "floor", 4.0, 0.5),
+            ("_mse", "naive", 4.0, 0.5),
+            ("_das", "das", 4.0, 0.5),
+            ("_das_opt", "das-opt", 3.0, 0.25),
+        ):
+            config = load_config(str(configs / f"wan2_1_t2v_1_3b_dmd_qat_mxfp4_b32{suffix}.yaml"))
             quant = validate_training_quantization(config)
             for role in ("fwd", "dgrad", "wgrad"):
                 self.assertEqual(quant[role]["scale_rule"], rule)

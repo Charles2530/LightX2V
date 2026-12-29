@@ -21,6 +21,7 @@ from lightx2v_train.runtime.distributed import (
     get_world_size,
     is_main_process,
 )
+from lightx2v_train.utils.quantization import checkpoint_quantization
 
 
 class DmdCheckpointManager:
@@ -98,7 +99,7 @@ class DmdCheckpointManager:
         return self._checkpoint_process_group
 
     def _validate_checkpoint_state(self, state, state_path, resume_ckpt_path):
-        if state.get("quant") != self.quant_config:
+        if checkpoint_quantization(state.get("quant")) != self.quant_config:
             raise RuntimeError(f"Checkpoint QAT configuration {state.get('quant')!r} does not match current quant={self.quant_config!r}: {state_path}")
         self._validate_checkpoint_metadata(state, state_path, resume_ckpt_path)
         expected = {self.checkpoint_version_key: self.checkpoint_version}
