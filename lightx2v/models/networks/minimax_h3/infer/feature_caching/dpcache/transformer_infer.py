@@ -40,6 +40,9 @@ def calibration_signature(config):
         "dpcache_samples",
     )
     signature = {key: config.get(key) for key in keys}
+    defaults = config.get("request_defaults", {})
+    signature["num_frames"] = config.get("num_frames", defaults.get("num_frames"))
+    signature["size"] = config.get("size", defaults.get("size"))
     # Sparse attention parameters change the calibrated feature trajectory.
     # Keep existing dense-attention signatures compatible.
     if config.get("attn_type") == "sol_attn":
@@ -94,6 +97,10 @@ class MiniMaxH3TransformerInferDPCaching(MiniMaxH3TransformerInfer):
 
         step = self.scheduler.step_index
         if step == 0:
+            geometry = (self.scheduler.num_frames, [self.scheduler.height, self.scheduler.width])
+            expected = (self.signature["num_frames"], self.signature["size"])
+            if geometry != expected:
+                raise ValueError(f"DPCache request geometry differs from calibration: requested={geometry}, calibrated={expected}")
             self._reset()
             logger.info("H3 DPCache selected steps ({} / {}): {}", len(self.selected), self.steps, self.selected)
         if self.scheduler.infer_steps != self.steps or step != self.last_visited + 1:

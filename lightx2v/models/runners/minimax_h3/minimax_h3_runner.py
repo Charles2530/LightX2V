@@ -116,6 +116,7 @@ class MiniMaxH3Runner(DefaultRunner):
         if config.get("lazy_load", False) or config.get("unload_modules", False):
             raise NotImplementedError("MiniMax-H3 does not support lazy_load or unload_modules yet; use the released sharded checkpoint with model or block CPU offload.")
         self.video_writer = None
+        self.denoising_step_callback = None
         super().__init__(config)
         self.loaded_transformer_partition = "transformer_ref" if config.get("model_variant") == "ref2av" else "transformer"
 
@@ -680,6 +681,8 @@ class MiniMaxH3Runner(DefaultRunner):
                         self.scheduler.project_clean()
                     else:
                         self.scheduler.step_post()
+                if self.denoising_step_callback is not None:
+                    self.denoising_step_callback(self, step_index + 1)
                 if self.progress_callback:
                     self.progress_callback(((step_index - start_index + 1) / remaining_steps) * 100, 100)
         if remaining_steps == 0 and self.progress_callback:

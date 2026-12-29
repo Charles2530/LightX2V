@@ -29,9 +29,12 @@ if triton is not None:
         Indices,
         Out,
         WIDTH: tl.constexpr,
-        X_STRIDE: tl.constexpr,
-        SCALE_STRIDE: tl.constexpr,
-        BIAS_STRIDE: tl.constexpr,
+        X_ROW: tl.constexpr,
+        X_COL: tl.constexpr,
+        SCALE_ROW: tl.constexpr,
+        SCALE_COL: tl.constexpr,
+        BIAS_ROW: tl.constexpr,
+        BIAS_COL: tl.constexpr,
         INDEX_STRIDE: tl.constexpr,
         PRODUCT_DTYPE: tl.constexpr,
         MODULATE: tl.constexpr,
@@ -41,8 +44,8 @@ if triton is not None:
         col = tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)
         mask = col < WIDTH
         index = tl.load(Indices + row * INDEX_STRIDE).to(tl.int64)
-        x = tl.load(X + row * X_STRIDE[0] + col * X_STRIDE[1], mask, 0).to(tl.float32)
-        scale = tl.load(Scale + index * SCALE_STRIDE[0] + col * SCALE_STRIDE[1], mask, 0)
+        x = tl.load(X + row * X_ROW + col * X_COL, mask, 0).to(tl.float32)
+        scale = tl.load(Scale + index * SCALE_ROW + col * SCALE_COL, mask, 0)
         if MODULATE:
             # Eager rounds both 1 + scale and the product before adding the shift.
             factor = (1.0 + scale.to(tl.float32)).to(scale.dtype).to(tl.float32)
@@ -50,7 +53,7 @@ if triton is not None:
         else:
             factor = scale.to(tl.float32)
             bias_row = row
-        bias = tl.load(Bias + bias_row * BIAS_STRIDE[0] + col * BIAS_STRIDE[1], mask, 0).to(tl.float32)
+        bias = tl.load(Bias + bias_row * BIAS_ROW + col * BIAS_COL, mask, 0).to(tl.float32)
         product = (x * factor).to(PRODUCT_DTYPE).to(tl.float32)
         tl.store(Out + row * WIDTH + col, product + bias, mask)
 
@@ -63,7 +66,7 @@ if triton is not None:
             product_dtype = _PRODUCT_DTYPES[torch.promote_types(x.dtype, scale.dtype)]
             with torch.cuda.device(x.device):
                 _indexed_affine_kernel[(rows, triton.cdiv(width, block))](
-                    x, scale, bias, indices, out, width, x.stride(), scale.stride(), bias.stride(), indices.stride(0), product_dtype, modulate, block, enable_fp_fusion=False
+                    x, scale, bias, indices, out, width, *x.stride(), *scale.stride(), *bias.stride(), indices.stride(0), product_dtype, modulate, block, enable_fp_fusion=False
                 )
         return out
 

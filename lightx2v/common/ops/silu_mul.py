@@ -14,12 +14,12 @@ except ImportError:
 if triton is not None:
 
     @triton.jit
-    def _silu_mul_kernel(Gate, Value, Out, WIDTH: tl.constexpr, GATE_STRIDE: tl.constexpr, VALUE_STRIDE: tl.constexpr, BLOCK: tl.constexpr):
+    def _silu_mul_kernel(Gate, Value, Out, WIDTH: tl.constexpr, GATE_ROW: tl.constexpr, GATE_COL: tl.constexpr, VALUE_ROW: tl.constexpr, VALUE_COL: tl.constexpr, BLOCK: tl.constexpr):
         row = tl.program_id(0).to(tl.int64)
         col = tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)
         mask = col < WIDTH
-        gate = tl.load(Gate + row * GATE_STRIDE[0] + col * GATE_STRIDE[1], mask, 0).to(tl.float32)
-        value = tl.load(Value + row * VALUE_STRIDE[0] + col * VALUE_STRIDE[1], mask, 0).to(tl.float32)
+        gate = tl.load(Gate + row * GATE_ROW + col * GATE_COL, mask, 0).to(tl.float32)
+        value = tl.load(Value + row * VALUE_ROW + col * VALUE_COL, mask, 0).to(tl.float32)
         activated = gate * tl.sigmoid(gate)
         tl.store(Out + row * WIDTH + col, activated * value, mask)
 
@@ -32,7 +32,7 @@ def fused_silu_mul(gate, value):
     if torch.compiler.is_compiling() or _get_current_dispatch_mode() is not None:
         kernel = torch.library.wrap_triton(kernel)
     with torch.get_device_module(gate.device).device(gate.device):
-        kernel[(rows, triton.cdiv(width, 1024))](gate, value, output, width, gate.stride(), value.stride(), 1024)
+        kernel[(rows, triton.cdiv(width, 1024))](gate, value, output, width, *gate.stride(), *value.stride(), 1024)
     return output
 
 

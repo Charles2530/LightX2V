@@ -63,13 +63,14 @@ if triton is not None:
         offset = head[:, None] * DIM + d[None, :]
         mask = (head[:, None] < HEADS) & (d[None, :] < DIM)
         if qk_id == 0:
-            src, weight_ptr, eps = q + token * Q_STRIDE, qw, Q_EPS
+            src, eps = q + token * Q_STRIDE, Q_EPS
         else:
-            src, weight_ptr, eps = k + token * K_STRIDE, kw, K_EPS
+            src, eps = k + token * K_STRIDE, K_EPS
         x = tl.load(src + offset, mask, 0).to(tl.float32)
         inv_rms = tl.rsqrt(tl.sum(x * x, axis=1) / DIM + eps)
         y = x * inv_rms[:, None]
         if qw is not None:
+            weight_ptr = qw if qk_id == 0 else kw
             y *= tl.load(weight_ptr + d, d < DIM, 0).to(tl.float32)[None, :]
         y = y.to(q.dtype.element_ty)
 
